@@ -1,0 +1,38 @@
+name: Sync Live Benchmarks & MCP Telemetry
+
+on:
+  schedule:
+    # Daily at 03:30 UTC (11:30 Asia/Shanghai)
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync latest CC BY 4.0 benchmarks & telemetry
+        run: python3 scripts/sync_benchmarks.py
+
+      - name: Commit and push updated data (if changed)
+        run: |
+          if git diff --quiet -- benchmarks/data/ benchmarks/leaderboards/; then
+            echo "No upstream benchmark or telemetry changes today; skipping commit."
+            exit 0
+          fi
+          git config user.name "botpolis-bot"
+          git config user.email "bot@botpolis.ai"
+          git add benchmarks/ README.md
+          DATE=$(date -u +%Y-%m-%d)
+          git commit -m "chore(benchmarks): auto-sync live Botpolis leaderboards & MCP telemetry ($DATE)"
+          git push

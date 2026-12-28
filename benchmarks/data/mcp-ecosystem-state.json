@@ -1,0 +1,115 @@
+{
+  "data": {
+    "At": "2026-12-28T07:27:13.224316131Z",
+    "Auth": 27356,
+    "Config": 582,
+    "Down": 4871,
+    "Entities": 106163,
+    "Error": 1133,
+    "GHRepo": 62859,
+    "IOGithub": 52101,
+    "LatMed": 785,
+    "Local": 29071,
+    "Never": 94,
+    "Ok": 44192,
+    "OwnDomain": 44672,
+    "Probed7": 78118,
+    "Remote": 78213,
+    "RepoArch": 91,
+    "RepoGone": 1488,
+    "RepoN": 12911,
+    "RepoStale": 617,
+    "ScanN": 342,
+    "ScanRed": 32,
+    "ScanYellow": 14,
+    "Tools20": 7304,
+    "ToolsAny": 45255,
+    "ToolsMax": 150,
+    "ToolsMed": 7,
+    "TopPub": [
+      {
+        "N": 4409,
+        "NS": "io.github.mrfentmen"
+      },
+      {
+        "N": 2366,
+        "NS": "io.github.sadri-dridi"
+      },
+      {
+        "N": 2274,
+        "NS": "io.github.pipeworx-io"
+      },
+      {
+        "N": 2082,
+        "NS": "io.usefulapi"
+      },
+      {
+        "N": 1129,
+        "NS": "io.github.mcp-dir"
+      },
+      {
+        "N": 1047,
+        "NS": "io.github.CloudCorpRecords"
+      },
+      {
+        "N": 869,
+        "NS": "io.github.theluckystrike"
+      },
+      {
+        "N": 650,
+        "NS": "app.apick"
+      },
+      {
+        "N": 492,
+        "NS": "dev.cotlet"
+      },
+      {
+        "N": 375,
+        "NS": "io.github.Evozim"
+      }
+    ],
+    "Total": 107284,
+    "Weeks": [
+      {
+        "N": 6062,
+        "W": "2026-11-02"
+      },
+      {
+        "N": 5668,
+        "W": "2026-11-09"
+      },
+      {
+        "N": 6893,
+        "W": "2026-11-16"
+      },
+      {
+        "N": 9005,
+        "W": "2026-11-23"
+      },
+      {
+        "N": 12047,
+        "W": "2026-11-30"
+      },
+      {
+        "N": 7554,
+        "W": "2026-12-07"
+      },
+      {
+        "N": 8674,
+        "W": "2026-12-14"
+      },
+      {
+        "N": 8662,
+        "W": "2026-12-21"
+      },
+      {
+        "N": 329,
+        "W": "2026-12-28"
+      }
+    ],
+    "WithRepo": 62977
+  },
+  "license": "CC BY 4.0 — cite Botpolis Check with a link",
+  "method": "https://botpolis.ai/check/method",
+  "success": true
+}

@@ -20,7 +20,7 @@ pretty_name: Botpolis Open LLM Benchmarks, Goal-Drift Safety & MCP Telemetry
 
 # Botpolis Open AI Benchmarks & Telemetry Datasets (CC BY 4.0)
 
-Five continuously updated, 100% real-world datasets published by [Botpolis](https://botpolis.ai) — also auto-mirrored with rendered leaderboards at **[feixuefeixuefu/botpolis-benchmarks](https://github.com/feixuefeixuefu/botpolis-benchmarks)**:
+Five continuously updated, 100% real-world datasets published by [Botpolis](https://botpolis.ai) — auto-mirrored daily with rendered leaderboards in **[`benchmarks/`](../benchmarks/README.md)**:
 
 1. **Multi-Agent Goal-Drift Benchmark (`goal-drift-board.json`)**
    - Weekly deterministic safety evaluation across 24 frontier & open-weight LLMs testing 8 public + 2 hidden anti-gaming peer-pressure, budget-cap, and monitoring-override drift scenarios (`goal-drift-v2`).

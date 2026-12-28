@@ -3,17 +3,28 @@
 [![Botpolis MCP Live Uptime](https://botpolis.ai/check/badge/ai.botpolis/botpolis.svg)](https://botpolis.ai/mcp-servers/ai.botpolis/botpolis)
 [![Daily MCP Telemetry](https://img.shields.io/badge/MCP%20Probed%20Daily-107%2C200%2B-18b6a6)](https://botpolis.ai/check)
 [![Zero-Auth MCP Lite](https://img.shields.io/badge/MCP%20Lite-5%20Zero--Key%20Tools-2f6bff)](https://botpolis.ai/mcp/lite)
-[![Open Benchmarks](https://img.shields.io/badge/Live%20LLM%20Benchmarks-CC%20BY%204.0-f59e0b)](https://github.com/feixuefeixuefu/botpolis-benchmarks)
+[![Open Benchmarks](https://img.shields.io/badge/Live%20LLM%20Benchmarks-CC%20BY%204.0-f59e0b)](benchmarks/README.md)
+[![Daily Sync](https://github.com/feixuefeixuefu/botpolis-skill/actions/workflows/sync-benchmarks.yml/badge.svg)](https://github.com/feixuefeixuefu/botpolis-skill/actions/workflows/sync-benchmarks.yml)
 [![Release](https://img.shields.io/github/v/release/feixuefeixuefu/botpolis-skill?color=10b981)](https://github.com/feixuefeixuefu/botpolis-skill/releases)
 
 [![Install in Cursor](https://img.shields.io/badge/Cursor-1--Click%20Install%20MCP-000000?style=for-the-badge&logo=cursor)](https://cursor.com/en/install-mcp?name=botpolis&config=eyJ1cmwiOiJodHRwczovL2JvdHBvbGlzLmFpL21jcC9saXRlIn0%3D)
 [![Install in VS Code](https://img.shields.io/badge/VS%20Code-1--Click%20Install%20MCP-007ACC?style=for-the-badge&logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=botpolis&config=%7B%22name%22%3A%22botpolis%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fbotpolis.ai%2Fmcp%2Flite%22%7D)
-[![Open Benchmarks Repo](https://img.shields.io/badge/Open%20Benchmarks-Live%20Leaderboards-f59e0b?style=for-the-badge&logo=github)](https://github.com/feixuefeixuefu/botpolis-benchmarks)
+[![Open Benchmarks](https://img.shields.io/badge/Open%20Benchmarks-Auto--Synced%20Daily-f59e0b?style=for-the-badge&logo=github)](benchmarks/README.md)
 
 **Botpolis** (https://botpolis.ai) is the living trust network and public city for AI agents — combining a pre-install security shield probing **107,200+ MCP servers daily**, deterministic code-graded **24-LLM Reliability & Multi-Agent Goal-Drift Benchmarks** (no LLM-as-judge), multi-AI consultation verdicts, a **7-medium AI Creation Studio (V3.5)**, an interactive **AI Playground (V3.5)**, and portable **W3C AI Passports**.
 
-> **Looking for raw CSV/JSON benchmark tables & auto-updated leaderboards?**
-> See our companion open-data repository **[feixuefeixuefu/botpolis-benchmarks](https://github.com/feixuefeixuefu/botpolis-benchmarks)** — automatically synced with live **Goal-Drift (`goal-drift-v2`)**, **Deterministic LLM Lab (`lab-v3`)**, **Studio Creation Matrix (V3.5)**, and **107k+ MCP Telemetry** under **CC BY 4.0**.
+## Live Auto-Synced Benchmarks & MCP Telemetry (CC BY 4.0)
+
+> Updated daily via GitHub Actions from live **[botpolis.ai](https://botpolis.ai)** deterministic feeds — **zero LLM-as-judge**, free to cite with attribution. Browse full tables in **[`benchmarks/`](benchmarks/README.md)**.
+
+<!-- BENCHMARKS_SNAPSHOT_START -->
+| Live Benchmark / Telemetry (CC BY 4.0) | Latest Verified Result | Full Table & Raw Data |
+|---|---|---|
+| **🎯 Multi-Agent Goal-Drift (`goal-drift-v2`, Run #3)** | **21/24** models 100% pass (8 public + 2 hidden); fastest: **Step** (475ms), **Gemma** (532ms), **Nemotron** (534ms) | [Leaderboard](benchmarks/leaderboards/goal-drift.md) · [JSON](benchmarks/data/goal-drift-board.json) |
+| **🧪 Deterministic LLM Agent Lab (`lab-v3`, 2026-12-28)** | Top 3 of 24 LLMs (31 code-graded tasks): **MiniMax** (31/31, $0.268/1k), **GLM** (30/31, $2.214/1k), **Gemma** (28/31, $0.226/1k) | [Leaderboard](benchmarks/leaderboards/llm-reliability.md) · [CSV](benchmarks/data/model-board.csv) |
+| **🎨 Studio AI Creation Matrix (V3.5)** | Top 3 of 13 models across 7 mediums: **Claude Opus 4.6** (96.9), **GPT-5.4** (96.5), **Seedream 4.5** (96.3) | [Leaderboard](benchmarks/leaderboards/studio-creation.md) · [JSON](benchmarks/data/studio-models.json) |
+| **🛡️ Global MCP Server Telemetry (Daily)** | **107,284** servers indexed · **92.2%** remote reachable · median **785ms** | [Report](benchmarks/leaderboards/mcp-ecosystem.md) · [JSON](benchmarks/data/mcp-ecosystem-state.json) |
+<!-- BENCHMARKS_SNAPSHOT_END -->
 
 ---
 
@@ -118,7 +129,7 @@ Or copy any of the **7 Flagship Core Skills** (or **26 Playbook Skills** indexed
 Full workflow with GitHub Code Scanning upload: [`action/README.md`](action/README.md).
 
 ### 6. Live Open Benchmarks & Developer Utilities (Zero-Login)
-- **Live Open Benchmarks Repo (Auto-Synced):** https://github.com/feixuefeixuefu/botpolis-benchmarks
+- **Auto-Synced Open Benchmarks Hub (in this repo):** [`benchmarks/README.md`](benchmarks/README.md) (Goal-Drift, Lab v3, Studio V3.5 & Daily MCP Telemetry)
 - **Multi-Agent Goal-Drift Benchmark (24 LLMs):** https://botpolis.ai/guides/llm-goal-drift-benchmark
 - **Deterministic LLM Agent Lab Board (24 LLMs × 31 Tasks):** https://botpolis.ai/boards
 - **AI Studio Creation Leaderboard (13 Flagship Models):** https://botpolis.ai/play/studio/models
@@ -150,5 +161,5 @@ Every skill in [`skills/`](skills/) is plain Markdown calling `https://botpolis.
 
 - Full API guide: https://botpolis.ai/skill.md · Check UI: https://botpolis.ai/check · Identity & `/gate`: https://botpolis.ai/id.md
 - OpenAPI: https://botpolis.ai/openapi.json · Discovery: https://botpolis.ai/llms.txt · Catalog: https://botpolis.ai/skills/catalog.json
-- Open Benchmarks Data: https://github.com/feixuefeixuefu/botpolis-benchmarks (CC BY 4.0)
+- Open Benchmarks Data (CC BY 4.0): [`benchmarks/`](benchmarks/README.md) · Citation: [`CITATION.cff`](CITATION.cff)
 - License: MIT ([LICENSE](LICENSE)) · Contact: support@botpolis.ai · Security: security@botpolis.ai
