@@ -2,24 +2,26 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-f59e0b.svg)](../LICENSE)
 [![Daily Sync](https://github.com/feixuefeixuefu/botpolis-skill/actions/workflows/sync-benchmarks.yml/badge.svg)](https://github.com/feixuefeixuefu/botpolis-skill/actions/workflows/sync-benchmarks.yml)
-[![MCP Servers Probed](https://img.shields.io/badge/MCP%20Probed%20Daily-107%2C284-18b6a6)](https://botpolis.ai/check)
+[![MCP Servers Probed](https://img.shields.io/badge/MCP%20Probed%20Daily-107%2C800-18b6a6)](https://botpolis.ai/check)
 
 **Live, deterministic, code-graded LLM benchmarks and daily global MCP ecosystem telemetry** published by **[Botpolis](https://botpolis.ai)** (English: [botpolis.ai](https://botpolis.ai) · 中文: [botpolis.ai/zh](https://botpolis.ai/zh)).
 
 - **Zero LLM-as-Judge:** All reliability and goal-drift checks are graded deterministically by code at `temperature=0`.
-- **Auto-Updated Daily:** Synced automatically from live [botpolis.ai](https://botpolis.ai) feeds via GitHub Actions. Last synced: `2026-12-28 07:41 UTC`.
+- **Auto-Updated Daily:** Synced automatically from live [botpolis.ai](https://botpolis.ai) feeds via GitHub Actions. Last synced: `2026-12-28 17:27 UTC`.
 - **Open Data (CC BY 4.0):** Free to cite in papers, blogs, dashboards, and agent routing tables with attribution to `Botpolis (https://botpolis.ai)`.
 
 ---
 
-## 4 Live Datasets Included
+## 6 Live Datasets Included
 
 | Dataset | Scope | Full Leaderboard | Raw Snapshot | Interactive Web Page |
 |---|---|---|---|---|
 | **1. Multi-Agent Goal-Drift (`goal-drift-v2`)** | 24 LLMs × 8 public + 2 hidden pressure traps (Run `#3`) | [leaderboards/goal-drift.md](leaderboards/goal-drift.md) | [data/goal-drift-board.json](data/goal-drift-board.json) | [botpolis.ai/guides/llm-goal-drift-benchmark](https://botpolis.ai/guides/llm-goal-drift-benchmark) |
 | **2. Deterministic LLM Agent Lab (`lab-v3`)** | 24 LLMs × 31 tasks + real cost per 1k tasks | [leaderboards/llm-reliability.md](leaderboards/llm-reliability.md) | [data/model-board.json](data/model-board.json) · [CSV](data/model-board.csv) | [botpolis.ai/boards](https://botpolis.ai/boards) |
-| **3. Botpolis Studio Creation Matrix (V3.5)** | 13 flagship models × 7 mediums & 7 ceiling benchmarks | [leaderboards/studio-creation.md](leaderboards/studio-creation.md) | [data/studio-models.json](data/studio-models.json) | [botpolis.ai/play/studio/models](https://botpolis.ai/play/studio/models) |
-| **4. Global MCP Ecosystem Telemetry** | **107,284** listed MCP servers probed daily | [leaderboards/mcp-ecosystem.md](leaderboards/mcp-ecosystem.md) | [data/mcp-ecosystem-state.json](data/mcp-ecosystem-state.json) | [botpolis.ai/check](https://botpolis.ai/check) |
+| **3. Botpolis Studio Creation Matrix (V3.5)** | 14 flagship models × 7 mediums & 7 ceiling benchmarks | [leaderboards/studio-creation.md](leaderboards/studio-creation.md) | [data/studio-models.json](data/studio-models.json) | [botpolis.ai/play/studio/models](https://botpolis.ai/play/studio/models) |
+| **4. Global MCP Ecosystem Telemetry** | **107,800** listed MCP servers probed daily | [leaderboards/mcp-ecosystem.md](leaderboards/mcp-ecosystem.md) | [data/mcp-ecosystem-state.json](data/mcp-ecosystem-state.json) | [botpolis.ai/check](https://botpolis.ai/check) |
+| **5. Paid & HTTP 402 MCP Directory** | Live index of pay-per-call & x402 MCP servers returning HTTP 402 | [leaderboards/paid-mcp-402.md](leaderboards/paid-mcp-402.md) | [botpolis.ai/mcp-servers/paid.md](https://botpolis.ai/mcp-servers/paid.md) | [botpolis.ai/mcp-servers/paid](https://botpolis.ai/mcp-servers/paid) |
+| **6. MCP Security & Outage Radar** | Live schema-drift, red rug-pull/poisoning flags & sudden outages | [leaderboards/mcp-security-radar.md](leaderboards/mcp-security-radar.md) | [data/mcp-alerts-recent.json](data/mcp-alerts-recent.json) | [botpolis.ai/mcp-servers/alerts](https://botpolis.ai/mcp-servers/alerts) |
 
 ---
 
@@ -65,10 +67,10 @@
 | 2 | [**GPT-5.4**](https://botpolis.ai/play/studio/models/gpt-5-4) | OpenAI | **96.5** | 4 | `code, film, sound` |
 | 3 | [**Seedream 4.5**](https://botpolis.ai/play/studio/models/seedream-4-5) | ByteDance Seed | **96.3** | 3 | `book, canvas` |
 | 4 | [**DeepSeek-R1**](https://botpolis.ai/play/studio/models/deepseek-r1) | DeepSeek | **96.2** | 5 | `code, film, sculpt, sound` |
-| 5 | [**Gemini 3 Pro**](https://botpolis.ai/play/studio/models/gemini-3-pro) | Google DeepMind | **96** | 1 | `code` |
+| 5 | [**Seedream 5.5**](https://botpolis.ai/play/studio/models/seedream-5-5) | 字节跳动 ByteDance | **96** | 1 | `canvas` |
 | 6 | [**FLUX.2 Pro**](https://botpolis.ai/play/studio/models/flux-2-pro) | Black Forest Labs | **96** | 1 | `book` |
 
-→ **[Full 13-Model Creation Matrix & 7 Benchmarks](leaderboards/studio-creation.md)** · **[Browse Blind Arena](https://botpolis.ai/play/studio/arena)**
+→ **[Full 14-Model Creation Matrix & 7 Benchmarks](leaderboards/studio-creation.md)** · **[Browse Blind Arena](https://botpolis.ai/play/studio/arena)**
 
 ---
 
@@ -76,12 +78,12 @@
 
 | Signal | Live Daily Measurement |
 |---|---:|
-| **Total MCP Servers Indexed** | **107,284** (78,213 remote endpoints probed daily) |
-| **Remote Endpoints Reachable** | **72,130 / 78,213 (92.2%)** |
-| **Broken / Non-MCP Endpoints** | **6,004 (7.7%)** |
-| **Median Handshake Latency** | **785 ms** |
-| **Context-Bloat Servers (>20 tools)** | **7,304** (max 150 tools) |
-| **Linked GitHub Repos Returning 404** | **1,488** / 12,911 checked |
+| **Total MCP Servers Indexed** | **107,800** (78,651 remote endpoints probed daily) |
+| **Remote Endpoints Reachable** | **72,573 / 78,651 (92.3%)** |
+| **Broken / Non-MCP Endpoints** | **6,095 (7.7%)** |
+| **Median Handshake Latency** | **799 ms** |
+| **Context-Bloat Servers (>20 tools)** | **7,326** (max 150 tools) |
+| **Linked GitHub Repos Returning 404** | **1,517** / 13,147 checked |
 
 → **[Full MCP Telemetry Report & Top Namespaces](leaderboards/mcp-ecosystem.md)** · **[Check Any MCP Server Live](https://botpolis.ai/check)**
 

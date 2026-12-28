@@ -25,6 +25,9 @@ ENDPOINTS = {
     "model_board_csv": "https://botpolis.ai/data/model-board.csv",
     "studio_models": "https://botpolis.ai/data/studio-models.json",
     "mcp_state": "https://botpolis.ai/check/state?format=json",
+    "mcp_paid_md": "https://botpolis.ai/mcp-servers/paid.md",
+    "mcp_alerts_md": "https://botpolis.ai/mcp-servers/alerts.md",
+    "mcp_alerts_json": "https://botpolis.ai/api/v1/check/alerts?limit=50",
 }
 
 HEADERS = {"User-Agent": "Botpolis-Benchmarks-Sync/1.0 (+https://github.com/feixuefeixuefu/botpolis-skill)"}
@@ -288,7 +291,7 @@ def render_benchmarks_readme(
 
 ---
 
-## 4 Live Datasets Included
+## 6 Live Datasets Included
 
 | Dataset | Scope | Full Leaderboard | Raw Snapshot | Interactive Web Page |
 |---|---|---|---|---|
@@ -296,6 +299,8 @@ def render_benchmarks_readme(
 | **2. Deterministic LLM Agent Lab (`lab-v3`)** | {mb_count} LLMs × 31 tasks + real cost per 1k tasks | [leaderboards/llm-reliability.md](leaderboards/llm-reliability.md) | [data/model-board.json](data/model-board.json) · [CSV](data/model-board.csv) | [botpolis.ai/boards](https://botpolis.ai/boards) |
 | **3. Botpolis Studio Creation Matrix (V3.5)** | {sm_count} flagship models × 7 mediums & 7 ceiling benchmarks | [leaderboards/studio-creation.md](leaderboards/studio-creation.md) | [data/studio-models.json](data/studio-models.json) | [botpolis.ai/play/studio/models](https://botpolis.ai/play/studio/models) |
 | **4. Global MCP Ecosystem Telemetry** | **{total_mcp}** listed MCP servers probed daily | [leaderboards/mcp-ecosystem.md](leaderboards/mcp-ecosystem.md) | [data/mcp-ecosystem-state.json](data/mcp-ecosystem-state.json) | [botpolis.ai/check](https://botpolis.ai/check) |
+| **5. Paid & HTTP 402 MCP Directory** | Live index of pay-per-call & x402 MCP servers returning HTTP 402 | [leaderboards/paid-mcp-402.md](leaderboards/paid-mcp-402.md) | [botpolis.ai/mcp-servers/paid.md](https://botpolis.ai/mcp-servers/paid.md) | [botpolis.ai/mcp-servers/paid](https://botpolis.ai/mcp-servers/paid) |
+| **6. MCP Security & Outage Radar** | Live schema-drift, red rug-pull/poisoning flags & sudden outages | [leaderboards/mcp-security-radar.md](leaderboards/mcp-security-radar.md) | [data/mcp-alerts-recent.json](data/mcp-alerts-recent.json) | [botpolis.ai/mcp-servers/alerts](https://botpolis.ai/mcp-servers/alerts) |
 
 ---
 
@@ -345,11 +350,29 @@ def render_benchmarks_readme(
 """
 
 
+def parse_paid_summary(paid_md: str) -> str:
+    m = re.search(r"Live index of (\d+) MCP servers", paid_md)
+    cnt = m.group(1) if m else "200+"
+    return f"**{cnt}** live HTTP 402 pay-per-call / x402 MCP endpoints (sorted by latency)"
+
+
+def parse_alerts_summary(alerts_md: str) -> str:
+    m = re.search(
+        r"(\d+)\s+tool changes in 30 days,\s*(\d+)\s+red rug-pull/poisoning flags,\s*and\s*(\d+)\s+sudden outages",
+        alerts_md,
+    )
+    if m:
+        return f"**{fmt_int(m.group(1))}** schema changes (30d) · **{fmt_int(m.group(2))}** red security flags · **{fmt_int(m.group(3))}** sudden outages (7d)"
+    return "Live 30-day tool schema drift, red rug-pull flags & sudden outage radar"
+
+
 def update_root_readme_snapshot(
     gd: dict[str, Any],
     mb: dict[str, Any],
     sm: dict[str, Any],
     ms: dict[str, Any],
+    paid_md: str = "",
+    alerts_md: str = "",
 ) -> None:
     readme_path = ROOT / "README.md"
     if not readme_path.exists():
@@ -389,6 +412,8 @@ def update_root_readme_snapshot(
         f"| **🧪 Deterministic LLM Agent Lab (`lab-v3`, {mb.get('run_date', '')})** | Top 3 of {len(mb_models)} LLMs (31 code-graded tasks): {mb_top3} | [Leaderboard](benchmarks/leaderboards/llm-reliability.md) · [CSV](benchmarks/data/model-board.csv) |",
         f"| **🎨 Studio AI Creation Matrix (V3.5)** | Top 3 of {len(sm_models)} models across 7 mediums: {sm_top3} | [Leaderboard](benchmarks/leaderboards/studio-creation.md) · [JSON](benchmarks/data/studio-models.json) |",
         f"| **🛡️ Global MCP Server Telemetry (Daily)** | **{fmt_int(md.get('Total'))}** servers indexed · **{alive_pct:.1f}%** remote reachable · median **{fmt_int(md.get('LatMed'))}ms** | [Report](benchmarks/leaderboards/mcp-ecosystem.md) · [JSON](benchmarks/data/mcp-ecosystem-state.json) |",
+        f"| **💳 Paid & HTTP 402 MCP Directory (Daily)** | {parse_paid_summary(paid_md)} | [Live Index](benchmarks/leaderboards/paid-mcp-402.md) · [Web](https://botpolis.ai/mcp-servers/paid) |",
+        f"| **🚨 MCP Security & Outage Radar (Daily)** | {parse_alerts_summary(alerts_md)} | [Live Radar](benchmarks/leaderboards/mcp-security-radar.md) · [JSON](benchmarks/data/mcp-alerts-recent.json) |",
         end_tag,
     ])
     new_text = re.sub(
@@ -409,6 +434,9 @@ def main() -> int:
     mb_csv = fetch_text(ENDPOINTS["model_board_csv"])
     sm = json.loads(fetch_text(ENDPOINTS["studio_models"]))
     ms = json.loads(fetch_text(ENDPOINTS["mcp_state"]))
+    paid_md = fetch_text(ENDPOINTS["mcp_paid_md"])
+    alerts_md = fetch_text(ENDPOINTS["mcp_alerts_md"])
+    alerts_json = json.loads(fetch_text(ENDPOINTS["mcp_alerts_json"]))
 
     assert gd.get("data", {}).get("board"), "goal-drift board empty"
     assert mb.get("models"), "model-board models empty"
@@ -420,6 +448,7 @@ def main() -> int:
     (DATA_DIR / "model-board.csv").write_text(mb_csv, encoding="utf-8")
     write_json(DATA_DIR / "studio-models.json", sm)
     write_json(DATA_DIR / "mcp-ecosystem-state.json", ms)
+    write_json(DATA_DIR / "mcp-alerts-recent.json", alerts_json)
 
     gd_full, gd_sum = render_goal_drift(gd)
     mb_full, mb_sum = render_model_board(mb)
@@ -430,18 +459,21 @@ def main() -> int:
     (LB_DIR / "llm-reliability.md").write_text(mb_full, encoding="utf-8")
     (LB_DIR / "studio-creation.md").write_text(sm_full, encoding="utf-8")
     (LB_DIR / "mcp-ecosystem.md").write_text(ms_full, encoding="utf-8")
+    (LB_DIR / "paid-mcp-402.md").write_text(paid_md, encoding="utf-8")
+    (LB_DIR / "mcp-security-radar.md").write_text(alerts_md, encoding="utf-8")
 
     (BENCH_DIR / "README.md").write_text(
         render_benchmarks_readme(gd, mb, sm, ms, gd_sum, mb_sum, sm_sum, ms_sum),
         encoding="utf-8",
     )
-    update_root_readme_snapshot(gd, mb, sm, ms)
+    update_root_readme_snapshot(gd, mb, sm, ms, paid_md, alerts_md)
 
     print(
         f"Synced OK: goal-drift={len(gd['data']['board'])}, "
         f"model-board={len(mb['models'])}, "
         f"studio={len(sm['models'])}, "
-        f"mcp-total={ms['data']['Total']}"
+        f"mcp-total={ms['data']['Total']}, "
+        f"paid-md={len(paid_md)}B, alerts-md={len(alerts_md)}B"
     )
     return 0
 

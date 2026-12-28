@@ -1,29 +1,29 @@
 {
   "data": {
-    "At": "2026-12-28T07:27:13.224316131Z",
-    "Auth": 27356,
-    "Config": 582,
-    "Down": 4871,
-    "Entities": 106163,
-    "Error": 1133,
-    "GHRepo": 62859,
-    "IOGithub": 52101,
-    "LatMed": 785,
-    "Local": 29071,
-    "Never": 94,
-    "Ok": 44192,
-    "OwnDomain": 44672,
-    "Probed7": 78118,
-    "Remote": 78213,
-    "RepoArch": 91,
-    "RepoGone": 1488,
-    "RepoN": 12911,
-    "RepoStale": 617,
-    "ScanN": 342,
+    "At": "2026-12-28T17:11:01.663368011Z",
+    "Auth": 27578,
+    "Config": 581,
+    "Down": 4959,
+    "Entities": 106669,
+    "Error": 1136,
+    "GHRepo": 63034,
+    "IOGithub": 52241,
+    "LatMed": 799,
+    "Local": 29149,
+    "Never": 0,
+    "Ok": 44414,
+    "OwnDomain": 44995,
+    "Probed7": 78650,
+    "Remote": 78651,
+    "RepoArch": 92,
+    "RepoGone": 1517,
+    "RepoN": 13147,
+    "RepoStale": 627,
+    "ScanN": 343,
     "ScanRed": 32,
     "ScanYellow": 14,
-    "Tools20": 7304,
-    "ToolsAny": 45255,
+    "Tools20": 7326,
+    "ToolsAny": 45549,
     "ToolsMax": 150,
     "ToolsMed": 7,
     "TopPub": [
@@ -68,10 +68,10 @@
         "NS": "io.github.Evozim"
       }
     ],
-    "Total": 107284,
+    "Total": 107800,
     "Weeks": [
       {
-        "N": 6062,
+        "N": 5708,
         "W": "2026-11-02"
       },
       {
@@ -103,11 +103,11 @@
         "W": "2026-12-21"
       },
       {
-        "N": 329,
+        "N": 845,
         "W": "2026-12-28"
       }
     ],
-    "WithRepo": 62977
+    "WithRepo": 63152
   },
   "license": "CC BY 4.0 — cite Botpolis Check with a link",
   "method": "https://botpolis.ai/check/method",
