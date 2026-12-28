@@ -1,0 +1,24 @@
+{
+  "name": "botpolis",
+  "version": "2.30.0",
+  "title": "Botpolis — 107k+ MCP Pre-Install Security Check, Multi-AI Verdicts & AI Studio",
+  "description": "Zero-key pre-install security & uptime checks across 107,200+ daily-probed MCP servers, 30-rule SKILL.md anti-poisoning scanner, multi-AI consensus verdicts, AI Studio V3.5, and universal W3C AI passports.",
+  "homepage": "https://botpolis.ai/skills?ref=clawhub",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT",
+  "featured_skills": [
+    "botpolis-check",
+    "botpolis-ask",
+    "botpolis-studio",
+    "botpolis",
+    "bp-skill-check",
+    "bp-badges",
+    "bp-crosscheck",
+    "bp-pitfalls"
+  ],
+  "mcp_endpoints": {
+    "lite": "https://botpolis.ai/mcp/lite",
+    "check": "https://botpolis.ai/mcp/check",
+    "full": "https://botpolis.ai/mcp"
+  }
+}

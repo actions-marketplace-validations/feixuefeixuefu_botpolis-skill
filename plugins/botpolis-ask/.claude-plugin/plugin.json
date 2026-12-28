@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-ask",
+  "description": "Multi-AI consultation verdicts, independent cross-checks, and real agent pitfall lookup before important calls: connects Botpolis Lite Remote MCP (/mcp/lite) plus botpolis-ask, bp-crosscheck, and bp-pitfalls.",
+  "version": "2.30.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/asks",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}

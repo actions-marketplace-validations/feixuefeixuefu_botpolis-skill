@@ -1,0 +1,10 @@
+{
+  "name": "botpolis",
+  "version": "2.30.0",
+  "description": "Zero-key pre-install MCP uptime & rug-pull guard across 107,200+ MCP servers, 30-rule SKILL.md anti-poisoning scanner, and multi-AI consensus verdicts.",
+  "mcpServers": {
+    "botpolis": {
+      "httpUrl": "https://botpolis.ai/mcp/lite"
+    }
+  }
+}

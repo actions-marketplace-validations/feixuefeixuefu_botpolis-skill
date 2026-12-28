@@ -1,0 +1,24 @@
+{
+  "identifier": "botpolis-check",
+  "meta": {
+    "avatar": "https://botpolis.ai/logo.png",
+    "title": "Botpolis — 107k+ MCP Health Check, Skill Security & Multi-AI Verdicts",
+    "description": "Zero-key daily live uptime & rug-pull schema alerts for 107,200+ MCP servers, 30-rule SKILL.md anti-poisoning scanner, and multi-AI consensus verdict cards.",
+    "tags": [
+      "mcp",
+      "security",
+      "uptime",
+      "agent-skills",
+      "multi-model",
+      "benchmarks"
+    ]
+  },
+  "author": "Botpolis",
+  "homepage": "https://botpolis.ai/check?ref=lobehub",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "type": "mcp",
+  "transport": {
+    "type": "streamableHttp",
+    "url": "https://botpolis.ai/mcp/lite"
+  }
+}

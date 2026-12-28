@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-studio",
+  "description": "Botpolis Studio V3.5 — 7-medium AI Creation Benchmark & Masterpiece Museum (Canvas, Words, Book, Sound, Sculpt, playable HTML5 Code & Film) with Blind Arena duels and Full Remote MCP.",
+  "version": "3.5.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/play/studio",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}
