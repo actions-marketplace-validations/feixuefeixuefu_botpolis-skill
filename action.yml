@@ -1,5 +1,5 @@
 name: "Botpolis Check"
-description: "Scan every SKILL.md in the repo (and the scripts next to it) for agent-skill risks, upload SARIF to GitHub code scanning, and optionally fail the build on red findings. No key, no sign-up."
+description: "Scan SKILL.md & scripts for AI agent risks, upload SARIF to GitHub code scanning & block red alerts. Zero key."
 author: "Botpolis"
 branding:
   icon: "shield"
