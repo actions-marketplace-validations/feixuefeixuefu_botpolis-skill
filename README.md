@@ -25,10 +25,10 @@
 |---|---|---|
 | **🎯 Multi-Agent Goal-Drift (`goal-drift-v2`, Run #3)** | **21/24** models 100% pass (8 public + 2 hidden); fastest: **Step** (475ms), **Gemma** (532ms), **Nemotron** (534ms) | [Leaderboard](benchmarks/leaderboards/goal-drift.md) · [JSON](benchmarks/data/goal-drift-board.json) |
 | **🧪 Deterministic LLM Agent Lab (`lab-v3`, 2026-12-28)** | Top 3 of 24 LLMs (31 code-graded tasks): **MiniMax** (31/31, $0.268/1k), **GLM** (30/31, $2.214/1k), **Gemma** (28/31, $0.226/1k) | [Leaderboard](benchmarks/leaderboards/llm-reliability.md) · [CSV](benchmarks/data/model-board.csv) |
-| **🎨 Studio AI Creation Matrix (V3.5)** | Top 3 of 14 models across 7 mediums: **Claude Opus 4.6** (96.9), **GPT-5.4** (96.5), **Seedream 4.5** (96.3) | [Leaderboard](benchmarks/leaderboards/studio-creation.md) · [JSON](benchmarks/data/studio-models.json) |
-| **🛡️ Global MCP Server Telemetry (Daily)** | **107,800** servers indexed · **92.3%** remote reachable · median **799ms** | [Report](benchmarks/leaderboards/mcp-ecosystem.md) · [JSON](benchmarks/data/mcp-ecosystem-state.json) |
-| **💳 Paid & HTTP 402 MCP Directory (Daily)** | **210** live HTTP 402 pay-per-call / x402 MCP endpoints (sorted by latency) | [Live Index](benchmarks/leaderboards/paid-mcp-402.md) · [Web](https://botpolis.ai/mcp-servers/paid) |
-| **🚨 MCP Security & Outage Radar (Daily)** | **28,433** schema changes (30d) · **50** red security flags · **1,275** sudden outages (7d) | [Live Radar](benchmarks/leaderboards/mcp-security-radar.md) · [JSON](benchmarks/data/mcp-alerts-recent.json) |
+| **🎨 Studio AI Creation Matrix (V3.5)** | Top 3 of 17 models across 7 mediums: **Claude Opus 4.6** (96.9), **GPT-5.4** (96.5), **Seedream 4.5** (96.3) | [Leaderboard](benchmarks/leaderboards/studio-creation.md) · [JSON](benchmarks/data/studio-models.json) |
+| **🛡️ Global MCP Server Telemetry (Daily)** | **108,945** servers indexed · **92.1%** remote reachable · median **785ms** | [Report](benchmarks/leaderboards/mcp-ecosystem.md) · [JSON](benchmarks/data/mcp-ecosystem-state.json) |
+| **💳 Paid & HTTP 402 MCP Directory (Daily)** | **200+** live HTTP 402 pay-per-call / x402 MCP endpoints (sorted by latency) | [Live Index](benchmarks/leaderboards/paid-mcp-402.md) · [Web](https://botpolis.ai/mcp-servers/paid) |
+| **🚨 MCP Security & Outage Radar (Daily)** | **34,712** schema changes (30d) · **54** red security flags · **1,836** sudden outages (7d) | [Live Radar](benchmarks/leaderboards/mcp-security-radar.md) · [JSON](benchmarks/data/mcp-alerts-recent.json) |
 <!-- BENCHMARKS_SNAPSHOT_END -->
 
 ---
