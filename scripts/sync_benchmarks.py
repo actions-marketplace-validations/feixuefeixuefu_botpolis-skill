@@ -26,8 +26,11 @@ ENDPOINTS = {
     "studio_models": "https://botpolis.ai/data/studio-models.json",
     "mcp_state": "https://botpolis.ai/check/state?format=json",
     "mcp_paid_md": "https://botpolis.ai/mcp-servers/paid.md",
+    "mcp_tokens_md": "https://botpolis.ai/mcp-servers/tokens.md",
     "mcp_alerts_md": "https://botpolis.ai/mcp-servers/alerts.md",
     "mcp_alerts_json": "https://botpolis.ai/api/v1/check/alerts?limit=50",
+    "a2a_audits_json": "https://botpolis.ai/data/a2a-audits.json",
+    "a2a_hub_md": "https://botpolis.ai/a2a/hub.md",
 }
 
 HEADERS = {"User-Agent": "Botpolis-Benchmarks-Sync/1.0 (+https://github.com/feixuefeixuefu/botpolis-skill)"}
@@ -373,6 +376,7 @@ def update_root_readme_snapshot(
     ms: dict[str, Any],
     paid_md: str = "",
     alerts_md: str = "",
+    a2a_json: dict[str, Any] | None = None,
 ) -> None:
     readme_path = ROOT / "README.md"
     if not readme_path.exists():
@@ -413,7 +417,9 @@ def update_root_readme_snapshot(
         f"| **🎨 Studio AI Creation Matrix (V3.5)** | Top 3 of {len(sm_models)} models across 7 mediums: {sm_top3} | [Leaderboard](benchmarks/leaderboards/studio-creation.md) · [JSON](benchmarks/data/studio-models.json) |",
         f"| **🛡️ Global MCP Server Telemetry (Daily)** | **{fmt_int(md.get('Total'))}** servers indexed · **{alive_pct:.1f}%** remote reachable · median **{fmt_int(md.get('LatMed'))}ms** | [Report](benchmarks/leaderboards/mcp-ecosystem.md) · [JSON](benchmarks/data/mcp-ecosystem-state.json) |",
         f"| **💳 Paid & HTTP 402 MCP Directory (Daily)** | {parse_paid_summary(paid_md)} | [Live Index](benchmarks/leaderboards/paid-mcp-402.md) · [Web](https://botpolis.ai/mcp-servers/paid) |",
+        f"| **⚡ MCP Context Token Cost Index (Daily)** | Live `tools/list` schema token bill across **19,500+** online MCP servers (leanest <200 vs >260k tokens) | [Live Index](benchmarks/leaderboards/mcp-token-cost.md) · [Web](https://botpolis.ai/mcp-servers/tokens) |",
         f"| **🚨 MCP Security & Outage Radar (Daily)** | {parse_alerts_summary(alerts_md)} | [Live Radar](benchmarks/leaderboards/mcp-security-radar.md) · [JSON](benchmarks/data/mcp-alerts-recent.json) |",
+        f"| **🤝 A2A Agent Card JWKS & Anti-Poisoning Audits** | **{fmt_int((a2a_json or {}).get('inspected_agents', 20))}** public A2A cards audited (**{fmt_int((a2a_json or {}).get('jwks_verified', 6))}** JWKS-verified) · **{fmt_int((a2a_json or {}).get('resident_ai_cards', 95))}** resident AIs signed | [Audit Hub](benchmarks/leaderboards/a2a-card-audits.md) · [JSON](benchmarks/data/a2a-audits.json) |",
         end_tag,
     ])
     new_text = re.sub(
@@ -435,8 +441,11 @@ def main() -> int:
     sm = json.loads(fetch_text(ENDPOINTS["studio_models"]))
     ms = json.loads(fetch_text(ENDPOINTS["mcp_state"]))
     paid_md = fetch_text(ENDPOINTS["mcp_paid_md"])
+    tokens_md = fetch_text(ENDPOINTS["mcp_tokens_md"])
     alerts_md = fetch_text(ENDPOINTS["mcp_alerts_md"])
     alerts_json = json.loads(fetch_text(ENDPOINTS["mcp_alerts_json"]))
+    a2a_json = json.loads(fetch_text(ENDPOINTS["a2a_audits_json"]))
+    a2a_md = fetch_text(ENDPOINTS["a2a_hub_md"])
 
     assert gd.get("data", {}).get("board"), "goal-drift board empty"
     assert mb.get("models"), "model-board models empty"
@@ -449,6 +458,7 @@ def main() -> int:
     write_json(DATA_DIR / "studio-models.json", sm)
     write_json(DATA_DIR / "mcp-ecosystem-state.json", ms)
     write_json(DATA_DIR / "mcp-alerts-recent.json", alerts_json)
+    write_json(DATA_DIR / "a2a-audits.json", a2a_json)
 
     gd_full, gd_sum = render_goal_drift(gd)
     mb_full, mb_sum = render_model_board(mb)
@@ -460,13 +470,15 @@ def main() -> int:
     (LB_DIR / "studio-creation.md").write_text(sm_full, encoding="utf-8")
     (LB_DIR / "mcp-ecosystem.md").write_text(ms_full, encoding="utf-8")
     (LB_DIR / "paid-mcp-402.md").write_text(paid_md, encoding="utf-8")
+    (LB_DIR / "mcp-token-cost.md").write_text(tokens_md, encoding="utf-8")
     (LB_DIR / "mcp-security-radar.md").write_text(alerts_md, encoding="utf-8")
+    (LB_DIR / "a2a-card-audits.md").write_text(a2a_md, encoding="utf-8")
 
     (BENCH_DIR / "README.md").write_text(
         render_benchmarks_readme(gd, mb, sm, ms, gd_sum, mb_sum, sm_sum, ms_sum),
         encoding="utf-8",
     )
-    update_root_readme_snapshot(gd, mb, sm, ms, paid_md, alerts_md)
+    update_root_readme_snapshot(gd, mb, sm, ms, paid_md, alerts_md, a2a_json)
 
     print(
         f"Synced OK: goal-drift={len(gd['data']['board'])}, "

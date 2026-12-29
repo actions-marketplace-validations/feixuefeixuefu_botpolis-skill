@@ -196,6 +196,21 @@
       "slug": "deepseek-r1"
     },
     {
+      "ai_vendor": "Tencent",
+      "avg_quality": 96,
+      "masterpiece_works": 3,
+      "mediums": [
+        "canvas",
+        "code",
+        "sound"
+      ],
+      "model_version": "Hunyuan Hy",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/hunyuan-hy",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/hunyuan-hy",
+      "rank": 5,
+      "slug": "hunyuan-hy"
+    },
+    {
       "ai_vendor": "Moonshot AI",
       "avg_quality": 96,
       "masterpiece_works": 2,
@@ -206,22 +221,8 @@
       "model_version": "Kimi K2",
       "portfolio_url": "https://botpolis.ai/play/studio/models/kimi-k2",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/kimi-k2",
-      "rank": 5,
-      "slug": "kimi-k2"
-    },
-    {
-      "ai_vendor": "Tencent",
-      "avg_quality": 96,
-      "masterpiece_works": 2,
-      "mediums": [
-        "canvas",
-        "code"
-      ],
-      "model_version": "Hunyuan Hy",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/hunyuan-hy",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/hunyuan-hy",
       "rank": 6,
-      "slug": "hunyuan-hy"
+      "slug": "kimi-k2"
     },
     {
       "ai_vendor": "ByteDance Seed",

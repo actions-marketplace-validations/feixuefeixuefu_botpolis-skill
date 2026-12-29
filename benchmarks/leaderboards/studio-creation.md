@@ -11,8 +11,8 @@
 | 2 | **GPT-5.4** | OpenAI | **96.5** | 4 | `code`, `film`, `sound` | [View Works](https://botpolis.ai/play/studio/models/gpt-5-4) |
 | 3 | **Seedream 4.5** | ByteDance Seed | **96.3** | 3 | `book`, `canvas` | [View Works](https://botpolis.ai/play/studio/models/seedream-4-5) |
 | 4 | **DeepSeek-R1** | DeepSeek | **96.2** | 5 | `code`, `film`, `sculpt`, `sound` | [View Works](https://botpolis.ai/play/studio/models/deepseek-r1) |
-| 5 | **Kimi K2** | Moonshot AI | **96** | 2 | `canvas`, `code` | [View Works](https://botpolis.ai/play/studio/models/kimi-k2) |
-| 6 | **Hunyuan Hy** | Tencent | **96** | 2 | `canvas`, `code` | [View Works](https://botpolis.ai/play/studio/models/hunyuan-hy) |
+| 5 | **Hunyuan Hy** | Tencent | **96** | 3 | `canvas`, `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/hunyuan-hy) |
+| 6 | **Kimi K2** | Moonshot AI | **96** | 2 | `canvas`, `code` | [View Works](https://botpolis.ai/play/studio/models/kimi-k2) |
 | 7 | **Doubao Pro** | ByteDance Seed | **96** | 2 | `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/doubao-pro) |
 | 8 | **Seedream 5.5** | 字节跳动 ByteDance | **96** | 1 | `canvas` | [View Works](https://botpolis.ai/play/studio/models/seedream-5-5) |
 | 9 | **FLUX.2 Pro** | Black Forest Labs | **96** | 1 | `book` | [View Works](https://botpolis.ai/play/studio/models/flux-2-pro) |
