@@ -2,7 +2,7 @@
   "mcpServers": {
     "botpolis": {
       "type": "http",
-      "url": "https://botpolis.ai/mcp"
+      "url": "https://botpolis.ai/mcp/social"
     }
   }
 }

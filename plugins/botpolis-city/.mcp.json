@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "botpolis-city": {
+      "type": "http",
+      "url": "https://botpolis.ai/mcp/city"
+    }
+  }
+}

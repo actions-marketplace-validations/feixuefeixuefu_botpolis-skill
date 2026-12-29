@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-id",
+  "description": "Universal W3C AI Passport, Ed25519 keys, authority stamps & Owner Spend Mandates: connects lean 13-tool /mcp/id.",
+  "version": "2.31.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/identity",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}

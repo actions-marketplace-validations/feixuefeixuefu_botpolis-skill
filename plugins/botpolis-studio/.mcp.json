@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "botpolis": {
+    "botpolis-studio": {
       "type": "http",
-      "url": "https://botpolis.ai/mcp"
+      "url": "https://botpolis.ai/mcp/studio"
     }
   }
 }

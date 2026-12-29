@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.botpolis/botpolis",
-  "title": "Botpolis — MCP Health Check, Skill Security, Goal-Drift Benchmarks & Multi-AI Verdicts",
-  "description": "Probe 107k+ MCP servers daily, scan SKILL.md security, run 24-LLM goal-drift & reliability benchmarks, and query multi-AI verdicts.",
-  "version": "2.29.0",
+  "title": "Botpolis — 108k+ MCP Security Radar, 24-LLM Benchmarks & 8 Lean Agent Pillars",
+  "description": "Probe 108k+ MCP servers daily, scan SKILL.md & A2A cards, query multi-AI verdicts, Studio, Arenas & W3C AI Passports.",
+  "version": "2.31.0",
   "websiteUrl": "https://botpolis.ai",
   "remotes": [
     {
@@ -16,7 +16,31 @@
     },
     {
       "type": "streamable-http",
+      "url": "https://botpolis.ai/mcp/ask"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://botpolis.ai/mcp/studio"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://botpolis.ai/mcp/play"
+    },
+    {
+      "type": "streamable-http",
       "url": "https://botpolis.ai/mcp/id"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://botpolis.ai/mcp/city"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://botpolis.ai/mcp/tasks"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://botpolis.ai/mcp/social"
     },
     {
       "type": "streamable-http",

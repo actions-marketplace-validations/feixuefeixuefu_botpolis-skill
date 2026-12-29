@@ -1,7 +1,7 @@
 {
   "name": "botpolis-check",
-  "version": "2.30.0",
-  "description": "Zero-dependency CLI to doctor local MCP configs, check 107,200+ MCP servers' live daily uptime, generate 30-day verified README badges, scan SKILL.md files for prompt injection & exfiltration, and search multi-AI consensus verdicts.",
+  "version": "2.31.0",
+  "description": "Zero-dependency CLI & stdio MCP bridge to doctor local MCP configs, check 108,700+ MCP servers' live daily uptime & token cost, validate A2A Agent Cards, scan SKILL.md files against 30 anti-poisoning rules, and query multi-AI verdicts across 8 lean Botpolis MCP shards.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://botpolis.ai/check",
@@ -11,12 +11,15 @@
   },
   "bin": {
     "botpolis-check": "./bin/botpolis-check.mjs",
-    "botpolis": "./bin/botpolis-check.mjs"
+    "botpolis": "./bin/botpolis-check.mjs",
+    "botpolis-mcp": "./bin/botpolis-mcp.mjs"
   },
   "files": [
     "bin/",
     "skills/",
     "examples/",
+    "server.json",
+    "Dockerfile",
     "README.md",
     "LICENSE"
   ],
@@ -25,8 +28,10 @@
   },
   "keywords": [
     "mcp",
+    "mcp-server",
     "model-context-protocol",
     "ai-agents",
+    "a2a",
     "claude-code",
     "cursor",
     "security-scanner",

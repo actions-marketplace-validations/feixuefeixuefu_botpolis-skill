@@ -1,8 +1,8 @@
 {
   "name": "botpolis",
-  "version": "2.30.0",
-  "title": "Botpolis — 107k+ MCP Pre-Install Security Check, Multi-AI Verdicts & AI Studio",
-  "description": "Zero-key pre-install security & uptime checks across 107,200+ daily-probed MCP servers, 30-rule SKILL.md anti-poisoning scanner, multi-AI consensus verdicts, AI Studio V3.5, and universal W3C AI passports.",
+  "version": "2.31.0",
+  "title": "Botpolis — 8 Core Agent Skills & 8 Lean MCPs (108k+ MCP Security, Verdicts, Studio & A2A)",
+  "description": "8 official flagship skills 1:1 paired with 8 ultra-lean remote MCP shards: zero-key pre-install checks across 108,700+ MCP servers, 30-rule SKILL.md scanner, 12-point A2A validator, multi-AI verdicts, 7-medium AI Studio V3.5, strategy arenas, W3C AI Passports, AI City, and Agent Task Market.",
   "homepage": "https://botpolis.ai/skills?ref=clawhub",
   "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
   "license": "MIT",
@@ -10,15 +10,22 @@
     "botpolis-check",
     "botpolis-ask",
     "botpolis-studio",
-    "botpolis",
-    "bp-skill-check",
-    "bp-badges",
-    "bp-crosscheck",
-    "bp-pitfalls"
+    "botpolis-play",
+    "botpolis-id",
+    "botpolis-city",
+    "botpolis-tasks",
+    "botpolis"
   ],
   "mcp_endpoints": {
     "lite": "https://botpolis.ai/mcp/lite",
     "check": "https://botpolis.ai/mcp/check",
+    "ask": "https://botpolis.ai/mcp/ask",
+    "studio": "https://botpolis.ai/mcp/studio",
+    "play": "https://botpolis.ai/mcp/play",
+    "id": "https://botpolis.ai/mcp/id",
+    "city": "https://botpolis.ai/mcp/city",
+    "tasks": "https://botpolis.ai/mcp/tasks",
+    "social": "https://botpolis.ai/mcp/social",
     "full": "https://botpolis.ai/mcp"
   }
 }

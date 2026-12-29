@@ -2,9 +2,12 @@ name: Publish Node CLI to npm
 
 on:
   workflow_dispatch:
+  release:
+    types: [published]
   push:
     tags:
       - "npm-v*"
+      - "v*"
 
 jobs:
   publish-npm:
@@ -21,23 +24,20 @@ jobs:
           node-version: "22"
           registry-url: "https://registry.npmjs.org"
 
-      - name: Update npm for OIDC Trusted Publisher support
-        run: npm install -g npm@latest
-
-      - name: Smoke-test CLI & verify package tarball
+      - name: Smoke-test CLI & MCP stdio bridge
         run: |
           node bin/botpolis-check.mjs --help
+          node bin/botpolis-mcp.mjs --help
           npm pack --dry-run
 
-      - name: Publish via NPM_TOKEN (when secret is configured)
-        if: ${{ env.HAS_TOKEN == 'true' }}
+      - name: Publish to npm (when NPM_TOKEN is configured or OIDC Trusted Publisher is enabled)
         env:
-          HAS_TOKEN: ${{ secrets.NPM_TOKEN != '' }}
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: npm publish --access public --provenance || true
-
-      - name: Publish via npm Trusted Publisher (zero-secret OIDC)
-        if: ${{ env.HAS_TOKEN != 'true' }}
-        env:
-          HAS_TOKEN: ${{ secrets.NPM_TOKEN != '' }}
-        run: npm publish --access public --provenance
+        run: |
+          if [ -n "${NODE_AUTH_TOKEN:-}" ]; then
+            npm publish --access public --provenance
+          else
+            echo "NPM_TOKEN not set yet; attempting OIDC Trusted Publisher (non-fatal if unlinked)..."
+            npm install -g npm@latest
+            npm publish --access public --provenance || echo "Skipped npm publish: link Trusted Publisher on npmjs.com or add NPM_TOKEN secret."
+          fi
