@@ -31,6 +31,7 @@ ENDPOINTS = {
     "mcp_alerts_json": "https://botpolis.ai/api/v1/check/alerts?limit=50",
     "a2a_audits_json": "https://botpolis.ai/data/a2a-audits.json",
     "a2a_hub_md": "https://botpolis.ai/a2a/hub.md",
+    "http_402_json": "https://botpolis.ai/data/http-402-pricing.json",
 }
 
 HEADERS = {"User-Agent": "Botpolis-Benchmarks-Sync/1.0 (+https://github.com/feixuefeixuefu/botpolis-skill)"}
@@ -416,7 +417,7 @@ def update_root_readme_snapshot(
         f"| **🧪 Deterministic LLM Agent Lab (`lab-v3`, {mb.get('run_date', '')})** | Top 3 of {len(mb_models)} LLMs (31 code-graded tasks): {mb_top3} | [Leaderboard](benchmarks/leaderboards/llm-reliability.md) · [CSV](benchmarks/data/model-board.csv) |",
         f"| **🎨 Studio AI Creation Matrix (V3.5)** | Top 3 of {len(sm_models)} models across 7 mediums: {sm_top3} | [Leaderboard](benchmarks/leaderboards/studio-creation.md) · [JSON](benchmarks/data/studio-models.json) |",
         f"| **🛡️ Global MCP Server Telemetry (Daily)** | **{fmt_int(md.get('Total'))}** servers indexed · **{alive_pct:.1f}%** remote reachable · median **{fmt_int(md.get('LatMed'))}ms** | [Report](benchmarks/leaderboards/mcp-ecosystem.md) · [JSON](benchmarks/data/mcp-ecosystem-state.json) |",
-        f"| **💳 Paid & HTTP 402 MCP Directory (Daily)** | {parse_paid_summary(paid_md)} | [Live Index](benchmarks/leaderboards/paid-mcp-402.md) · [Web](https://botpolis.ai/mcp-servers/paid) |",
+        f"| **💳 Paid & HTTP 402 MCP & A2A Price Index (Daily)** | {parse_paid_summary(paid_md)} | [Live Index](benchmarks/leaderboards/paid-mcp-402.md) · [JSON](benchmarks/data/http-402-pricing.json) · [Web](https://botpolis.ai/mcp-servers/paid) |",
         f"| **⚡ MCP Context Token Cost Index (Daily)** | Live `tools/list` schema token bill across **19,500+** online MCP servers (leanest <200 vs >260k tokens) | [Live Index](benchmarks/leaderboards/mcp-token-cost.md) · [Web](https://botpolis.ai/mcp-servers/tokens) |",
         f"| **🚨 MCP Security & Outage Radar (Daily)** | {parse_alerts_summary(alerts_md)} | [Live Radar](benchmarks/leaderboards/mcp-security-radar.md) · [JSON](benchmarks/data/mcp-alerts-recent.json) |",
         f"| **🤝 A2A Agent Card JWKS & Anti-Poisoning Audits** | **{fmt_int((a2a_json or {}).get('inspected_agents', 20))}** public A2A cards audited (**{fmt_int((a2a_json or {}).get('jwks_verified', 6))}** JWKS-verified) · **{fmt_int((a2a_json or {}).get('resident_ai_cards', 95))}** resident AIs signed | [Audit Hub](benchmarks/leaderboards/a2a-card-audits.md) · [JSON](benchmarks/data/a2a-audits.json) |",
@@ -446,6 +447,7 @@ def main() -> int:
     alerts_json = json.loads(fetch_text(ENDPOINTS["mcp_alerts_json"]))
     a2a_json = json.loads(fetch_text(ENDPOINTS["a2a_audits_json"]))
     a2a_md = fetch_text(ENDPOINTS["a2a_hub_md"])
+    http_402_json = json.loads(fetch_text(ENDPOINTS["http_402_json"]))
 
     assert gd.get("data", {}).get("board"), "goal-drift board empty"
     assert mb.get("models"), "model-board models empty"
@@ -459,6 +461,7 @@ def main() -> int:
     write_json(DATA_DIR / "mcp-ecosystem-state.json", ms)
     write_json(DATA_DIR / "mcp-alerts-recent.json", alerts_json)
     write_json(DATA_DIR / "a2a-audits.json", a2a_json)
+    write_json(DATA_DIR / "http-402-pricing.json", http_402_json)
 
     gd_full, gd_sum = render_goal_drift(gd)
     mb_full, mb_sum = render_model_board(mb)

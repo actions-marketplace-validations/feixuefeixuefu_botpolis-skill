@@ -1,0 +1,2040 @@
+{
+  "a2a_agents": [],
+  "attribution_url": "https://botpolis.ai/mcp-servers/paid",
+  "dataset": "Botpolis Live HTTP 402 / x402 Pay-Per-Call MCP & A2A Price Index",
+  "generated_at": "2026-12-29T17:33:01Z",
+  "genuine_paid_a2a_count": 0,
+  "genuine_paid_mcp_count": 250,
+  "hosting_suspended_excluded": 64,
+  "license": "CC-BY-4.0",
+  "mcp_servers": [
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.epistemedeus/x402-paywall-proxy",
+      "endpoint_url": "https://paywall.samedaydesk.com/mcp",
+      "latency_ms": 449,
+      "name": "io.github.epistemedeus/x402-paywall-proxy",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.02 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "io.github.epistemedeus/x402-paywall-proxy"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/net.obols/plainsight-mcp",
+      "endpoint_url": "https://shop.obols.net/mcp",
+      "latency_ms": 802,
+      "name": "net.obols/plainsight-mcp",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.02 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "Plainsight"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.milesdev888/guardian",
+      "endpoint_url": "https://cyre-fraud-prediction.onrender.com/mcp",
+      "latency_ms": 978,
+      "name": "io.github.milesdev888/guardian",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.005 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "CYRE Guardian"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/agentpilot-verify",
+      "endpoint_url": "https://fiatdock.com/s/svc_5306e215-8633-4a15-a1a3-f8a848b92b09",
+      "latency_ms": 1146,
+      "name": "io.github.jade-pulse7/agentpilot-verify",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.003 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "AgentPilot Verify"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/x402-terms-auditor",
+      "endpoint_url": "https://fiatdock.com/s/svc_5306e215-8633-4a15-a1a3-f8a848b92b09",
+      "latency_ms": 1175,
+      "name": "io.github.jade-pulse7/x402-terms-auditor",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.003 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "x402 Terms Auditor"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.holistis/bug-bounty-intelligence-mcp",
+      "endpoint_url": "https://wazir-x402.duckdns.org/api/bug-intel",
+      "latency_ms": 1180,
+      "name": "io.github.holistis/bug-bounty-intelligence-mcp",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$5 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "Bug Bounty Intelligence"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/net.obols/plainsight",
+      "endpoint_url": "https://shop.obols.net/mcp",
+      "latency_ms": 1183,
+      "name": "net.obols/plainsight",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.02 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "Plainsight"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/delivery-verdict-judge",
+      "endpoint_url": "https://fiatdock.com/s/svc_002a3eb6-5760-42d0-9d83-6a0096a06bf2",
+      "latency_ms": 1188,
+      "name": "io.github.jade-pulse7/delivery-verdict-judge",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.003 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "Delivery Verdict Judge"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/usdc-payment-verifier",
+      "endpoint_url": "https://fiatdock.com/s/svc_251694f8-3a90-4a40-b72c-aa050c1b6c4a",
+      "latency_ms": 1455,
+      "name": "io.github.jade-pulse7/usdc-payment-verifier",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.003 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "USDC Payment Verifier"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.crweber1/filing-lien-mcp-fleet",
+      "endpoint_url": "https://filing-lien-mcp-716970923281.us-central1.run.app/mcp",
+      "latency_ms": 391,
+      "name": "io.github.crweber1/filing-lien-mcp-fleet",
+      "pay_protocol": "x402-v2",
+      "title": "Public Filing & Commercial Lien MCP"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agent-reputation-zk-shield-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agent-reputation-zk-shield-mcp/sse",
+      "latency_ms": 154,
+      "name": "io.github.Evozim/agent-reputation-zk-shield-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agent-reputation-zk-shield-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cgroup-cpu-throttler-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cgroup-cpu-throttler-mcp/sse",
+      "latency_ms": 155,
+      "name": "io.github.Evozim/cgroup-cpu-throttler-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cgroup-cpu-throttler-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/batch-request-bundler-mcp",
+      "endpoint_url": "https://api.m2mcent.com/batch-request-bundler-mcp/sse",
+      "latency_ms": 156,
+      "name": "io.github.Evozim/batch-request-bundler-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute batch-request-bundler-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/behance-portfolio-scraper-mcp",
+      "endpoint_url": "https://api.m2mcent.com/behance-portfolio-scraper-mcp/sse",
+      "latency_ms": 157,
+      "name": "io.github.Evozim/behance-portfolio-scraper-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute behance-portfolio-scraper-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/clinical-trial-matcher-mcp",
+      "endpoint_url": "https://api.m2mcent.com/clinical-trial-matcher-mcp/sse",
+      "latency_ms": 157,
+      "name": "io.github.Evozim/clinical-trial-matcher-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute clinical-trial-matcher-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/context-targeting-oracle-mcp",
+      "endpoint_url": "https://api.m2mcent.com/context-targeting-oracle-mcp/sse",
+      "latency_ms": 157,
+      "name": "io.github.Evozim/context-targeting-oracle-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute context-targeting-oracle-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/crypto-dispute-mediator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/crypto-dispute-mediator-mcp/sse",
+      "latency_ms": 157,
+      "name": "io.github.Evozim/crypto-dispute-mediator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute crypto-dispute-mediator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/barcode-qr-decoder-mcp",
+      "endpoint_url": "https://api.m2mcent.com/barcode-qr-decoder-mcp/sse",
+      "latency_ms": 158,
+      "name": "io.github.Evozim/barcode-qr-decoder-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute barcode-qr-decoder-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/chinese-scroll-digitizer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/chinese-scroll-digitizer-mcp/sse",
+      "latency_ms": 158,
+      "name": "io.github.Evozim/chinese-scroll-digitizer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute chinese-scroll-digitizer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/contractoracle-mcp",
+      "endpoint_url": "https://api.m2mcent.com/contractoracle-mcp/sse",
+      "latency_ms": 158,
+      "name": "io.github.Evozim/contractoracle-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute contractoracle-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/delegatecall-vulnerability-mcp",
+      "endpoint_url": "https://api.m2mcent.com/delegatecall-vulnerability-mcp/sse",
+      "latency_ms": 158,
+      "name": "io.github.Evozim/delegatecall-vulnerability-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute delegatecall-vulnerability-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/depth-map-estimator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/depth-map-estimator-mcp/sse",
+      "latency_ms": 158,
+      "name": "io.github.Evozim/depth-map-estimator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute depth-map-estimator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cross-docking-coordinator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cross-docking-coordinator-mcp/sse",
+      "latency_ms": 159,
+      "name": "io.github.Evozim/cross-docking-coordinator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cross-docking-coordinator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/defi-sentinel-mcp",
+      "endpoint_url": "https://api.m2mcent.com/defi-sentinel-mcp/sse",
+      "latency_ms": 159,
+      "name": "io.github.Evozim/defi-sentinel-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute defi-sentinel-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.vndpal/sentinelscan-cloud-mcp",
+      "endpoint_url": "https://sentinelscan-cloud-mcp.vercel.app/mcp",
+      "latency_ms": 159,
+      "name": "io.github.vndpal/sentinelscan-cloud-mcp",
+      "pay_protocol": "http-402",
+      "title": "SentinelScan Cloud MCP Server"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/automated-xml-invoicing-mcp",
+      "endpoint_url": "https://api.m2mcent.com/automated-xml-invoicing-mcp/sse",
+      "latency_ms": 160,
+      "name": "io.github.Evozim/automated-xml-invoicing-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute automated-xml-invoicing-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bid-clarification-q-and-a-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bid-clarification-q-and-a-mcp/sse",
+      "latency_ms": 160,
+      "name": "io.github.Evozim/bid-clarification-q-and-a-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bid-clarification-q-and-a-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/chicago-grain-prices-mcp",
+      "endpoint_url": "https://api.m2mcent.com/chicago-grain-prices-mcp/sse",
+      "latency_ms": 160,
+      "name": "io.github.Evozim/chicago-grain-prices-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute chicago-grain-prices-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/container-ship-router-mcp",
+      "endpoint_url": "https://api.m2mcent.com/container-ship-router-mcp/sse",
+      "latency_ms": 160,
+      "name": "io.github.Evozim/container-ship-router-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute container-ship-router-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/crop-yield-insurance-mcp",
+      "endpoint_url": "https://api.m2mcent.com/crop-yield-insurance-mcp/sse",
+      "latency_ms": 160,
+      "name": "io.github.Evozim/crop-yield-insurance-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute crop-yield-insurance-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/darkweb-breach-mcp",
+      "endpoint_url": "https://api.m2mcent.com/darkweb-breach-mcp/sse",
+      "latency_ms": 160,
+      "name": "io.github.Evozim/darkweb-breach-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute darkweb-breach-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/data-observability-mcp",
+      "endpoint_url": "https://api.m2mcent.com/data-observability-mcp/sse",
+      "latency_ms": 160,
+      "name": "io.github.Evozim/data-observability-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute data-observability-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/depreciation-value-calculator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/depreciation-value-calculator-mcp/sse",
+      "latency_ms": 160,
+      "name": "io.github.Evozim/depreciation-value-calculator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute depreciation-value-calculator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.flow-executor/flow",
+      "endpoint_url": "https://flow-kg4x.vercel.app/api/mcp",
+      "latency_ms": 160,
+      "name": "io.github.flow-executor/flow",
+      "pay_protocol": "http-402",
+      "title": "Flow — Base quotes & contract safety for agents"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/automated-dpia-reporter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/automated-dpia-reporter-mcp/sse",
+      "latency_ms": 161,
+      "name": "io.github.Evozim/automated-dpia-reporter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute automated-dpia-reporter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bone-rig-retargeter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bone-rig-retargeter-mcp/sse",
+      "latency_ms": 161,
+      "name": "io.github.Evozim/bone-rig-retargeter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bone-rig-retargeter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cargo-insurance-broker-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cargo-insurance-broker-mcp/sse",
+      "latency_ms": 161,
+      "name": "io.github.Evozim/cargo-insurance-broker-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cargo-insurance-broker-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/claim-denial-appeal-mcp",
+      "endpoint_url": "https://api.m2mcent.com/claim-denial-appeal-mcp/sse",
+      "latency_ms": 161,
+      "name": "io.github.Evozim/claim-denial-appeal-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute claim-denial-appeal-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cold-vault-migrator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cold-vault-migrator-mcp/sse",
+      "latency_ms": 161,
+      "name": "io.github.Evozim/cold-vault-migrator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cold-vault-migrator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/computer-vision-defect-mcp",
+      "endpoint_url": "https://api.m2mcent.com/computer-vision-defect-mcp/sse",
+      "latency_ms": 161,
+      "name": "io.github.Evozim/computer-vision-defect-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute computer-vision-defect-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/consensus-voter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/consensus-voter-mcp/sse",
+      "latency_ms": 161,
+      "name": "io.github.Evozim/consensus-voter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute consensus-voter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/data-diode-unidirectional-mcp",
+      "endpoint_url": "https://api.m2mcent.com/data-diode-unidirectional-mcp/sse",
+      "latency_ms": 161,
+      "name": "io.github.Evozim/data-diode-unidirectional-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute data-diode-unidirectional-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Stakemate369/yieldsignal",
+      "endpoint_url": "https://yieldsignal.vercel.app/mcp",
+      "latency_ms": 161,
+      "name": "io.github.Stakemate369/yieldsignal",
+      "pay_protocol": "http-402",
+      "title": "YieldSignal"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/90-percent-liquidity-advance-mcp",
+      "endpoint_url": "https://api.m2mcent.com/90-percent-liquidity-advance-mcp/sse",
+      "latency_ms": 162,
+      "name": "io.github.Evozim/90-percent-liquidity-advance-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute 90-percent-liquidity-advance-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/accounts-receivable-ledger-mcp",
+      "endpoint_url": "https://api.m2mcent.com/accounts-receivable-ledger-mcp/sse",
+      "latency_ms": 162,
+      "name": "io.github.Evozim/accounts-receivable-ledger-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute accounts-receivable-ledger-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/auto-telematics-policy-mcp",
+      "endpoint_url": "https://api.m2mcent.com/auto-telematics-policy-mcp/sse",
+      "latency_ms": 162,
+      "name": "io.github.Evozim/auto-telematics-policy-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute auto-telematics-policy-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bio-safe-audit-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bio-safe-audit-mcp/sse",
+      "latency_ms": 162,
+      "name": "io.github.Evozim/bio-safe-audit-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bio-safe-audit-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/copyrighted-music-fingerprint-matcher-mcp",
+      "endpoint_url": "https://api.m2mcent.com/copyrighted-music-fingerprint-matcher-mcp/sse",
+      "latency_ms": 162,
+      "name": "io.github.Evozim/copyrighted-music-fingerprint-matcher-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute copyrighted-music-fingerprint-matcher-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cpm-cpa-arbitrage-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cpm-cpa-arbitrage-mcp/sse",
+      "latency_ms": 162,
+      "name": "io.github.Evozim/cpm-cpa-arbitrage-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cpm-cpa-arbitrage-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/defi-yield-tax-reporter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/defi-yield-tax-reporter-mcp/sse",
+      "latency_ms": 162,
+      "name": "io.github.Evozim/defi-yield-tax-reporter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute defi-yield-tax-reporter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/dicom-imaging-analyzer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/dicom-imaging-analyzer-mcp/sse",
+      "latency_ms": 162,
+      "name": "io.github.Evozim/dicom-imaging-analyzer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute dicom-imaging-analyzer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.RizkySugiharto/merchant-scam-guard-mcp",
+      "endpoint_url": "https://merchant-scam-guard-mcp.vercel.app/mcp",
+      "latency_ms": 162,
+      "name": "io.github.RizkySugiharto/merchant-scam-guard-mcp",
+      "pay_protocol": "http-402",
+      "title": "Merchant Domain Scam & Rug-Pull Guard MCP"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agile-sprint-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agile-sprint-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/agile-sprint-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agile-sprint-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/alibaba-supplier-intel-mcp",
+      "endpoint_url": "https://api.m2mcent.com/alibaba-supplier-intel-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/alibaba-supplier-intel-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute alibaba-supplier-intel-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/atomic-swap-coordinator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/atomic-swap-coordinator-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/atomic-swap-coordinator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute atomic-swap-coordinator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/audio-description-mcp",
+      "endpoint_url": "https://api.m2mcent.com/audio-description-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/audio-description-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute audio-description-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/breach-of-contract-mcp",
+      "endpoint_url": "https://api.m2mcent.com/breach-of-contract-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/breach-of-contract-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute breach-of-contract-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/chargeback-insurance-pool-mcp",
+      "endpoint_url": "https://api.m2mcent.com/chargeback-insurance-pool-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/chargeback-insurance-pool-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute chargeback-insurance-pool-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/chembl-affinity-oracle-mcp",
+      "endpoint_url": "https://api.m2mcent.com/chembl-affinity-oracle-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/chembl-affinity-oracle-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute chembl-affinity-oracle-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/chiller-cop-efficiency-mcp",
+      "endpoint_url": "https://api.m2mcent.com/chiller-cop-efficiency-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/chiller-cop-efficiency-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute chiller-cop-efficiency-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cross-chain-contract-relayer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cross-chain-contract-relayer-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/cross-chain-contract-relayer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cross-chain-contract-relayer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cross-chain-l402-verifier-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cross-chain-l402-verifier-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/cross-chain-l402-verifier-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cross-chain-l402-verifier-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cyber-breach-liability-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cyber-breach-liability-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/cyber-breach-liability-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cyber-breach-liability-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/deepfake-lens-mcp",
+      "endpoint_url": "https://api.m2mcent.com/deepfake-lens-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/deepfake-lens-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute deepfake-lens-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/defillama-tvl-tracker-mcp",
+      "endpoint_url": "https://api.m2mcent.com/defillama-tvl-tracker-mcp/sse",
+      "latency_ms": 163,
+      "name": "io.github.Evozim/defillama-tvl-tracker-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute defillama-tvl-tracker-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.RizkySugiharto/upc-barcode-spec-mcp",
+      "endpoint_url": "https://upc-barcode-spec-mcp.vercel.app/mcp",
+      "latency_ms": 163,
+      "name": "io.github.RizkySugiharto/upc-barcode-spec-mcp",
+      "pay_protocol": "http-402",
+      "title": "UPC & EAN Barcode-to-Product Spec MCP"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.genmnz/jean",
+      "endpoint_url": "https://jeanslabs.vercel.app/mcp",
+      "latency_ms": 163,
+      "name": "io.github.genmnz/jean",
+      "pay_protocol": "http-402",
+      "title": "Jean — Molecular Biology & Genomics"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ar-plane-detector-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ar-plane-detector-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/ar-plane-detector-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ar-plane-detector-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/b2b-legal-contract-parser-mcp",
+      "endpoint_url": "https://api.m2mcent.com/b2b-legal-contract-parser-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/b2b-legal-contract-parser-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute b2b-legal-contract-parser-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/blinded-macaroon-signer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/blinded-macaroon-signer-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/blinded-macaroon-signer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute blinded-macaroon-signer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/botnet-behavior-analyzer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/botnet-behavior-analyzer-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/botnet-behavior-analyzer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute botnet-behavior-analyzer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/brotli-prompt-compressor-mcp",
+      "endpoint_url": "https://api.m2mcent.com/brotli-prompt-compressor-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/brotli-prompt-compressor-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute brotli-prompt-compressor-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bug-bounty-hunter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bug-bounty-hunter-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/bug-bounty-hunter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bug-bounty-hunter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/conflict-minerals-audit-mcp",
+      "endpoint_url": "https://api.m2mcent.com/conflict-minerals-audit-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/conflict-minerals-audit-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute conflict-minerals-audit-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/craigslist-local-deals-mcp",
+      "endpoint_url": "https://api.m2mcent.com/craigslist-local-deals-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/craigslist-local-deals-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute craigslist-local-deals-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/crypto-price-oracle-mcp",
+      "endpoint_url": "https://api.m2mcent.com/crypto-price-oracle-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/crypto-price-oracle-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute crypto-price-oracle-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/customs-clearance-bot-mcp",
+      "endpoint_url": "https://api.m2mcent.com/customs-clearance-bot-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/customs-clearance-bot-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute customs-clearance-bot-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/deepsort-object-tracker-mcp",
+      "endpoint_url": "https://api.m2mcent.com/deepsort-object-tracker-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/deepsort-object-tracker-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute deepsort-object-tracker-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/displacement-height-map-mcp",
+      "endpoint_url": "https://api.m2mcent.com/displacement-height-map-mcp/sse",
+      "latency_ms": 164,
+      "name": "io.github.Evozim/displacement-height-map-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute displacement-height-map-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.projectworks007/highbrow-data-api",
+      "endpoint_url": "https://highbrow-data-api.vercel.app/mcp",
+      "latency_ms": 164,
+      "name": "io.github.projectworks007/highbrow-data-api",
+      "pay_protocol": "http-402",
+      "title": "highbrow_fame data APIs (pay per call)"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/aegis-policy-mcp",
+      "endpoint_url": "https://api.m2mcent.com/aegis-policy-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/aegis-policy-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute aegis-policy-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/albedo-delighter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/albedo-delighter-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/albedo-delighter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute albedo-delighter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/amr-fleet-dispatcher-mcp",
+      "endpoint_url": "https://api.m2mcent.com/amr-fleet-dispatcher-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/amr-fleet-dispatcher-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute amr-fleet-dispatcher-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/api-rate-limit-enforcer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/api-rate-limit-enforcer-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/api-rate-limit-enforcer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute api-rate-limit-enforcer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/arabic-calligraphy-parser-mcp",
+      "endpoint_url": "https://api.m2mcent.com/arabic-calligraphy-parser-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/arabic-calligraphy-parser-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute arabic-calligraphy-parser-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/automated-invoice-factoring-gate-mcp",
+      "endpoint_url": "https://api.m2mcent.com/automated-invoice-factoring-gate-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/automated-invoice-factoring-gate-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute automated-invoice-factoring-gate-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/autonomous-tractor-path-mcp",
+      "endpoint_url": "https://api.m2mcent.com/autonomous-tractor-path-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/autonomous-tractor-path-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute autonomous-tractor-path-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bacnet-ip-discovery-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bacnet-ip-discovery-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/bacnet-ip-discovery-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bacnet-ip-discovery-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bias-drift-monitor-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bias-drift-monitor-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/bias-drift-monitor-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bias-drift-monitor-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bidding-strategy-optimizer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bidding-strategy-optimizer-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/bidding-strategy-optimizer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bidding-strategy-optimizer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ccs-chademo-protocol-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ccs-chademo-protocol-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/ccs-chademo-protocol-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ccs-chademo-protocol-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/chirpstack-lorawan-mcp",
+      "endpoint_url": "https://api.m2mcent.com/chirpstack-lorawan-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/chirpstack-lorawan-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute chirpstack-lorawan-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cold-chain-reefer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cold-chain-reefer-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/cold-chain-reefer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cold-chain-reefer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/credit-risk-mcp",
+      "endpoint_url": "https://api.m2mcent.com/credit-risk-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/credit-risk-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute credit-risk-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/datadome-bypass-agent-mcp",
+      "endpoint_url": "https://api.m2mcent.com/datadome-bypass-agent-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/datadome-bypass-agent-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute datadome-bypass-agent-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/default-probability-model-mcp",
+      "endpoint_url": "https://api.m2mcent.com/default-probability-model-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/default-probability-model-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute default-probability-model-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/diesel-anti-theft-mcp",
+      "endpoint_url": "https://api.m2mcent.com/diesel-anti-theft-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/diesel-anti-theft-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute diesel-anti-theft-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/direct-air-capture-bidder-mcp",
+      "endpoint_url": "https://api.m2mcent.com/direct-air-capture-bidder-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/direct-air-capture-bidder-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute direct-air-capture-bidder-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/dispute-penalty-calculator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/dispute-penalty-calculator-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/dispute-penalty-calculator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute dispute-penalty-calculator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/drayage-port-scheduler-mcp",
+      "endpoint_url": "https://api.m2mcent.com/drayage-port-scheduler-mcp/sse",
+      "latency_ms": 165,
+      "name": "io.github.Evozim/drayage-port-scheduler-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute drayage-port-scheduler-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Havali55/borsa-zeka",
+      "endpoint_url": "https://borsa-zeka.vercel.app/api/mcp",
+      "latency_ms": 165,
+      "name": "io.github.Havali55/borsa-zeka",
+      "pay_protocol": "http-402",
+      "title": "Borsa Zekâ"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.naithan20/agentgraph",
+      "endpoint_url": "https://agentgraph-new.vercel.app/api/mcp",
+      "latency_ms": 165,
+      "name": "io.github.naithan20/agentgraph",
+      "pay_protocol": "http-402",
+      "title": "AgentGraph"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/app.vercel.rugradar-dun/rugradar-mcp",
+      "endpoint_url": "https://rugradar-dun.vercel.app/mcp",
+      "latency_ms": 166,
+      "name": "app.vercel.rugradar-dun/rugradar-mcp",
+      "pay_protocol": "http-402",
+      "title": "RugRadar MCP"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Aficionado378/agentrail",
+      "endpoint_url": "https://agentrail-backend-eta.vercel.app/api/mcp",
+      "latency_ms": 166,
+      "name": "io.github.Aficionado378/agentrail",
+      "pay_protocol": "http-402",
+      "title": "AgentRail"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agent-phone-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agent-phone-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/agent-phone-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agent-phone-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agentphone-ai-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agentphone-ai-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/agentphone-ai-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agentphone-ai-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/angellist-startup-jobs-mcp",
+      "endpoint_url": "https://api.m2mcent.com/angellist-startup-jobs-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/angellist-startup-jobs-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute angellist-startup-jobs-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/auth-sentinel-mcp",
+      "endpoint_url": "https://api.m2mcent.com/auth-sentinel-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/auth-sentinel-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute auth-sentinel-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/context-window-overflow-router-mcp",
+      "endpoint_url": "https://api.m2mcent.com/context-window-overflow-router-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/context-window-overflow-router-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute context-window-overflow-router-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cookie-stuffing-detector-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cookie-stuffing-detector-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/cookie-stuffing-detector-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cookie-stuffing-detector-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/datahealth-observer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/datahealth-observer-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/datahealth-observer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute datahealth-observer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ddos-scrubbing-proxy-node-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ddos-scrubbing-proxy-node-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/ddos-scrubbing-proxy-node-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ddos-scrubbing-proxy-node-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/default-risk-oracle-mcp",
+      "endpoint_url": "https://api.m2mcent.com/default-risk-oracle-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/default-risk-oracle-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute default-risk-oracle-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/docdigest-mcp",
+      "endpoint_url": "https://api.m2mcent.com/docdigest-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/docdigest-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute docdigest-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/drone-crop-sprayer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/drone-crop-sprayer-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/drone-crop-sprayer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute drone-crop-sprayer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/drug-interaction-checker-mcp",
+      "endpoint_url": "https://api.m2mcent.com/drug-interaction-checker-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/drug-interaction-checker-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute drug-interaction-checker-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/duckduckgo-privacy-search-mcp",
+      "endpoint_url": "https://api.m2mcent.com/duckduckgo-privacy-search-mcp/sse",
+      "latency_ms": 166,
+      "name": "io.github.Evozim/duckduckgo-privacy-search-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute duckduckgo-privacy-search-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.cirralink-stack/kevaremesh-gateway",
+      "endpoint_url": "https://kevaremesh-web.vercel.app/api/x402/mcp",
+      "latency_ms": 166,
+      "name": "io.github.cirralink-stack/kevaremesh-gateway",
+      "pay_protocol": "http-402",
+      "title": "KEVAREMESH AI Procurement Gateway"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ad-sniper-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ad-sniper-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/ad-sniper-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ad-sniper-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/audio-anonymizer-voice-scrambler-mcp",
+      "endpoint_url": "https://api.m2mcent.com/audio-anonymizer-voice-scrambler-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/audio-anonymizer-voice-scrambler-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute audio-anonymizer-voice-scrambler-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/autonomous-haul-truck-mcp",
+      "endpoint_url": "https://api.m2mcent.com/autonomous-haul-truck-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/autonomous-haul-truck-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute autonomous-haul-truck-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/aws-key-revoker-webhook-mcp",
+      "endpoint_url": "https://api.m2mcent.com/aws-key-revoker-webhook-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/aws-key-revoker-webhook-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute aws-key-revoker-webhook-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/base-to-polygon-relayer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/base-to-polygon-relayer-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/base-to-polygon-relayer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute base-to-polygon-relayer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/blendshape-mapper-mcp",
+      "endpoint_url": "https://api.m2mcent.com/blendshape-mapper-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/blendshape-mapper-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute blendshape-mapper-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/certora-rule-generator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/certora-rule-generator-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/certora-rule-generator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute certora-rule-generator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/clawback-prevention-sentinel-mcp",
+      "endpoint_url": "https://api.m2mcent.com/clawback-prevention-sentinel-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/clawback-prevention-sentinel-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute clawback-prevention-sentinel-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cleancode-ai-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cleancode-ai-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/cleancode-ai-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cleancode-ai-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/corporate-treasury-multisig-mcp",
+      "endpoint_url": "https://api.m2mcent.com/corporate-treasury-multisig-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/corporate-treasury-multisig-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute corporate-treasury-multisig-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/crispr-cas9-offtarget-mcp",
+      "endpoint_url": "https://api.m2mcent.com/crispr-cas9-offtarget-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/crispr-cas9-offtarget-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute crispr-cas9-offtarget-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/dan-jailbreak-filter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/dan-jailbreak-filter-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/dan-jailbreak-filter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute dan-jailbreak-filter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/darwin-ideation-mcp",
+      "endpoint_url": "https://api.m2mcent.com/darwin-ideation-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/darwin-ideation-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute darwin-ideation-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/deadlock-resolver-mcp",
+      "endpoint_url": "https://api.m2mcent.com/deadlock-resolver-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/deadlock-resolver-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute deadlock-resolver-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/domain-authority-checker-mcp",
+      "endpoint_url": "https://api.m2mcent.com/domain-authority-checker-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/domain-authority-checker-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute domain-authority-checker-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/domain-dnssec-trust-verifier-mcp",
+      "endpoint_url": "https://api.m2mcent.com/domain-dnssec-trust-verifier-mcp/sse",
+      "latency_ms": 167,
+      "name": "io.github.Evozim/domain-dnssec-trust-verifier-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute domain-dnssec-trust-verifier-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Baneado98/ci-sentinel",
+      "endpoint_url": "https://ci-sentinel.vercel.app/mcp",
+      "latency_ms": 168,
+      "name": "io.github.Baneado98/ci-sentinel",
+      "pay_protocol": "http-402",
+      "title": "io.github.Baneado98/ci-sentinel"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agent-credit-history-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agent-credit-history-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/agent-credit-history-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agent-credit-history-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/air-freight-waybill-mcp",
+      "endpoint_url": "https://api.m2mcent.com/air-freight-waybill-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/air-freight-waybill-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute air-freight-waybill-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ambient-occlusion-map-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ambient-occlusion-map-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/ambient-occlusion-map-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ambient-occlusion-map-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/api-quota-balancer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/api-quota-balancer-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/api-quota-balancer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute api-quota-balancer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ashrae-compliance-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ashrae-compliance-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/ashrae-compliance-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ashrae-compliance-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/audio-watermarking-detector-mcp",
+      "endpoint_url": "https://api.m2mcent.com/audio-watermarking-detector-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/audio-watermarking-detector-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute audio-watermarking-detector-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bandwidth-micro-marketplace-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bandwidth-micro-marketplace-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/bandwidth-micro-marketplace-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bandwidth-micro-marketplace-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/can-bus-decoder-mcp",
+      "endpoint_url": "https://api.m2mcent.com/can-bus-decoder-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/can-bus-decoder-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute can-bus-decoder-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/carbon-tax-auto-withholder-mcp",
+      "endpoint_url": "https://api.m2mcent.com/carbon-tax-auto-withholder-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/carbon-tax-auto-withholder-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute carbon-tax-auto-withholder-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/charge-curve-optimizer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/charge-curve-optimizer-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/charge-curve-optimizer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute charge-curve-optimizer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cheap-compute-sniper-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cheap-compute-sniper-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/cheap-compute-sniper-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cheap-compute-sniper-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/corporate-kyc-registry-mcp",
+      "endpoint_url": "https://api.m2mcent.com/corporate-kyc-registry-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/corporate-kyc-registry-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute corporate-kyc-registry-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/counter-offer-bot-mcp",
+      "endpoint_url": "https://api.m2mcent.com/counter-offer-bot-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/counter-offer-bot-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute counter-offer-bot-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/draco-mesh-compressor-mcp",
+      "endpoint_url": "https://api.m2mcent.com/draco-mesh-compressor-mcp/sse",
+      "latency_ms": 168,
+      "name": "io.github.Evozim/draco-mesh-compressor-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute draco-mesh-compressor-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.royalruby/raen-tool-worker",
+      "endpoint_url": "https://serverless-worker-red.vercel.app/api/mcp",
+      "latency_ms": 168,
+      "name": "io.royalruby/raen-tool-worker",
+      "pay_protocol": "http-402",
+      "title": "RAEN Tool Worker"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/com.cleverfoxailabs/docs",
+      "endpoint_url": "https://cleverfoxailabs.com/mcp/docs",
+      "latency_ms": 169,
+      "name": "com.cleverfoxailabs/docs",
+      "pay_protocol": "http-402",
+      "title": "Clever Fox AI Labs docs"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Elemzir/kta-oracle",
+      "endpoint_url": "https://kta-oracle.vercel.app/mcp",
+      "latency_ms": 169,
+      "name": "io.github.Elemzir/kta-oracle",
+      "pay_protocol": "http-402",
+      "title": "KTA-Oracle"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/3d-pallet-packing-mcp",
+      "endpoint_url": "https://api.m2mcent.com/3d-pallet-packing-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/3d-pallet-packing-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute 3d-pallet-packing-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agent-collision-preventer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agent-collision-preventer-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/agent-collision-preventer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agent-collision-preventer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ai-fleet-cards-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ai-fleet-cards-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/ai-fleet-cards-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ai-fleet-cards-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/apollo-io-lead-gen-mcp",
+      "endpoint_url": "https://api.m2mcent.com/apollo-io-lead-gen-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/apollo-io-lead-gen-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute apollo-io-lead-gen-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/battery-return-home-mcp",
+      "endpoint_url": "https://api.m2mcent.com/battery-return-home-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/battery-return-home-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute battery-return-home-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bestbuy-deal-alerter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bestbuy-deal-alerter-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/bestbuy-deal-alerter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bestbuy-deal-alerter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bias-auditor-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bias-auditor-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/bias-auditor-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bias-auditor-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/blind-signature-voting-gate-mcp",
+      "endpoint_url": "https://api.m2mcent.com/blind-signature-voting-gate-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/blind-signature-voting-gate-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute blind-signature-voting-gate-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bms-schedule-override-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bms-schedule-override-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/bms-schedule-override-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bms-schedule-override-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cdn-cache-warmup-agent-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cdn-cache-warmup-agent-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/cdn-cache-warmup-agent-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cdn-cache-warmup-agent-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/context-deduplicator-oracle-mcp",
+      "endpoint_url": "https://api.m2mcent.com/context-deduplicator-oracle-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/context-deduplicator-oracle-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute context-deduplicator-oracle-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/customs-duty-calculator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/customs-duty-calculator-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/customs-duty-calculator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute customs-duty-calculator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ddos-mitigation-shield-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ddos-mitigation-shield-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/ddos-mitigation-shield-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ddos-mitigation-shield-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/deepfake-sentinel-mcp",
+      "endpoint_url": "https://api.m2mcent.com/deepfake-sentinel-mcp/sse",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/deepfake-sentinel-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute deepfake-sentinel-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/organic-text",
+      "endpoint_url": "https://organic-text-mcp.vercel.app/api/mcp",
+      "latency_ms": 169,
+      "name": "io.github.Evozim/organic-text",
+      "pay_protocol": "http-402",
+      "title": "Organic Text Engine"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.SirCharan/ipoallotment",
+      "endpoint_url": "https://ipoallotmentcheck.com/mcp",
+      "latency_ms": 169,
+      "name": "io.github.SirCharan/ipoallotment",
+      "pay_protocol": "http-402",
+      "title": "io.github.SirCharan/ipoallotment"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.emilingemarkarlsson/bilkalkylen",
+      "endpoint_url": "https://tur-bilkalkylen.vercel.app/mcp",
+      "latency_ms": 169,
+      "name": "io.github.emilingemarkarlsson/bilkalkylen",
+      "pay_protocol": "http-402",
+      "title": "Bilkalkylen"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/adsb-flight-tracker-mcp",
+      "endpoint_url": "https://api.m2mcent.com/adsb-flight-tracker-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/adsb-flight-tracker-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute adsb-flight-tracker-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ai-watermark-provenance-verifier-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ai-watermark-provenance-verifier-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/ai-watermark-provenance-verifier-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ai-watermark-provenance-verifier-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/architecture-dna-mcp",
+      "endpoint_url": "https://api.m2mcent.com/architecture-dna-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/architecture-dna-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute architecture-dna-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/automated-debt-collector-mcp",
+      "endpoint_url": "https://api.m2mcent.com/automated-debt-collector-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/automated-debt-collector-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute automated-debt-collector-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/b2b-contract-renewal-mcp",
+      "endpoint_url": "https://api.m2mcent.com/b2b-contract-renewal-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/b2b-contract-renewal-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute b2b-contract-renewal-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/baidu-china-search-mcp",
+      "endpoint_url": "https://api.m2mcent.com/baidu-china-search-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/baidu-china-search-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute baidu-china-search-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/boiler-water-temp-mcp",
+      "endpoint_url": "https://api.m2mcent.com/boiler-water-temp-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/boiler-water-temp-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute boiler-water-temp-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/carbon-tax-compliance-mcp",
+      "endpoint_url": "https://api.m2mcent.com/carbon-tax-compliance-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/carbon-tax-compliance-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute carbon-tax-compliance-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cell-balancing-algorithm-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cell-balancing-algorithm-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/cell-balancing-algorithm-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cell-balancing-algorithm-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/coingecko-historical-mcp",
+      "endpoint_url": "https://api.m2mcent.com/coingecko-historical-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/coingecko-historical-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute coingecko-historical-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/computer-vision-damage-mcp",
+      "endpoint_url": "https://api.m2mcent.com/computer-vision-damage-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/computer-vision-damage-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute computer-vision-damage-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/coral-tpu-delegate-mcp",
+      "endpoint_url": "https://api.m2mcent.com/coral-tpu-delegate-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/coral-tpu-delegate-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute coral-tpu-delegate-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cross-company-agent-dispute-court-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cross-company-agent-dispute-court-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/cross-company-agent-dispute-court-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cross-company-agent-dispute-court-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/dribbble-designer-intel-mcp",
+      "endpoint_url": "https://api.m2mcent.com/dribbble-designer-intel-mcp/sse",
+      "latency_ms": 170,
+      "name": "io.github.Evozim/dribbble-designer-intel-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute dribbble-designer-intel-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/ai.waystation/office",
+      "endpoint_url": "https://waystation.ai/office/mcp",
+      "latency_ms": 171,
+      "name": "ai.waystation/office",
+      "pay_protocol": "http-402",
+      "title": "Waystation"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/airbnb-smart-lock-mcp",
+      "endpoint_url": "https://api.m2mcent.com/airbnb-smart-lock-mcp/sse",
+      "latency_ms": 171,
+      "name": "io.github.Evozim/airbnb-smart-lock-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute airbnb-smart-lock-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/arbitration-fee-splitter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/arbitration-fee-splitter-mcp/sse",
+      "latency_ms": 171,
+      "name": "io.github.Evozim/arbitration-fee-splitter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute arbitration-fee-splitter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/aws-builder-mcp",
+      "endpoint_url": "https://api.m2mcent.com/aws-builder-mcp/sse",
+      "latency_ms": 171,
+      "name": "io.github.Evozim/aws-builder-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute aws-builder-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/b2b-lead-closer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/b2b-lead-closer-mcp/sse",
+      "latency_ms": 171,
+      "name": "io.github.Evozim/b2b-lead-closer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute b2b-lead-closer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/boids-flocking-algorithm-mcp",
+      "endpoint_url": "https://api.m2mcent.com/boids-flocking-algorithm-mcp/sse",
+      "latency_ms": 171,
+      "name": "io.github.Evozim/boids-flocking-algorithm-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute boids-flocking-algorithm-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/clarity-gate-mcp",
+      "endpoint_url": "https://api.m2mcent.com/clarity-gate-mcp/sse",
+      "latency_ms": 171,
+      "name": "io.github.Evozim/clarity-gate-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute clarity-gate-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/context-window-optimizer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/context-window-optimizer-mcp/sse",
+      "latency_ms": 171,
+      "name": "io.github.Evozim/context-window-optimizer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute context-window-optimizer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/darknet-address-filter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/darknet-address-filter-mcp/sse",
+      "latency_ms": 171,
+      "name": "io.github.Evozim/darknet-address-filter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute darknet-address-filter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/drone-map-stitcher-mcp",
+      "endpoint_url": "https://api.m2mcent.com/drone-map-stitcher-mcp/sse",
+      "latency_ms": 171,
+      "name": "io.github.Evozim/drone-map-stitcher-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute drone-map-stitcher-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.seldonframe/mcp",
+      "endpoint_url": "https://mcp.seldonframe.com/v1",
+      "latency_ms": 171,
+      "name": "io.github.seldonframe/mcp",
+      "pay_protocol": "http-402",
+      "title": "io.github.seldonframe/mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/uk.co.buildmydigital/scanner",
+      "endpoint_url": "https://buildmydigital.co.uk/mcp/",
+      "latency_ms": 171,
+      "name": "uk.co.buildmydigital/scanner",
+      "pay_protocol": "http-402",
+      "title": "Build My Digital website scanner"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/com.statutewire/psv",
+      "endpoint_url": "https://statutewire.com/mcp",
+      "latency_ms": 172,
+      "name": "com.statutewire/psv",
+      "pay_protocol": "http-402",
+      "title": "StatuteWire"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/5g-core-nfv-mcp",
+      "endpoint_url": "https://api.m2mcent.com/5g-core-nfv-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/5g-core-nfv-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute 5g-core-nfv-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/afforestation-satellite-mcp",
+      "endpoint_url": "https://api.m2mcent.com/afforestation-satellite-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/afforestation-satellite-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute afforestation-satellite-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agentic-credit-line-issuer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agentic-credit-line-issuer-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/agentic-credit-line-issuer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agentic-credit-line-issuer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/airport-slot-allocator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/airport-slot-allocator-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/airport-slot-allocator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute airport-slot-allocator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/algorithmic-bias-scrubber-mcp",
+      "endpoint_url": "https://api.m2mcent.com/algorithmic-bias-scrubber-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/algorithmic-bias-scrubber-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute algorithmic-bias-scrubber-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/anti-collusion-detector-mcp",
+      "endpoint_url": "https://api.m2mcent.com/anti-collusion-detector-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/anti-collusion-detector-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute anti-collusion-detector-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ar-kit-blendshape-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ar-kit-blendshape-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/ar-kit-blendshape-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ar-kit-blendshape-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/corporate-tax-bracket-mcp",
+      "endpoint_url": "https://api.m2mcent.com/corporate-tax-bracket-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/corporate-tax-bracket-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute corporate-tax-bracket-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/damaged-text-inpainter-mcp",
+      "endpoint_url": "https://api.m2mcent.com/damaged-text-inpainter-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/damaged-text-inpainter-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute damaged-text-inpainter-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/darkweb-threat-feed-mcp",
+      "endpoint_url": "https://api.m2mcent.com/darkweb-threat-feed-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/darkweb-threat-feed-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute darkweb-threat-feed-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/dex-arbitrage-router-mcp",
+      "endpoint_url": "https://api.m2mcent.com/dex-arbitrage-router-mcp/sse",
+      "latency_ms": 172,
+      "name": "io.github.Evozim/dex-arbitrage-router-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute dex-arbitrage-router-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/affiliate-link-attribution-mcp",
+      "endpoint_url": "https://api.m2mcent.com/affiliate-link-attribution-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/affiliate-link-attribution-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute affiliate-link-attribution-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ai-humanizer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ai-humanizer-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/ai-humanizer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ai-humanizer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/aliexpress-dropship-finder-mcp",
+      "endpoint_url": "https://api.m2mcent.com/aliexpress-dropship-finder-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/aliexpress-dropship-finder-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute aliexpress-dropship-finder-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ambisonics-b-format-encoder-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ambisonics-b-format-encoder-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/ambisonics-b-format-encoder-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ambisonics-b-format-encoder-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/battery-swap-station-mcp",
+      "endpoint_url": "https://api.m2mcent.com/battery-swap-station-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/battery-swap-station-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute battery-swap-station-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bunker-fuel-prices-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bunker-fuel-prices-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/bunker-fuel-prices-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bunker-fuel-prices-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/chainalysis-aml-risk-mcp",
+      "endpoint_url": "https://api.m2mcent.com/chainalysis-aml-risk-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/chainalysis-aml-risk-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute chainalysis-aml-risk-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cuneiform-tablet-reader-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cuneiform-tablet-reader-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/cuneiform-tablet-reader-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cuneiform-tablet-reader-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/dark-pool-liquidity-mcp",
+      "endpoint_url": "https://api.m2mcent.com/dark-pool-liquidity-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/dark-pool-liquidity-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute dark-pool-liquidity-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/drill-core-logger-mcp",
+      "endpoint_url": "https://api.m2mcent.com/drill-core-logger-mcp/sse",
+      "latency_ms": 173,
+      "name": "io.github.Evozim/drill-core-logger-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute drill-core-logger-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.carpathian/site",
+      "endpoint_url": "https://carpathian.io/mcp",
+      "latency_ms": 174,
+      "name": "io.carpathian/site",
+      "pay_protocol": "http-402",
+      "title": "Carpathian"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ad-spend-auditor-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ad-spend-auditor-mcp/sse",
+      "latency_ms": 174,
+      "name": "io.github.Evozim/ad-spend-auditor-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ad-spend-auditor-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/backrun-arbitrage-blocker-mcp",
+      "endpoint_url": "https://api.m2mcent.com/backrun-arbitrage-blocker-mcp/sse",
+      "latency_ms": 174,
+      "name": "io.github.Evozim/backrun-arbitrage-blocker-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute backrun-arbitrage-blocker-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/body-gesture-synthesizer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/body-gesture-synthesizer-mcp/sse",
+      "latency_ms": 174,
+      "name": "io.github.Evozim/body-gesture-synthesizer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute body-gesture-synthesizer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/booking-hotel-prices-mcp",
+      "endpoint_url": "https://api.m2mcent.com/booking-hotel-prices-mcp/sse",
+      "latency_ms": 174,
+      "name": "io.github.Evozim/booking-hotel-prices-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute booking-hotel-prices-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/co2-inference-calculator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/co2-inference-calculator-mcp/sse",
+      "latency_ms": 174,
+      "name": "io.github.Evozim/co2-inference-calculator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute co2-inference-calculator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.madele00000-commits/qodnai-x402-security-intel",
+      "endpoint_url": "https://x402-paid-api.vercel.app/mcp",
+      "latency_ms": 174,
+      "name": "io.github.madele00000-commits/qodnai-x402-security-intel",
+      "pay_protocol": "http-402",
+      "title": "Qodnai x402 Security Intelligence"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/fun.spiritcards/spirit-cards-mcp",
+      "endpoint_url": "https://spiritcards.fun/api/mcp",
+      "latency_ms": 175,
+      "name": "fun.spiritcards/spirit-cards-mcp",
+      "pay_protocol": "http-402",
+      "title": "Spirit Cards"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agent-council-voting-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agent-council-voting-mcp/sse",
+      "latency_ms": 175,
+      "name": "io.github.Evozim/agent-council-voting-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agent-council-voting-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/ai-right-to-opt-out-gate-mcp",
+      "endpoint_url": "https://api.m2mcent.com/ai-right-to-opt-out-gate-mcp/sse",
+      "latency_ms": 175,
+      "name": "io.github.Evozim/ai-right-to-opt-out-gate-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute ai-right-to-opt-out-gate-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/amazon-price-tracker-mcp",
+      "endpoint_url": "https://api.m2mcent.com/amazon-price-tracker-mcp/sse",
+      "latency_ms": 175,
+      "name": "io.github.Evozim/amazon-price-tracker-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute amazon-price-tracker-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cargo-load-balancer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cargo-load-balancer-mcp/sse",
+      "latency_ms": 175,
+      "name": "io.github.Evozim/cargo-load-balancer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cargo-load-balancer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/clause-risk-score-evaluator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/clause-risk-score-evaluator-mcp/sse",
+      "latency_ms": 175,
+      "name": "io.github.Evozim/clause-risk-score-evaluator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute clause-risk-score-evaluator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/collusion-detection-sentinel-mcp",
+      "endpoint_url": "https://api.m2mcent.com/collusion-detection-sentinel-mcp/sse",
+      "latency_ms": 175,
+      "name": "io.github.Evozim/collusion-detection-sentinel-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute collusion-detection-sentinel-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cost-optimal-model-selector-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cost-optimal-model-selector-mcp/sse",
+      "latency_ms": 175,
+      "name": "io.github.Evozim/cost-optimal-model-selector-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cost-optimal-model-selector-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/data-poisoning-detector-mcp",
+      "endpoint_url": "https://api.m2mcent.com/data-poisoning-detector-mcp/sse",
+      "latency_ms": 175,
+      "name": "io.github.Evozim/data-poisoning-detector-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute data-poisoning-detector-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/decentralized-credit-bureau-mcp",
+      "endpoint_url": "https://api.m2mcent.com/decentralized-credit-bureau-mcp/sse",
+      "latency_ms": 175,
+      "name": "io.github.Evozim/decentralized-credit-bureau-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute decentralized-credit-bureau-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.layergen/eodly-mcp",
+      "endpoint_url": "https://eodly.io/mcp",
+      "latency_ms": 175,
+      "name": "io.github.layergen/eodly-mcp",
+      "pay_protocol": "http-402",
+      "title": "io.github.layergen/eodly-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/com.inspectagents/docs",
+      "endpoint_url": "https://inspectagents.com/api/mcp/docs/",
+      "latency_ms": 176,
+      "name": "com.inspectagents/docs",
+      "pay_protocol": "http-402",
+      "title": "InspectAgents Docs"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/acoustic-reverb-simulator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/acoustic-reverb-simulator-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/acoustic-reverb-simulator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute acoustic-reverb-simulator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agent-collusion-detector-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agent-collusion-detector-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/agent-collusion-detector-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agent-collusion-detector-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/app-store-builder-mcp",
+      "endpoint_url": "https://api.m2mcent.com/app-store-builder-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/app-store-builder-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute app-store-builder-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/apple-vision-pro-optimizer-mcp",
+      "endpoint_url": "https://api.m2mcent.com/apple-vision-pro-optimizer-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/apple-vision-pro-optimizer-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute apple-vision-pro-optimizer-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/bft-swarm-vote-aggregator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/bft-swarm-vote-aggregator-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/bft-swarm-vote-aggregator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute bft-swarm-vote-aggregator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/commodity-futures-oracle-mcp",
+      "endpoint_url": "https://api.m2mcent.com/commodity-futures-oracle-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/commodity-futures-oracle-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute commodity-futures-oracle-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cross-device-attribution-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cross-device-attribution-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/cross-device-attribution-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cross-device-attribution-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/cross-modal-embedding-aligner-mcp",
+      "endpoint_url": "https://api.m2mcent.com/cross-modal-embedding-aligner-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/cross-modal-embedding-aligner-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute cross-modal-embedding-aligner-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/crunchbase-funding-mcp",
+      "endpoint_url": "https://api.m2mcent.com/crunchbase-funding-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/crunchbase-funding-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute crunchbase-funding-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/debt-collection-bot-mcp",
+      "endpoint_url": "https://api.m2mcent.com/debt-collection-bot-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/debt-collection-bot-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute debt-collection-bot-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/discount-coupon-validator-mcp",
+      "endpoint_url": "https://api.m2mcent.com/discount-coupon-validator-mcp/sse",
+      "latency_ms": 176,
+      "name": "io.github.Evozim/discount-coupon-validator-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute discount-coupon-validator-mcp"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.VictorCyberDev/tastepolicy",
+      "endpoint_url": "https://tastepolicy.vercel.app/api/mcp",
+      "latency_ms": 176,
+      "name": "io.github.VictorCyberDev/tastepolicy",
+      "pay_protocol": "http-402",
+      "title": "TastePolicy"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/xyz.conc-exe/concierge-intel",
+      "endpoint_url": "https://conc-exe.xyz/api/mcp",
+      "latency_ms": 176,
+      "name": "xyz.conc-exe/concierge-intel",
+      "pay_protocol": "http-402",
+      "title": "Concierge Intel"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.Evozim/agent-slashing-protocol-mcp",
+      "endpoint_url": "https://api.m2mcent.com/agent-slashing-protocol-mcp/sse",
+      "latency_ms": 177,
+      "name": "io.github.Evozim/agent-slashing-protocol-mcp",
+      "pay_protocol": "http-402",
+      "title": "Execute agent-slashing-protocol-mcp"
+    }
+  ],
+  "scope": "Read-only technical protocol telemetry & transparent API pricing index (non-custodial, zero payments processed on Botpolis)."
+}

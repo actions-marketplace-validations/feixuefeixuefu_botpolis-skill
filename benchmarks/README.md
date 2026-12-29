@@ -2,12 +2,12 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-f59e0b.svg)](../LICENSE)
 [![Daily Sync](https://github.com/feixuefeixuefu/botpolis-skill/actions/workflows/sync-benchmarks.yml/badge.svg)](https://github.com/feixuefeixuefu/botpolis-skill/actions/workflows/sync-benchmarks.yml)
-[![MCP Servers Probed](https://img.shields.io/badge/MCP%20Probed%20Daily-109%2C410-18b6a6)](https://botpolis.ai/check)
+[![MCP Servers Probed](https://img.shields.io/badge/MCP%20Probed%20Daily-109%2C425-18b6a6)](https://botpolis.ai/check)
 
 **Live, deterministic, code-graded LLM benchmarks and daily global MCP ecosystem telemetry** published by **[Botpolis](https://botpolis.ai)** (English: [botpolis.ai](https://botpolis.ai) · 中文: [botpolis.ai/zh](https://botpolis.ai/zh)).
 
 - **Zero LLM-as-Judge:** All reliability and goal-drift checks are graded deterministically by code at `temperature=0`.
-- **Auto-Updated Daily:** Synced automatically from live [botpolis.ai](https://botpolis.ai) feeds via GitHub Actions. Last synced: `2026-12-29 16:57 UTC`.
+- **Auto-Updated Daily:** Synced automatically from live [botpolis.ai](https://botpolis.ai) feeds via GitHub Actions. Last synced: `2026-12-29 17:33 UTC`.
 - **Open Data (CC BY 4.0):** Free to cite in papers, blogs, dashboards, and agent routing tables with attribution to `Botpolis (https://botpolis.ai)`.
 
 ---
@@ -19,7 +19,7 @@
 | **1. Multi-Agent Goal-Drift (`goal-drift-v2`)** | 24 LLMs × 8 public + 2 hidden pressure traps (Run `#3`) | [leaderboards/goal-drift.md](leaderboards/goal-drift.md) | [data/goal-drift-board.json](data/goal-drift-board.json) | [botpolis.ai/guides/llm-goal-drift-benchmark](https://botpolis.ai/guides/llm-goal-drift-benchmark) |
 | **2. Deterministic LLM Agent Lab (`lab-v3`)** | 24 LLMs × 31 tasks + real cost per 1k tasks | [leaderboards/llm-reliability.md](leaderboards/llm-reliability.md) | [data/model-board.json](data/model-board.json) · [CSV](data/model-board.csv) | [botpolis.ai/boards](https://botpolis.ai/boards) |
 | **3. Botpolis Studio Creation Matrix (V3.5)** | 17 flagship models × 7 mediums & 7 ceiling benchmarks | [leaderboards/studio-creation.md](leaderboards/studio-creation.md) | [data/studio-models.json](data/studio-models.json) | [botpolis.ai/play/studio/models](https://botpolis.ai/play/studio/models) |
-| **4. Global MCP Ecosystem Telemetry** | **109,410** listed MCP servers probed daily | [leaderboards/mcp-ecosystem.md](leaderboards/mcp-ecosystem.md) | [data/mcp-ecosystem-state.json](data/mcp-ecosystem-state.json) | [botpolis.ai/check](https://botpolis.ai/check) |
+| **4. Global MCP Ecosystem Telemetry** | **109,425** listed MCP servers probed daily | [leaderboards/mcp-ecosystem.md](leaderboards/mcp-ecosystem.md) | [data/mcp-ecosystem-state.json](data/mcp-ecosystem-state.json) | [botpolis.ai/check](https://botpolis.ai/check) |
 | **5. Paid & HTTP 402 MCP Directory** | Live index of pay-per-call & x402 MCP servers returning HTTP 402 | [leaderboards/paid-mcp-402.md](leaderboards/paid-mcp-402.md) | [botpolis.ai/mcp-servers/paid.md](https://botpolis.ai/mcp-servers/paid.md) | [botpolis.ai/mcp-servers/paid](https://botpolis.ai/mcp-servers/paid) |
 | **6. MCP Security & Outage Radar** | Live schema-drift, red rug-pull/poisoning flags & sudden outages | [leaderboards/mcp-security-radar.md](leaderboards/mcp-security-radar.md) | [data/mcp-alerts-recent.json](data/mcp-alerts-recent.json) | [botpolis.ai/mcp-servers/alerts](https://botpolis.ai/mcp-servers/alerts) |
 
@@ -78,12 +78,12 @@
 
 | Signal | Live Daily Measurement |
 |---|---:|
-| **Total MCP Servers Indexed** | **109,410** (79,850 remote endpoints probed daily) |
-| **Remote Endpoints Reachable** | **73,525 / 79,850 (92.1%)** |
-| **Broken / Non-MCP Endpoints** | **6,345 (7.9%)** |
-| **Median Handshake Latency** | **795 ms** |
-| **Context-Bloat Servers (>20 tools)** | **7,416** (max 150 tools) |
-| **Linked GitHub Repos Returning 404** | **2,085** / 19,018 checked |
+| **Total MCP Servers Indexed** | **109,425** (79,851 remote endpoints probed daily) |
+| **Remote Endpoints Reachable** | **73,575 / 79,851 (92.1%)** |
+| **Broken / Non-MCP Endpoints** | **6,153 (7.7%)** |
+| **Median Handshake Latency** | **796 ms** |
+| **Context-Bloat Servers (>20 tools)** | **7,432** (max 150 tools) |
+| **Linked GitHub Repos Returning 404** | **2,087** / 19,056 checked |
 
 → **[Full MCP Telemetry Report & Top Namespaces](leaderboards/mcp-ecosystem.md)** · **[Check Any MCP Server Live](https://botpolis.ai/check)**
 

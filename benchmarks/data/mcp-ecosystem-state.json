@@ -1,29 +1,29 @@
 {
   "data": {
-    "At": "2026-12-29T16:54:50.567762642Z",
+    "At": "2026-12-29T17:30:34.686349037Z",
     "Auth": 27951,
     "Config": 586,
     "Down": 5300,
-    "Entities": 108280,
-    "Error": 1045,
-    "GHRepo": 63738,
-    "IOGithub": 52893,
-    "LatMed": 795,
-    "Local": 29560,
-    "Never": 0,
-    "Ok": 44988,
+    "Entities": 108295,
+    "Error": 853,
+    "GHRepo": 63752,
+    "IOGithub": 52907,
+    "LatMed": 796,
+    "Local": 29574,
+    "Never": 1,
+    "Ok": 45038,
     "OwnDomain": 45826,
     "Probed7": 79849,
-    "Remote": 79850,
+    "Remote": 79851,
     "RepoArch": 115,
-    "RepoGone": 2085,
-    "RepoN": 19018,
+    "RepoGone": 2087,
+    "RepoN": 19056,
     "RepoStale": 856,
-    "ScanN": 348,
-    "ScanRed": 32,
+    "ScanN": 351,
+    "ScanRed": 35,
     "ScanYellow": 14,
-    "Tools20": 7416,
-    "ToolsAny": 46329,
+    "Tools20": 7432,
+    "ToolsAny": 46343,
     "ToolsMax": 150,
     "ToolsMed": 7,
     "TopPub": [
@@ -68,10 +68,10 @@
         "NS": "io.github.Evozim"
       }
     ],
-    "Total": 109410,
+    "Total": 109425,
     "Weeks": [
       {
-        "N": 4799,
+        "N": 4778,
         "W": "2026-11-02"
       },
       {
@@ -103,11 +103,11 @@
         "W": "2026-12-21"
       },
       {
-        "N": 2493,
+        "N": 2509,
         "W": "2026-12-28"
       }
     ],
-    "WithRepo": 63862
+    "WithRepo": 63876
   },
   "license": "CC BY 4.0 — cite Botpolis Check with a link",
   "method": "https://botpolis.ai/check/method",

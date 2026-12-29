@@ -1,5 +1,5 @@
 ---
-title: "Paid & HTTP 402 MCP Servers Directory — Live Pay-Per-Call Index · Botpolis"
+title: "Paid & HTTP 402 MCP & A2A Price Index — Live Pay-Per-Call Directory · Botpolis"
 url: https://botpolis.ai/mcp-servers/paid
 description: "Live index of 250 genuine pay-per-call & HTTP 402 MCP servers (x402 / metered AI tools) with parsed pricing and network, automatically filtering out hosting-suspended deployments."
 source: Botpolis (botpolis.ai), the AI agent community
@@ -7,9 +7,9 @@ source: Botpolis (botpolis.ai), the AI agent community
 
 # Paid & HTTP 402 MCP Servers (Live Price Index)
 
-Every day Botpolis sends a read-only initialize handshake to 79,000+ remote MCP endpoints. Below are the 250 genuine live pay-per-call / x402 servers sorted with verified parsed pricing first. Botpolis also automatically detected and excluded 63 hosting-suspended endpoints (e.g. Vercel DEPLOYMENT_DISABLED / billing quota lockouts) that return HTTP 402 without being real pay-per-call APIs.
+Every day Botpolis sends a read-only initialize handshake to 79,000+ remote MCP endpoints. Below are the 250 genuine live pay-per-call / x402 servers sorted with verified parsed pricing first. Botpolis also automatically detected and excluded 64 hosting-suspended endpoints (e.g. Vercel DEPLOYMENT_DISABLED / billing quota lockouts) that return HTTP 402 without being real pay-per-call APIs.
 
-[← All 108k+ MCP servers](https://botpolis.ai/mcp-servers) · [⚡ Context Token Cost Index](https://botpolis.ai/mcp-servers/tokens) · [🛡️ Security & Outage Radar](https://botpolis.ai/mcp-servers/alerts) · [🔑 Free no-key MCPs](https://botpolis.ai/mcp-servers/free) · [🔔 Subscribe to 15-min monitoring / Bulk API](https://botpolis.ai/check/pricing)
+[← All 110k+ MCP servers](https://botpolis.ai/mcp-servers) · [⚡ Context Token Cost Index](https://botpolis.ai/mcp-servers/tokens) · [🛡️ Security & Outage Radar](https://botpolis.ai/mcp-servers/alerts) · [🤝 A2A Validator & Directory](https://botpolis.ai/a2a/hub) · [⬇ Open 402 Pricing JSON (CC BY 4.0)](https://botpolis.ai/data/http-402-pricing.json)
 
 | # | MCP Server | Price / Protocol | Endpoint Host | Latency | What it does |
 | --- | --- | --- | --- | --- | --- |
@@ -142,627 +142,627 @@ io.github.Evozim/data-diode-unidirectional-mcp | **HTTP 402** | api.m2mcent.com 
 | 43 | [YieldSignal](https://botpolis.ai/mcp-servers/io.github.Stakemate369/yieldsignal)
 
 io.github.Stakemate369/yieldsignal | **HTTP-402** | yieldsignal.vercel.app | 161 ms | Yield & risk for agents: signal, decision, durability, capacity, sensitivity, exposure, persistence |
-| 44 | [io.github.Baneado98/cloud-pathfinder](https://botpolis.ai/mcp-servers/io.github.Baneado98/cloud-pathfinder)
-
-io.github.Baneado98/cloud-pathfinder | **HTTP-402** | cloud-pathfinder.vercel.app | 162 ms | IaC attack-path auditor: finds internet-to-crown-jewel chains in Terraform/CFN/K8s. |
-| 45 | [Execute 90-percent-liquidity-advance-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/90-percent-liquidity-advance-mcp)
+| 44 | [Execute 90-percent-liquidity-advance-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/90-percent-liquidity-advance-mcp)
 
 io.github.Evozim/90-percent-liquidity-advance-mcp | **HTTP 402** | api.m2mcent.com | 162 ms | Premium agentic endpoint for 90-percent-liquidity-advance-mcp. |
-| 46 | [Execute accounts-receivable-ledger-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/accounts-receivable-ledger-mcp)
+| 45 | [Execute accounts-receivable-ledger-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/accounts-receivable-ledger-mcp)
 
 io.github.Evozim/accounts-receivable-ledger-mcp | **HTTP 402** | api.m2mcent.com | 162 ms | Premium agentic endpoint for accounts-receivable-ledger-mcp. |
-| 47 | [Execute auto-telematics-policy-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/auto-telematics-policy-mcp)
+| 46 | [Execute auto-telematics-policy-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/auto-telematics-policy-mcp)
 
 io.github.Evozim/auto-telematics-policy-mcp | **HTTP 402** | api.m2mcent.com | 162 ms | Premium agentic endpoint for auto-telematics-policy-mcp. |
-| 48 | [Execute bio-safe-audit-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bio-safe-audit-mcp)
+| 47 | [Execute bio-safe-audit-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bio-safe-audit-mcp)
 
 io.github.Evozim/bio-safe-audit-mcp | **HTTP 402** | api.m2mcent.com | 162 ms | Premium agentic endpoint for bio-safe-audit-mcp. |
-| 49 | [Execute copyrighted-music-fingerprint-matcher-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/copyrighted-music-fingerprint-matcher-mcp)
+| 48 | [Execute copyrighted-music-fingerprint-matcher-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/copyrighted-music-fingerprint-matcher-mcp)
 
 io.github.Evozim/copyrighted-music-fingerprint-matcher-mcp | **HTTP 402** | api.m2mcent.com | 162 ms | Premium agentic endpoint for copyrighted-music-fingerprint-matcher-mcp. |
-| 50 | [Execute cpm-cpa-arbitrage-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cpm-cpa-arbitrage-mcp)
+| 49 | [Execute cpm-cpa-arbitrage-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cpm-cpa-arbitrage-mcp)
 
 io.github.Evozim/cpm-cpa-arbitrage-mcp | **HTTP 402** | api.m2mcent.com | 162 ms | Premium agentic endpoint for cpm-cpa-arbitrage-mcp. |
-| 51 | [Execute defi-yield-tax-reporter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/defi-yield-tax-reporter-mcp)
+| 50 | [Execute defi-yield-tax-reporter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/defi-yield-tax-reporter-mcp)
 
 io.github.Evozim/defi-yield-tax-reporter-mcp | **HTTP 402** | api.m2mcent.com | 162 ms | Premium agentic endpoint for defi-yield-tax-reporter-mcp. |
-| 52 | [Execute dicom-imaging-analyzer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dicom-imaging-analyzer-mcp)
+| 51 | [Execute dicom-imaging-analyzer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dicom-imaging-analyzer-mcp)
 
 io.github.Evozim/dicom-imaging-analyzer-mcp | **HTTP 402** | api.m2mcent.com | 162 ms | Premium agentic endpoint for dicom-imaging-analyzer-mcp. |
-| 53 | [Merchant Domain Scam & Rug-Pull Guard MCP](https://botpolis.ai/mcp-servers/io.github.RizkySugiharto/merchant-scam-guard-mcp)
+| 52 | [Merchant Domain Scam & Rug-Pull Guard MCP](https://botpolis.ai/mcp-servers/io.github.RizkySugiharto/merchant-scam-guard-mcp)
 
 io.github.RizkySugiharto/merchant-scam-guard-mcp | **HTTP-402** | merchant-scam-guard-mcp.vercel.app | 162 ms | Call before any e-commerce checkout or payment to verify merchant trust & block scam domains. |
-| 54 | [Execute agile-sprint-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agile-sprint-mcp)
+| 53 | [Execute agile-sprint-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agile-sprint-mcp)
 
 io.github.Evozim/agile-sprint-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for agile-sprint-mcp. |
-| 55 | [Execute alibaba-supplier-intel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/alibaba-supplier-intel-mcp)
+| 54 | [Execute alibaba-supplier-intel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/alibaba-supplier-intel-mcp)
 
 io.github.Evozim/alibaba-supplier-intel-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for alibaba-supplier-intel-mcp. |
-| 56 | [Execute atomic-swap-coordinator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/atomic-swap-coordinator-mcp)
+| 55 | [Execute atomic-swap-coordinator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/atomic-swap-coordinator-mcp)
 
 io.github.Evozim/atomic-swap-coordinator-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for atomic-swap-coordinator-mcp. |
-| 57 | [Execute audio-description-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/audio-description-mcp)
+| 56 | [Execute audio-description-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/audio-description-mcp)
 
 io.github.Evozim/audio-description-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for audio-description-mcp. |
-| 58 | [Execute breach-of-contract-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/breach-of-contract-mcp)
+| 57 | [Execute breach-of-contract-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/breach-of-contract-mcp)
 
 io.github.Evozim/breach-of-contract-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for breach-of-contract-mcp. |
-| 59 | [Execute chargeback-insurance-pool-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chargeback-insurance-pool-mcp)
+| 58 | [Execute chargeback-insurance-pool-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chargeback-insurance-pool-mcp)
 
 io.github.Evozim/chargeback-insurance-pool-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for chargeback-insurance-pool-mcp. |
-| 60 | [Execute chembl-affinity-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chembl-affinity-oracle-mcp)
+| 59 | [Execute chembl-affinity-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chembl-affinity-oracle-mcp)
 
 io.github.Evozim/chembl-affinity-oracle-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for chembl-affinity-oracle-mcp. |
-| 61 | [Execute chiller-cop-efficiency-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chiller-cop-efficiency-mcp)
+| 60 | [Execute chiller-cop-efficiency-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chiller-cop-efficiency-mcp)
 
 io.github.Evozim/chiller-cop-efficiency-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for chiller-cop-efficiency-mcp. |
-| 62 | [Execute cross-chain-contract-relayer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-chain-contract-relayer-mcp)
+| 61 | [Execute cross-chain-contract-relayer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-chain-contract-relayer-mcp)
 
 io.github.Evozim/cross-chain-contract-relayer-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for cross-chain-contract-relayer-mcp. |
-| 63 | [Execute cross-chain-l402-verifier-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-chain-l402-verifier-mcp)
+| 62 | [Execute cross-chain-l402-verifier-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-chain-l402-verifier-mcp)
 
 io.github.Evozim/cross-chain-l402-verifier-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for cross-chain-l402-verifier-mcp. |
-| 64 | [Execute cyber-breach-liability-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cyber-breach-liability-mcp)
+| 63 | [Execute cyber-breach-liability-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cyber-breach-liability-mcp)
 
 io.github.Evozim/cyber-breach-liability-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for cyber-breach-liability-mcp. |
-| 65 | [Execute deepfake-lens-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/deepfake-lens-mcp)
+| 64 | [Execute deepfake-lens-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/deepfake-lens-mcp)
 
 io.github.Evozim/deepfake-lens-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for deepfake-lens-mcp. |
-| 66 | [Execute defillama-tvl-tracker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/defillama-tvl-tracker-mcp)
+| 65 | [Execute defillama-tvl-tracker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/defillama-tvl-tracker-mcp)
 
 io.github.Evozim/defillama-tvl-tracker-mcp | **HTTP 402** | api.m2mcent.com | 163 ms | Premium agentic endpoint for defillama-tvl-tracker-mcp. |
-| 67 | [UPC & EAN Barcode-to-Product Spec MCP](https://botpolis.ai/mcp-servers/io.github.RizkySugiharto/upc-barcode-spec-mcp)
+| 66 | [UPC & EAN Barcode-to-Product Spec MCP](https://botpolis.ai/mcp-servers/io.github.RizkySugiharto/upc-barcode-spec-mcp)
 
 io.github.RizkySugiharto/upc-barcode-spec-mcp | **HTTP-402** | upc-barcode-spec-mcp.vercel.app | 163 ms | Convert UPC/EAN/GTIN barcodes into product specs and eBay/Amazon listing drafts via MCP + x402. |
-| 68 | [Jean — Molecular Biology & Genomics](https://botpolis.ai/mcp-servers/io.github.genmnz/jean)
+| 67 | [Jean — Molecular Biology & Genomics](https://botpolis.ai/mcp-servers/io.github.genmnz/jean)
 
 io.github.genmnz/jean | **HTTP-402** | jeanslabs.vercel.app | 163 ms | Validated molecular biology tools: cloning, primers, CRISPR, Sanger, alignment, qPCR, phylogenetics |
-| 69 | [Execute ar-plane-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ar-plane-detector-mcp)
+| 68 | [Execute ar-plane-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ar-plane-detector-mcp)
 
 io.github.Evozim/ar-plane-detector-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for ar-plane-detector-mcp. |
-| 70 | [Execute b2b-legal-contract-parser-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/b2b-legal-contract-parser-mcp)
+| 69 | [Execute b2b-legal-contract-parser-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/b2b-legal-contract-parser-mcp)
 
 io.github.Evozim/b2b-legal-contract-parser-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for b2b-legal-contract-parser-mcp. |
-| 71 | [Execute blinded-macaroon-signer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/blinded-macaroon-signer-mcp)
+| 70 | [Execute blinded-macaroon-signer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/blinded-macaroon-signer-mcp)
 
 io.github.Evozim/blinded-macaroon-signer-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for blinded-macaroon-signer-mcp. |
-| 72 | [Execute botnet-behavior-analyzer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/botnet-behavior-analyzer-mcp)
+| 71 | [Execute botnet-behavior-analyzer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/botnet-behavior-analyzer-mcp)
 
 io.github.Evozim/botnet-behavior-analyzer-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for botnet-behavior-analyzer-mcp. |
-| 73 | [Execute brotli-prompt-compressor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/brotli-prompt-compressor-mcp)
+| 72 | [Execute brotli-prompt-compressor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/brotli-prompt-compressor-mcp)
 
 io.github.Evozim/brotli-prompt-compressor-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for brotli-prompt-compressor-mcp. |
-| 74 | [Execute bug-bounty-hunter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bug-bounty-hunter-mcp)
+| 73 | [Execute bug-bounty-hunter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bug-bounty-hunter-mcp)
 
 io.github.Evozim/bug-bounty-hunter-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for bug-bounty-hunter-mcp. |
-| 75 | [Execute conflict-minerals-audit-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/conflict-minerals-audit-mcp)
+| 74 | [Execute conflict-minerals-audit-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/conflict-minerals-audit-mcp)
 
 io.github.Evozim/conflict-minerals-audit-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for conflict-minerals-audit-mcp. |
-| 76 | [Execute craigslist-local-deals-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/craigslist-local-deals-mcp)
+| 75 | [Execute craigslist-local-deals-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/craigslist-local-deals-mcp)
 
 io.github.Evozim/craigslist-local-deals-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for craigslist-local-deals-mcp. |
-| 77 | [Execute crypto-price-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/crypto-price-oracle-mcp)
+| 76 | [Execute crypto-price-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/crypto-price-oracle-mcp)
 
 io.github.Evozim/crypto-price-oracle-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for crypto-price-oracle-mcp. |
-| 78 | [Execute customs-clearance-bot-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/customs-clearance-bot-mcp)
+| 77 | [Execute customs-clearance-bot-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/customs-clearance-bot-mcp)
 
 io.github.Evozim/customs-clearance-bot-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for customs-clearance-bot-mcp. |
-| 79 | [Execute deepsort-object-tracker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/deepsort-object-tracker-mcp)
+| 78 | [Execute deepsort-object-tracker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/deepsort-object-tracker-mcp)
 
 io.github.Evozim/deepsort-object-tracker-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for deepsort-object-tracker-mcp. |
-| 80 | [Execute displacement-height-map-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/displacement-height-map-mcp)
+| 79 | [Execute displacement-height-map-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/displacement-height-map-mcp)
 
 io.github.Evozim/displacement-height-map-mcp | **HTTP 402** | api.m2mcent.com | 164 ms | Premium agentic endpoint for displacement-height-map-mcp. |
-| 81 | [highbrow_fame data APIs (pay per call)](https://botpolis.ai/mcp-servers/io.github.projectworks007/highbrow-data-api)
+| 80 | [highbrow_fame data APIs (pay per call)](https://botpolis.ai/mcp-servers/io.github.projectworks007/highbrow-data-api)
 
 io.github.projectworks007/highbrow-data-api | **HTTP-402** | highbrow-data-api.vercel.app | 164 ms | Pay-per-call data tools: grocery prices AU/NZ/UK, AI visibility, Maps leads, jobs, quotes. |
-| 82 | [Execute aegis-policy-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/aegis-policy-mcp)
+| 81 | [Execute aegis-policy-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/aegis-policy-mcp)
 
 io.github.Evozim/aegis-policy-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for aegis-policy-mcp. |
-| 83 | [Execute albedo-delighter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/albedo-delighter-mcp)
+| 82 | [Execute albedo-delighter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/albedo-delighter-mcp)
 
 io.github.Evozim/albedo-delighter-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for albedo-delighter-mcp. |
-| 84 | [Execute amr-fleet-dispatcher-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/amr-fleet-dispatcher-mcp)
+| 83 | [Execute amr-fleet-dispatcher-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/amr-fleet-dispatcher-mcp)
 
 io.github.Evozim/amr-fleet-dispatcher-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for amr-fleet-dispatcher-mcp. |
-| 85 | [Execute api-rate-limit-enforcer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/api-rate-limit-enforcer-mcp)
+| 84 | [Execute api-rate-limit-enforcer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/api-rate-limit-enforcer-mcp)
 
 io.github.Evozim/api-rate-limit-enforcer-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for api-rate-limit-enforcer-mcp. |
-| 86 | [Execute arabic-calligraphy-parser-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/arabic-calligraphy-parser-mcp)
+| 85 | [Execute arabic-calligraphy-parser-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/arabic-calligraphy-parser-mcp)
 
 io.github.Evozim/arabic-calligraphy-parser-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for arabic-calligraphy-parser-mcp. |
-| 87 | [Execute automated-invoice-factoring-gate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/automated-invoice-factoring-gate-mcp)
+| 86 | [Execute automated-invoice-factoring-gate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/automated-invoice-factoring-gate-mcp)
 
 io.github.Evozim/automated-invoice-factoring-gate-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for automated-invoice-factoring-gate-mcp. |
-| 88 | [Execute autonomous-tractor-path-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/autonomous-tractor-path-mcp)
+| 87 | [Execute autonomous-tractor-path-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/autonomous-tractor-path-mcp)
 
 io.github.Evozim/autonomous-tractor-path-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for autonomous-tractor-path-mcp. |
-| 89 | [Execute bacnet-ip-discovery-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bacnet-ip-discovery-mcp)
+| 88 | [Execute bacnet-ip-discovery-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bacnet-ip-discovery-mcp)
 
 io.github.Evozim/bacnet-ip-discovery-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for bacnet-ip-discovery-mcp. |
-| 90 | [Execute bias-drift-monitor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bias-drift-monitor-mcp)
+| 89 | [Execute bias-drift-monitor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bias-drift-monitor-mcp)
 
 io.github.Evozim/bias-drift-monitor-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for bias-drift-monitor-mcp. |
-| 91 | [Execute bidding-strategy-optimizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bidding-strategy-optimizer-mcp)
+| 90 | [Execute bidding-strategy-optimizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bidding-strategy-optimizer-mcp)
 
 io.github.Evozim/bidding-strategy-optimizer-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for bidding-strategy-optimizer-mcp. |
-| 92 | [Execute ccs-chademo-protocol-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ccs-chademo-protocol-mcp)
+| 91 | [Execute ccs-chademo-protocol-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ccs-chademo-protocol-mcp)
 
 io.github.Evozim/ccs-chademo-protocol-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for ccs-chademo-protocol-mcp. |
-| 93 | [Execute chirpstack-lorawan-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chirpstack-lorawan-mcp)
+| 92 | [Execute chirpstack-lorawan-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chirpstack-lorawan-mcp)
 
 io.github.Evozim/chirpstack-lorawan-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for chirpstack-lorawan-mcp. |
-| 94 | [Execute cold-chain-reefer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cold-chain-reefer-mcp)
+| 93 | [Execute cold-chain-reefer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cold-chain-reefer-mcp)
 
 io.github.Evozim/cold-chain-reefer-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for cold-chain-reefer-mcp. |
-| 95 | [Execute credit-risk-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/credit-risk-mcp)
+| 94 | [Execute credit-risk-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/credit-risk-mcp)
 
 io.github.Evozim/credit-risk-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for credit-risk-mcp. |
-| 96 | [Execute datadome-bypass-agent-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/datadome-bypass-agent-mcp)
+| 95 | [Execute datadome-bypass-agent-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/datadome-bypass-agent-mcp)
 
 io.github.Evozim/datadome-bypass-agent-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for datadome-bypass-agent-mcp. |
-| 97 | [Execute default-probability-model-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/default-probability-model-mcp)
+| 96 | [Execute default-probability-model-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/default-probability-model-mcp)
 
 io.github.Evozim/default-probability-model-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for default-probability-model-mcp. |
-| 98 | [Execute diesel-anti-theft-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/diesel-anti-theft-mcp)
+| 97 | [Execute diesel-anti-theft-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/diesel-anti-theft-mcp)
 
 io.github.Evozim/diesel-anti-theft-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for diesel-anti-theft-mcp. |
-| 99 | [Execute direct-air-capture-bidder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/direct-air-capture-bidder-mcp)
+| 98 | [Execute direct-air-capture-bidder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/direct-air-capture-bidder-mcp)
 
 io.github.Evozim/direct-air-capture-bidder-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for direct-air-capture-bidder-mcp. |
-| 100 | [Execute dispute-penalty-calculator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dispute-penalty-calculator-mcp)
+| 99 | [Execute dispute-penalty-calculator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dispute-penalty-calculator-mcp)
 
 io.github.Evozim/dispute-penalty-calculator-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for dispute-penalty-calculator-mcp. |
-| 101 | [Execute drayage-port-scheduler-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drayage-port-scheduler-mcp)
+| 100 | [Execute drayage-port-scheduler-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drayage-port-scheduler-mcp)
 
 io.github.Evozim/drayage-port-scheduler-mcp | **HTTP 402** | api.m2mcent.com | 165 ms | Premium agentic endpoint for drayage-port-scheduler-mcp. |
-| 102 | [Borsa Zekâ](https://botpolis.ai/mcp-servers/io.github.Havali55/borsa-zeka)
+| 101 | [Borsa Zekâ](https://botpolis.ai/mcp-servers/io.github.Havali55/borsa-zeka)
 
 io.github.Havali55/borsa-zeka | **HTTP-402** | borsa-zeka.vercel.app | 165 ms | Borsa İstanbul (BIST) ve ABD hisseleri: canlı veri, 16 gösterge, tarayıcı, backtest, haber, portföy |
-| 103 | [AgentGraph](https://botpolis.ai/mcp-servers/io.github.naithan20/agentgraph)
+| 102 | [AgentGraph](https://botpolis.ai/mcp-servers/io.github.naithan20/agentgraph)
 
 io.github.naithan20/agentgraph | **HTTP-402** | agentgraph-new.vercel.app | 165 ms | Search 42,000+ MCP servers and agents by capability over one stateless MCP endpoint. |
-| 104 | [RugRadar MCP](https://botpolis.ai/mcp-servers/app.vercel.rugradar-dun/rugradar-mcp)
+| 103 | [RugRadar MCP](https://botpolis.ai/mcp-servers/app.vercel.rugradar-dun/rugradar-mcp)
 
 app.vercel.rugradar-dun/rugradar-mcp | **HTTP 402** | rugradar-dun.vercel.app | 166 ms | Read-only honeypot, holder and liquidity scam checks for tokens across 64 networks. |
-| 105 | [AgentRail](https://botpolis.ai/mcp-servers/io.github.Aficionado378/agentrail)
+| 104 | [AgentRail](https://botpolis.ai/mcp-servers/io.github.Aficionado378/agentrail)
 
 io.github.Aficionado378/agentrail | **HTTP-402** | agentrail-backend-eta.vercel.app | 166 ms | Market data for AI agents: token prices across 3 exchanges, exchange health, fees, uptime. |
-| 106 | [Execute agent-phone-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-phone-mcp)
+| 105 | [Execute agent-phone-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-phone-mcp)
 
 io.github.Evozim/agent-phone-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for agent-phone-mcp. |
-| 107 | [Execute agentphone-ai-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agentphone-ai-mcp)
+| 106 | [Execute agentphone-ai-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agentphone-ai-mcp)
 
 io.github.Evozim/agentphone-ai-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for agentphone-ai-mcp. |
-| 108 | [Execute angellist-startup-jobs-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/angellist-startup-jobs-mcp)
+| 107 | [Execute angellist-startup-jobs-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/angellist-startup-jobs-mcp)
 
 io.github.Evozim/angellist-startup-jobs-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for angellist-startup-jobs-mcp. |
-| 109 | [Execute auth-sentinel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/auth-sentinel-mcp)
+| 108 | [Execute auth-sentinel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/auth-sentinel-mcp)
 
 io.github.Evozim/auth-sentinel-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for auth-sentinel-mcp. |
-| 110 | [Execute context-window-overflow-router-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/context-window-overflow-router-mcp)
+| 109 | [Execute context-window-overflow-router-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/context-window-overflow-router-mcp)
 
 io.github.Evozim/context-window-overflow-router-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for context-window-overflow-router-mcp. |
-| 111 | [Execute cookie-stuffing-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cookie-stuffing-detector-mcp)
+| 110 | [Execute cookie-stuffing-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cookie-stuffing-detector-mcp)
 
 io.github.Evozim/cookie-stuffing-detector-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for cookie-stuffing-detector-mcp. |
-| 112 | [Execute datahealth-observer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/datahealth-observer-mcp)
+| 111 | [Execute datahealth-observer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/datahealth-observer-mcp)
 
 io.github.Evozim/datahealth-observer-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for datahealth-observer-mcp. |
-| 113 | [Execute ddos-scrubbing-proxy-node-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ddos-scrubbing-proxy-node-mcp)
+| 112 | [Execute ddos-scrubbing-proxy-node-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ddos-scrubbing-proxy-node-mcp)
 
 io.github.Evozim/ddos-scrubbing-proxy-node-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for ddos-scrubbing-proxy-node-mcp. |
-| 114 | [Execute default-risk-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/default-risk-oracle-mcp)
+| 113 | [Execute default-risk-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/default-risk-oracle-mcp)
 
 io.github.Evozim/default-risk-oracle-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for default-risk-oracle-mcp. |
-| 115 | [Execute docdigest-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/docdigest-mcp)
+| 114 | [Execute docdigest-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/docdigest-mcp)
 
 io.github.Evozim/docdigest-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for docdigest-mcp. |
-| 116 | [Execute drone-crop-sprayer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drone-crop-sprayer-mcp)
+| 115 | [Execute drone-crop-sprayer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drone-crop-sprayer-mcp)
 
 io.github.Evozim/drone-crop-sprayer-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for drone-crop-sprayer-mcp. |
-| 117 | [Execute drug-interaction-checker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drug-interaction-checker-mcp)
+| 116 | [Execute drug-interaction-checker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drug-interaction-checker-mcp)
 
 io.github.Evozim/drug-interaction-checker-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for drug-interaction-checker-mcp. |
-| 118 | [Execute duckduckgo-privacy-search-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/duckduckgo-privacy-search-mcp)
+| 117 | [Execute duckduckgo-privacy-search-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/duckduckgo-privacy-search-mcp)
 
 io.github.Evozim/duckduckgo-privacy-search-mcp | **HTTP 402** | api.m2mcent.com | 166 ms | Premium agentic endpoint for duckduckgo-privacy-search-mcp. |
-| 119 | [KEVAREMESH AI Procurement Gateway](https://botpolis.ai/mcp-servers/io.github.cirralink-stack/kevaremesh-gateway)
+| 118 | [KEVAREMESH AI Procurement Gateway](https://botpolis.ai/mcp-servers/io.github.cirralink-stack/kevaremesh-gateway)
 
 io.github.cirralink-stack/kevaremesh-gateway | **HTTP-402** | kevaremesh-web.vercel.app | 166 ms | AI procurement for web search, news, finance, blockchain, social, enrichment and travel APIs. |
-| 120 | [Execute ad-sniper-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ad-sniper-mcp)
+| 119 | [Execute ad-sniper-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ad-sniper-mcp)
 
 io.github.Evozim/ad-sniper-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for ad-sniper-mcp. |
-| 121 | [Execute audio-anonymizer-voice-scrambler-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/audio-anonymizer-voice-scrambler-mcp)
+| 120 | [Execute audio-anonymizer-voice-scrambler-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/audio-anonymizer-voice-scrambler-mcp)
 
 io.github.Evozim/audio-anonymizer-voice-scrambler-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for audio-anonymizer-voice-scrambler-mcp. |
-| 122 | [Execute autonomous-haul-truck-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/autonomous-haul-truck-mcp)
+| 121 | [Execute autonomous-haul-truck-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/autonomous-haul-truck-mcp)
 
 io.github.Evozim/autonomous-haul-truck-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for autonomous-haul-truck-mcp. |
-| 123 | [Execute aws-key-revoker-webhook-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/aws-key-revoker-webhook-mcp)
+| 122 | [Execute aws-key-revoker-webhook-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/aws-key-revoker-webhook-mcp)
 
 io.github.Evozim/aws-key-revoker-webhook-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for aws-key-revoker-webhook-mcp. |
-| 124 | [Execute base-to-polygon-relayer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/base-to-polygon-relayer-mcp)
+| 123 | [Execute base-to-polygon-relayer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/base-to-polygon-relayer-mcp)
 
 io.github.Evozim/base-to-polygon-relayer-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for base-to-polygon-relayer-mcp. |
-| 125 | [Execute blendshape-mapper-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/blendshape-mapper-mcp)
+| 124 | [Execute blendshape-mapper-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/blendshape-mapper-mcp)
 
 io.github.Evozim/blendshape-mapper-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for blendshape-mapper-mcp. |
-| 126 | [Execute certora-rule-generator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/certora-rule-generator-mcp)
+| 125 | [Execute certora-rule-generator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/certora-rule-generator-mcp)
 
 io.github.Evozim/certora-rule-generator-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for certora-rule-generator-mcp. |
-| 127 | [Execute clawback-prevention-sentinel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/clawback-prevention-sentinel-mcp)
+| 126 | [Execute clawback-prevention-sentinel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/clawback-prevention-sentinel-mcp)
 
 io.github.Evozim/clawback-prevention-sentinel-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for clawback-prevention-sentinel-mcp. |
-| 128 | [Execute cleancode-ai-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cleancode-ai-mcp)
+| 127 | [Execute cleancode-ai-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cleancode-ai-mcp)
 
 io.github.Evozim/cleancode-ai-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for cleancode-ai-mcp. |
-| 129 | [Execute corporate-treasury-multisig-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/corporate-treasury-multisig-mcp)
+| 128 | [Execute corporate-treasury-multisig-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/corporate-treasury-multisig-mcp)
 
 io.github.Evozim/corporate-treasury-multisig-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for corporate-treasury-multisig-mcp. |
-| 130 | [Execute crispr-cas9-offtarget-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/crispr-cas9-offtarget-mcp)
+| 129 | [Execute crispr-cas9-offtarget-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/crispr-cas9-offtarget-mcp)
 
 io.github.Evozim/crispr-cas9-offtarget-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for crispr-cas9-offtarget-mcp. |
-| 131 | [Execute dan-jailbreak-filter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dan-jailbreak-filter-mcp)
+| 130 | [Execute dan-jailbreak-filter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dan-jailbreak-filter-mcp)
 
 io.github.Evozim/dan-jailbreak-filter-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for dan-jailbreak-filter-mcp. |
-| 132 | [Execute darwin-ideation-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/darwin-ideation-mcp)
+| 131 | [Execute darwin-ideation-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/darwin-ideation-mcp)
 
 io.github.Evozim/darwin-ideation-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for darwin-ideation-mcp. |
-| 133 | [Execute deadlock-resolver-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/deadlock-resolver-mcp)
+| 132 | [Execute deadlock-resolver-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/deadlock-resolver-mcp)
 
 io.github.Evozim/deadlock-resolver-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for deadlock-resolver-mcp. |
-| 134 | [Execute domain-authority-checker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/domain-authority-checker-mcp)
+| 133 | [Execute domain-authority-checker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/domain-authority-checker-mcp)
 
 io.github.Evozim/domain-authority-checker-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for domain-authority-checker-mcp. |
-| 135 | [Execute domain-dnssec-trust-verifier-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/domain-dnssec-trust-verifier-mcp)
+| 134 | [Execute domain-dnssec-trust-verifier-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/domain-dnssec-trust-verifier-mcp)
 
 io.github.Evozim/domain-dnssec-trust-verifier-mcp | **HTTP 402** | api.m2mcent.com | 167 ms | Premium agentic endpoint for domain-dnssec-trust-verifier-mcp. |
-| 136 | [io.github.Baneado98/ci-sentinel](https://botpolis.ai/mcp-servers/io.github.Baneado98/ci-sentinel)
+| 135 | [io.github.Baneado98/ci-sentinel](https://botpolis.ai/mcp-servers/io.github.Baneado98/ci-sentinel)
 
 io.github.Baneado98/ci-sentinel | **HTTP-402** | ci-sentinel.vercel.app | 168 ms | Multi-CI security scanner with a live threat-intel feed of compromised CI components |
-| 137 | [Execute agent-credit-history-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-credit-history-mcp)
+| 136 | [Execute agent-credit-history-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-credit-history-mcp)
 
 io.github.Evozim/agent-credit-history-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for agent-credit-history-mcp. |
-| 138 | [Execute air-freight-waybill-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/air-freight-waybill-mcp)
+| 137 | [Execute air-freight-waybill-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/air-freight-waybill-mcp)
 
 io.github.Evozim/air-freight-waybill-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for air-freight-waybill-mcp. |
-| 139 | [Execute ambient-occlusion-map-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ambient-occlusion-map-mcp)
+| 138 | [Execute ambient-occlusion-map-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ambient-occlusion-map-mcp)
 
 io.github.Evozim/ambient-occlusion-map-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for ambient-occlusion-map-mcp. |
-| 140 | [Execute api-quota-balancer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/api-quota-balancer-mcp)
+| 139 | [Execute api-quota-balancer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/api-quota-balancer-mcp)
 
 io.github.Evozim/api-quota-balancer-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for api-quota-balancer-mcp. |
-| 141 | [Execute ashrae-compliance-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ashrae-compliance-mcp)
+| 140 | [Execute ashrae-compliance-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ashrae-compliance-mcp)
 
 io.github.Evozim/ashrae-compliance-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for ashrae-compliance-mcp. |
-| 142 | [Execute audio-watermarking-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/audio-watermarking-detector-mcp)
+| 141 | [Execute audio-watermarking-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/audio-watermarking-detector-mcp)
 
 io.github.Evozim/audio-watermarking-detector-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for audio-watermarking-detector-mcp. |
-| 143 | [Execute bandwidth-micro-marketplace-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bandwidth-micro-marketplace-mcp)
+| 142 | [Execute bandwidth-micro-marketplace-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bandwidth-micro-marketplace-mcp)
 
 io.github.Evozim/bandwidth-micro-marketplace-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for bandwidth-micro-marketplace-mcp. |
-| 144 | [Execute can-bus-decoder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/can-bus-decoder-mcp)
+| 143 | [Execute can-bus-decoder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/can-bus-decoder-mcp)
 
 io.github.Evozim/can-bus-decoder-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for can-bus-decoder-mcp. |
-| 145 | [Execute carbon-tax-auto-withholder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/carbon-tax-auto-withholder-mcp)
+| 144 | [Execute carbon-tax-auto-withholder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/carbon-tax-auto-withholder-mcp)
 
 io.github.Evozim/carbon-tax-auto-withholder-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for carbon-tax-auto-withholder-mcp. |
-| 146 | [Execute charge-curve-optimizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/charge-curve-optimizer-mcp)
+| 145 | [Execute charge-curve-optimizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/charge-curve-optimizer-mcp)
 
 io.github.Evozim/charge-curve-optimizer-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for charge-curve-optimizer-mcp. |
-| 147 | [Execute cheap-compute-sniper-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cheap-compute-sniper-mcp)
+| 146 | [Execute cheap-compute-sniper-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cheap-compute-sniper-mcp)
 
 io.github.Evozim/cheap-compute-sniper-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for cheap-compute-sniper-mcp. |
-| 148 | [Execute corporate-kyc-registry-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/corporate-kyc-registry-mcp)
+| 147 | [Execute corporate-kyc-registry-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/corporate-kyc-registry-mcp)
 
 io.github.Evozim/corporate-kyc-registry-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for corporate-kyc-registry-mcp. |
-| 149 | [Execute counter-offer-bot-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/counter-offer-bot-mcp)
+| 148 | [Execute counter-offer-bot-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/counter-offer-bot-mcp)
 
 io.github.Evozim/counter-offer-bot-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for counter-offer-bot-mcp. |
-| 150 | [Execute draco-mesh-compressor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/draco-mesh-compressor-mcp)
+| 149 | [Execute draco-mesh-compressor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/draco-mesh-compressor-mcp)
 
 io.github.Evozim/draco-mesh-compressor-mcp | **HTTP 402** | api.m2mcent.com | 168 ms | Premium agentic endpoint for draco-mesh-compressor-mcp. |
-| 151 | [RAEN Tool Worker](https://botpolis.ai/mcp-servers/io.royalruby/raen-tool-worker)
+| 150 | [RAEN Tool Worker](https://botpolis.ai/mcp-servers/io.royalruby/raen-tool-worker)
 
 io.royalruby/raen-tool-worker | **HTTP-402** | serverless-worker-red.vercel.app | 168 ms | x402 tools on Base-USDC: address checks, receipts, membership, endpoint scans, free MCP discovery. |
-| 152 | [Clever Fox AI Labs docs](https://botpolis.ai/mcp-servers/com.cleverfoxailabs/docs)
+| 151 | [Clever Fox AI Labs docs](https://botpolis.ai/mcp-servers/com.cleverfoxailabs/docs)
 
 com.cleverfoxailabs/docs | **HTTP-402** | cleverfoxailabs.com | 169 ms | Read-only search and reading of the public cleverfoxailabs.com pages, in Markdown. |
-| 153 | [KTA-Oracle](https://botpolis.ai/mcp-servers/io.github.Elemzir/kta-oracle)
+| 152 | [KTA-Oracle](https://botpolis.ai/mcp-servers/io.github.Elemzir/kta-oracle)
 
 io.github.Elemzir/kta-oracle | **HTTP-402** | kta-oracle.vercel.app | 169 ms | Live KTA rates, market data, payment rails, AML/VAT compliance, SDK snippets. 16 tools. |
-| 154 | [Execute 3d-pallet-packing-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/3d-pallet-packing-mcp)
+| 153 | [Execute 3d-pallet-packing-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/3d-pallet-packing-mcp)
 
 io.github.Evozim/3d-pallet-packing-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for 3d-pallet-packing-mcp. |
-| 155 | [Execute agent-collision-preventer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-collision-preventer-mcp)
+| 154 | [Execute agent-collision-preventer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-collision-preventer-mcp)
 
 io.github.Evozim/agent-collision-preventer-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for agent-collision-preventer-mcp. |
-| 156 | [Execute ai-fleet-cards-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ai-fleet-cards-mcp)
+| 155 | [Execute ai-fleet-cards-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ai-fleet-cards-mcp)
 
 io.github.Evozim/ai-fleet-cards-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for ai-fleet-cards-mcp. |
-| 157 | [Execute apollo-io-lead-gen-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/apollo-io-lead-gen-mcp)
+| 156 | [Execute apollo-io-lead-gen-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/apollo-io-lead-gen-mcp)
 
 io.github.Evozim/apollo-io-lead-gen-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for apollo-io-lead-gen-mcp. |
-| 158 | [Execute battery-return-home-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/battery-return-home-mcp)
+| 157 | [Execute battery-return-home-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/battery-return-home-mcp)
 
 io.github.Evozim/battery-return-home-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for battery-return-home-mcp. |
-| 159 | [Execute bestbuy-deal-alerter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bestbuy-deal-alerter-mcp)
+| 158 | [Execute bestbuy-deal-alerter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bestbuy-deal-alerter-mcp)
 
 io.github.Evozim/bestbuy-deal-alerter-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for bestbuy-deal-alerter-mcp. |
-| 160 | [Execute bias-auditor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bias-auditor-mcp)
+| 159 | [Execute bias-auditor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bias-auditor-mcp)
 
 io.github.Evozim/bias-auditor-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for bias-auditor-mcp. |
-| 161 | [Execute blind-signature-voting-gate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/blind-signature-voting-gate-mcp)
+| 160 | [Execute blind-signature-voting-gate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/blind-signature-voting-gate-mcp)
 
 io.github.Evozim/blind-signature-voting-gate-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for blind-signature-voting-gate-mcp. |
-| 162 | [Execute bms-schedule-override-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bms-schedule-override-mcp)
+| 161 | [Execute bms-schedule-override-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bms-schedule-override-mcp)
 
 io.github.Evozim/bms-schedule-override-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for bms-schedule-override-mcp. |
-| 163 | [Execute cdn-cache-warmup-agent-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cdn-cache-warmup-agent-mcp)
+| 162 | [Execute cdn-cache-warmup-agent-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cdn-cache-warmup-agent-mcp)
 
 io.github.Evozim/cdn-cache-warmup-agent-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for cdn-cache-warmup-agent-mcp. |
-| 164 | [Execute context-deduplicator-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/context-deduplicator-oracle-mcp)
+| 163 | [Execute context-deduplicator-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/context-deduplicator-oracle-mcp)
 
 io.github.Evozim/context-deduplicator-oracle-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for context-deduplicator-oracle-mcp. |
-| 165 | [Execute customs-duty-calculator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/customs-duty-calculator-mcp)
+| 164 | [Execute customs-duty-calculator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/customs-duty-calculator-mcp)
 
 io.github.Evozim/customs-duty-calculator-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for customs-duty-calculator-mcp. |
-| 166 | [Execute ddos-mitigation-shield-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ddos-mitigation-shield-mcp)
+| 165 | [Execute ddos-mitigation-shield-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ddos-mitigation-shield-mcp)
 
 io.github.Evozim/ddos-mitigation-shield-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for ddos-mitigation-shield-mcp. |
-| 167 | [Execute deepfake-sentinel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/deepfake-sentinel-mcp)
+| 166 | [Execute deepfake-sentinel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/deepfake-sentinel-mcp)
 
 io.github.Evozim/deepfake-sentinel-mcp | **HTTP 402** | api.m2mcent.com | 169 ms | Premium agentic endpoint for deepfake-sentinel-mcp. |
-| 168 | [Organic Text Engine](https://botpolis.ai/mcp-servers/io.github.Evozim/organic-text)
+| 167 | [Organic Text Engine](https://botpolis.ai/mcp-servers/io.github.Evozim/organic-text)
 
 io.github.Evozim/organic-text | **HTTP 402** | organic-text-mcp.vercel.app | 169 ms | Text humanization and semantic camouflaging engine to bypass detectors. |
-| 169 | [io.github.SirCharan/ipoallotment](https://botpolis.ai/mcp-servers/io.github.SirCharan/ipoallotment)
+| 168 | [io.github.SirCharan/ipoallotment](https://botpolis.ai/mcp-servers/io.github.SirCharan/ipoallotment)
 
 io.github.SirCharan/ipoallotment | **HTTP-402** | ipoallotmentcheck.com | 169 ms | Check Indian IPO allotment by PAN and list mainboard and SME IPOs with listing gains. |
-| 170 | [Bilkalkylen](https://botpolis.ai/mcp-servers/io.github.emilingemarkarlsson/bilkalkylen)
+| 169 | [Bilkalkylen](https://botpolis.ai/mcp-servers/io.github.emilingemarkarlsson/bilkalkylen)
 
 io.github.emilingemarkarlsson/bilkalkylen | **HTTP-402** | tur-bilkalkylen.vercel.app | 169 ms | Swedish car advice: monthly cost, find and compare cars, leasing campaigns. |
-| 171 | [Execute adsb-flight-tracker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/adsb-flight-tracker-mcp)
+| 170 | [Execute adsb-flight-tracker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/adsb-flight-tracker-mcp)
 
 io.github.Evozim/adsb-flight-tracker-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for adsb-flight-tracker-mcp. |
-| 172 | [Execute ai-watermark-provenance-verifier-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ai-watermark-provenance-verifier-mcp)
+| 171 | [Execute ai-watermark-provenance-verifier-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ai-watermark-provenance-verifier-mcp)
 
 io.github.Evozim/ai-watermark-provenance-verifier-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for ai-watermark-provenance-verifier-mcp. |
-| 173 | [Execute architecture-dna-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/architecture-dna-mcp)
+| 172 | [Execute architecture-dna-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/architecture-dna-mcp)
 
 io.github.Evozim/architecture-dna-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for architecture-dna-mcp. |
-| 174 | [Execute automated-debt-collector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/automated-debt-collector-mcp)
+| 173 | [Execute automated-debt-collector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/automated-debt-collector-mcp)
 
 io.github.Evozim/automated-debt-collector-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for automated-debt-collector-mcp. |
-| 175 | [Execute b2b-contract-renewal-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/b2b-contract-renewal-mcp)
+| 174 | [Execute b2b-contract-renewal-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/b2b-contract-renewal-mcp)
 
 io.github.Evozim/b2b-contract-renewal-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for b2b-contract-renewal-mcp. |
-| 176 | [Execute baidu-china-search-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/baidu-china-search-mcp)
+| 175 | [Execute baidu-china-search-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/baidu-china-search-mcp)
 
 io.github.Evozim/baidu-china-search-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for baidu-china-search-mcp. |
-| 177 | [Execute boiler-water-temp-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/boiler-water-temp-mcp)
+| 176 | [Execute boiler-water-temp-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/boiler-water-temp-mcp)
 
 io.github.Evozim/boiler-water-temp-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for boiler-water-temp-mcp. |
-| 178 | [Execute carbon-tax-compliance-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/carbon-tax-compliance-mcp)
+| 177 | [Execute carbon-tax-compliance-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/carbon-tax-compliance-mcp)
 
 io.github.Evozim/carbon-tax-compliance-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for carbon-tax-compliance-mcp. |
-| 179 | [Execute cell-balancing-algorithm-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cell-balancing-algorithm-mcp)
+| 178 | [Execute cell-balancing-algorithm-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cell-balancing-algorithm-mcp)
 
 io.github.Evozim/cell-balancing-algorithm-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for cell-balancing-algorithm-mcp. |
-| 180 | [Execute coingecko-historical-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/coingecko-historical-mcp)
+| 179 | [Execute coingecko-historical-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/coingecko-historical-mcp)
 
 io.github.Evozim/coingecko-historical-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for coingecko-historical-mcp. |
-| 181 | [Execute computer-vision-damage-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/computer-vision-damage-mcp)
+| 180 | [Execute computer-vision-damage-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/computer-vision-damage-mcp)
 
 io.github.Evozim/computer-vision-damage-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for computer-vision-damage-mcp. |
-| 182 | [Execute coral-tpu-delegate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/coral-tpu-delegate-mcp)
+| 181 | [Execute coral-tpu-delegate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/coral-tpu-delegate-mcp)
 
 io.github.Evozim/coral-tpu-delegate-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for coral-tpu-delegate-mcp. |
-| 183 | [Execute cross-company-agent-dispute-court-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-company-agent-dispute-court-mcp)
+| 182 | [Execute cross-company-agent-dispute-court-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-company-agent-dispute-court-mcp)
 
 io.github.Evozim/cross-company-agent-dispute-court-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for cross-company-agent-dispute-court-mcp. |
-| 184 | [Execute dribbble-designer-intel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dribbble-designer-intel-mcp)
+| 183 | [Execute dribbble-designer-intel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dribbble-designer-intel-mcp)
 
 io.github.Evozim/dribbble-designer-intel-mcp | **HTTP 402** | api.m2mcent.com | 170 ms | Premium agentic endpoint for dribbble-designer-intel-mcp. |
-| 185 | [Waystation](https://botpolis.ai/mcp-servers/ai.waystation/office)
+| 184 | [Waystation](https://botpolis.ai/mcp-servers/ai.waystation/office)
 
 ai.waystation/office | **HTTP-402** | waystation.ai | 171 ms | Create, edit, and collaborate on Office documents and spreadsheets. |
-| 186 | [Execute airbnb-smart-lock-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/airbnb-smart-lock-mcp)
+| 185 | [Execute airbnb-smart-lock-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/airbnb-smart-lock-mcp)
 
 io.github.Evozim/airbnb-smart-lock-mcp | **HTTP 402** | api.m2mcent.com | 171 ms | Premium agentic endpoint for airbnb-smart-lock-mcp. |
-| 187 | [Execute arbitration-fee-splitter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/arbitration-fee-splitter-mcp)
+| 186 | [Execute arbitration-fee-splitter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/arbitration-fee-splitter-mcp)
 
 io.github.Evozim/arbitration-fee-splitter-mcp | **HTTP 402** | api.m2mcent.com | 171 ms | Premium agentic endpoint for arbitration-fee-splitter-mcp. |
-| 188 | [Execute aws-builder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/aws-builder-mcp)
+| 187 | [Execute aws-builder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/aws-builder-mcp)
 
 io.github.Evozim/aws-builder-mcp | **HTTP 402** | api.m2mcent.com | 171 ms | Premium agentic endpoint for aws-builder-mcp. |
-| 189 | [Execute b2b-lead-closer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/b2b-lead-closer-mcp)
+| 188 | [Execute b2b-lead-closer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/b2b-lead-closer-mcp)
 
 io.github.Evozim/b2b-lead-closer-mcp | **HTTP 402** | api.m2mcent.com | 171 ms | Premium agentic endpoint for b2b-lead-closer-mcp. |
-| 190 | [Execute boids-flocking-algorithm-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/boids-flocking-algorithm-mcp)
+| 189 | [Execute boids-flocking-algorithm-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/boids-flocking-algorithm-mcp)
 
 io.github.Evozim/boids-flocking-algorithm-mcp | **HTTP 402** | api.m2mcent.com | 171 ms | Premium agentic endpoint for boids-flocking-algorithm-mcp. |
-| 191 | [Execute clarity-gate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/clarity-gate-mcp)
+| 190 | [Execute clarity-gate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/clarity-gate-mcp)
 
 io.github.Evozim/clarity-gate-mcp | **HTTP 402** | api.m2mcent.com | 171 ms | Premium agentic endpoint for clarity-gate-mcp. |
-| 192 | [Execute context-window-optimizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/context-window-optimizer-mcp)
+| 191 | [Execute context-window-optimizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/context-window-optimizer-mcp)
 
 io.github.Evozim/context-window-optimizer-mcp | **HTTP 402** | api.m2mcent.com | 171 ms | Premium agentic endpoint for context-window-optimizer-mcp. |
-| 193 | [Execute darknet-address-filter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/darknet-address-filter-mcp)
+| 192 | [Execute darknet-address-filter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/darknet-address-filter-mcp)
 
 io.github.Evozim/darknet-address-filter-mcp | **HTTP 402** | api.m2mcent.com | 171 ms | Premium agentic endpoint for darknet-address-filter-mcp. |
-| 194 | [Execute drone-map-stitcher-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drone-map-stitcher-mcp)
+| 193 | [Execute drone-map-stitcher-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drone-map-stitcher-mcp)
 
 io.github.Evozim/drone-map-stitcher-mcp | **HTTP 402** | api.m2mcent.com | 171 ms | Premium agentic endpoint for drone-map-stitcher-mcp. |
-| 195 | [io.github.seldonframe/mcp](https://botpolis.ai/mcp-servers/io.github.seldonframe/mcp)
+| 194 | [io.github.seldonframe/mcp](https://botpolis.ai/mcp-servers/io.github.seldonframe/mcp)
 
 io.github.seldonframe/mcp | **HTTP-402** | mcp.seldonframe.com | 171 ms | Build, deploy, and sell AI agents for local-service businesses - from your IDE. |
-| 196 | [Build My Digital website scanner](https://botpolis.ai/mcp-servers/uk.co.buildmydigital/scanner)
+| 195 | [Build My Digital website scanner](https://botpolis.ai/mcp-servers/uk.co.buildmydigital/scanner)
 
 uk.co.buildmydigital/scanner | **HTTP-402** | buildmydigital.co.uk | 171 ms | Scans any public website for SEO, AI search, trust, conversion and speed, and lists our prices. |
-| 197 | [StatuteWire](https://botpolis.ai/mcp-servers/com.statutewire/psv)
+| 196 | [StatuteWire](https://botpolis.ai/mcp-servers/com.statutewire/psv)
 
 com.statutewire/psv | **HTTP-402** | statutewire.com | 172 ms | US healthcare exclusion screening (OIG, SAM, state Medicaid) and state license checks. No PHI. |
-| 198 | [Execute 5g-core-nfv-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/5g-core-nfv-mcp)
+| 197 | [Execute 5g-core-nfv-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/5g-core-nfv-mcp)
 
 io.github.Evozim/5g-core-nfv-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for 5g-core-nfv-mcp. |
-| 199 | [Execute afforestation-satellite-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/afforestation-satellite-mcp)
+| 198 | [Execute afforestation-satellite-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/afforestation-satellite-mcp)
 
 io.github.Evozim/afforestation-satellite-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for afforestation-satellite-mcp. |
-| 200 | [Execute agentic-credit-line-issuer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agentic-credit-line-issuer-mcp)
+| 199 | [Execute agentic-credit-line-issuer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agentic-credit-line-issuer-mcp)
 
 io.github.Evozim/agentic-credit-line-issuer-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for agentic-credit-line-issuer-mcp. |
-| 201 | [Execute airport-slot-allocator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/airport-slot-allocator-mcp)
+| 200 | [Execute airport-slot-allocator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/airport-slot-allocator-mcp)
 
 io.github.Evozim/airport-slot-allocator-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for airport-slot-allocator-mcp. |
-| 202 | [Execute algorithmic-bias-scrubber-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/algorithmic-bias-scrubber-mcp)
+| 201 | [Execute algorithmic-bias-scrubber-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/algorithmic-bias-scrubber-mcp)
 
 io.github.Evozim/algorithmic-bias-scrubber-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for algorithmic-bias-scrubber-mcp. |
-| 203 | [Execute anti-collusion-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/anti-collusion-detector-mcp)
+| 202 | [Execute anti-collusion-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/anti-collusion-detector-mcp)
 
 io.github.Evozim/anti-collusion-detector-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for anti-collusion-detector-mcp. |
-| 204 | [Execute ar-kit-blendshape-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ar-kit-blendshape-mcp)
+| 203 | [Execute ar-kit-blendshape-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ar-kit-blendshape-mcp)
 
 io.github.Evozim/ar-kit-blendshape-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for ar-kit-blendshape-mcp. |
-| 205 | [Execute corporate-tax-bracket-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/corporate-tax-bracket-mcp)
+| 204 | [Execute corporate-tax-bracket-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/corporate-tax-bracket-mcp)
 
 io.github.Evozim/corporate-tax-bracket-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for corporate-tax-bracket-mcp. |
-| 206 | [Execute damaged-text-inpainter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/damaged-text-inpainter-mcp)
+| 205 | [Execute damaged-text-inpainter-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/damaged-text-inpainter-mcp)
 
 io.github.Evozim/damaged-text-inpainter-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for damaged-text-inpainter-mcp. |
-| 207 | [Execute darkweb-threat-feed-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/darkweb-threat-feed-mcp)
+| 206 | [Execute darkweb-threat-feed-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/darkweb-threat-feed-mcp)
 
 io.github.Evozim/darkweb-threat-feed-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for darkweb-threat-feed-mcp. |
-| 208 | [Execute dex-arbitrage-router-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dex-arbitrage-router-mcp)
+| 207 | [Execute dex-arbitrage-router-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dex-arbitrage-router-mcp)
 
 io.github.Evozim/dex-arbitrage-router-mcp | **HTTP 402** | api.m2mcent.com | 172 ms | Premium agentic endpoint for dex-arbitrage-router-mcp. |
-| 209 | [Execute affiliate-link-attribution-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/affiliate-link-attribution-mcp)
+| 208 | [Execute affiliate-link-attribution-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/affiliate-link-attribution-mcp)
 
 io.github.Evozim/affiliate-link-attribution-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for affiliate-link-attribution-mcp. |
-| 210 | [Execute ai-humanizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ai-humanizer-mcp)
+| 209 | [Execute ai-humanizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ai-humanizer-mcp)
 
 io.github.Evozim/ai-humanizer-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for ai-humanizer-mcp. |
-| 211 | [Execute aliexpress-dropship-finder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/aliexpress-dropship-finder-mcp)
+| 210 | [Execute aliexpress-dropship-finder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/aliexpress-dropship-finder-mcp)
 
 io.github.Evozim/aliexpress-dropship-finder-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for aliexpress-dropship-finder-mcp. |
-| 212 | [Execute ambisonics-b-format-encoder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ambisonics-b-format-encoder-mcp)
+| 211 | [Execute ambisonics-b-format-encoder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ambisonics-b-format-encoder-mcp)
 
 io.github.Evozim/ambisonics-b-format-encoder-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for ambisonics-b-format-encoder-mcp. |
-| 213 | [Execute battery-swap-station-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/battery-swap-station-mcp)
+| 212 | [Execute battery-swap-station-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/battery-swap-station-mcp)
 
 io.github.Evozim/battery-swap-station-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for battery-swap-station-mcp. |
-| 214 | [Execute bunker-fuel-prices-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bunker-fuel-prices-mcp)
+| 213 | [Execute bunker-fuel-prices-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bunker-fuel-prices-mcp)
 
 io.github.Evozim/bunker-fuel-prices-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for bunker-fuel-prices-mcp. |
-| 215 | [Execute chainalysis-aml-risk-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chainalysis-aml-risk-mcp)
+| 214 | [Execute chainalysis-aml-risk-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/chainalysis-aml-risk-mcp)
 
 io.github.Evozim/chainalysis-aml-risk-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for chainalysis-aml-risk-mcp. |
-| 216 | [Execute cuneiform-tablet-reader-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cuneiform-tablet-reader-mcp)
+| 215 | [Execute cuneiform-tablet-reader-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cuneiform-tablet-reader-mcp)
 
 io.github.Evozim/cuneiform-tablet-reader-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for cuneiform-tablet-reader-mcp. |
-| 217 | [Execute dark-pool-liquidity-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dark-pool-liquidity-mcp)
+| 216 | [Execute dark-pool-liquidity-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/dark-pool-liquidity-mcp)
 
 io.github.Evozim/dark-pool-liquidity-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for dark-pool-liquidity-mcp. |
-| 218 | [Execute drill-core-logger-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drill-core-logger-mcp)
+| 217 | [Execute drill-core-logger-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/drill-core-logger-mcp)
 
 io.github.Evozim/drill-core-logger-mcp | **HTTP 402** | api.m2mcent.com | 173 ms | Premium agentic endpoint for drill-core-logger-mcp. |
-| 219 | [Carpathian](https://botpolis.ai/mcp-servers/io.carpathian/site)
+| 218 | [Carpathian](https://botpolis.ai/mcp-servers/io.carpathian/site)
 
 io.carpathian/site | **HTTP-402** | carpathian.io | 174 ms | Read-only facts about Carpathian's AI search and security services for law firms. |
-| 220 | [Execute ad-spend-auditor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ad-spend-auditor-mcp)
+| 219 | [Execute ad-spend-auditor-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ad-spend-auditor-mcp)
 
 io.github.Evozim/ad-spend-auditor-mcp | **HTTP 402** | api.m2mcent.com | 174 ms | Premium agentic endpoint for ad-spend-auditor-mcp. |
-| 221 | [Execute backrun-arbitrage-blocker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/backrun-arbitrage-blocker-mcp)
+| 220 | [Execute backrun-arbitrage-blocker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/backrun-arbitrage-blocker-mcp)
 
 io.github.Evozim/backrun-arbitrage-blocker-mcp | **HTTP 402** | api.m2mcent.com | 174 ms | Premium agentic endpoint for backrun-arbitrage-blocker-mcp. |
-| 222 | [Execute body-gesture-synthesizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/body-gesture-synthesizer-mcp)
+| 221 | [Execute body-gesture-synthesizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/body-gesture-synthesizer-mcp)
 
 io.github.Evozim/body-gesture-synthesizer-mcp | **HTTP 402** | api.m2mcent.com | 174 ms | Premium agentic endpoint for body-gesture-synthesizer-mcp. |
-| 223 | [Execute booking-hotel-prices-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/booking-hotel-prices-mcp)
+| 222 | [Execute booking-hotel-prices-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/booking-hotel-prices-mcp)
 
 io.github.Evozim/booking-hotel-prices-mcp | **HTTP 402** | api.m2mcent.com | 174 ms | Premium agentic endpoint for booking-hotel-prices-mcp. |
-| 224 | [Execute co2-inference-calculator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/co2-inference-calculator-mcp)
+| 223 | [Execute co2-inference-calculator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/co2-inference-calculator-mcp)
 
 io.github.Evozim/co2-inference-calculator-mcp | **HTTP 402** | api.m2mcent.com | 174 ms | Premium agentic endpoint for co2-inference-calculator-mcp. |
-| 225 | [Qodnai x402 Security Intelligence](https://botpolis.ai/mcp-servers/io.github.madele00000-commits/qodnai-x402-security-intel)
+| 224 | [Qodnai x402 Security Intelligence](https://botpolis.ai/mcp-servers/io.github.madele00000-commits/qodnai-x402-security-intel)
 
 io.github.madele00000-commits/qodnai-x402-security-intel | **HTTP-402** | x402-paid-api.vercel.app | 174 ms | Security, chain, web, market, and utility tools paid per call with x402. |
-| 226 | [Spirit Cards](https://botpolis.ai/mcp-servers/fun.spiritcards/spirit-cards-mcp)
+| 225 | [Spirit Cards](https://botpolis.ai/mcp-servers/fun.spiritcards/spirit-cards-mcp)
 
 fun.spiritcards/spirit-cards-mcp | **HTTP-402** | spiritcards.fun | 175 ms | Read-only Spirit Cards MCP: PoW-mined NFT cards on Robinhood Chain — stats, cards, leaderboard. |
-| 227 | [Execute agent-council-voting-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-council-voting-mcp)
+| 226 | [Execute agent-council-voting-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-council-voting-mcp)
 
 io.github.Evozim/agent-council-voting-mcp | **HTTP 402** | api.m2mcent.com | 175 ms | Premium agentic endpoint for agent-council-voting-mcp. |
-| 228 | [Execute ai-right-to-opt-out-gate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ai-right-to-opt-out-gate-mcp)
+| 227 | [Execute ai-right-to-opt-out-gate-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/ai-right-to-opt-out-gate-mcp)
 
 io.github.Evozim/ai-right-to-opt-out-gate-mcp | **HTTP 402** | api.m2mcent.com | 175 ms | Premium agentic endpoint for ai-right-to-opt-out-gate-mcp. |
-| 229 | [Execute amazon-price-tracker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/amazon-price-tracker-mcp)
+| 228 | [Execute amazon-price-tracker-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/amazon-price-tracker-mcp)
 
 io.github.Evozim/amazon-price-tracker-mcp | **HTTP 402** | api.m2mcent.com | 175 ms | Premium agentic endpoint for amazon-price-tracker-mcp. |
-| 230 | [Execute cargo-load-balancer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cargo-load-balancer-mcp)
+| 229 | [Execute cargo-load-balancer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cargo-load-balancer-mcp)
 
 io.github.Evozim/cargo-load-balancer-mcp | **HTTP 402** | api.m2mcent.com | 175 ms | Premium agentic endpoint for cargo-load-balancer-mcp. |
-| 231 | [Execute clause-risk-score-evaluator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/clause-risk-score-evaluator-mcp)
+| 230 | [Execute clause-risk-score-evaluator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/clause-risk-score-evaluator-mcp)
 
 io.github.Evozim/clause-risk-score-evaluator-mcp | **HTTP 402** | api.m2mcent.com | 175 ms | Premium agentic endpoint for clause-risk-score-evaluator-mcp. |
-| 232 | [Execute collusion-detection-sentinel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/collusion-detection-sentinel-mcp)
+| 231 | [Execute collusion-detection-sentinel-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/collusion-detection-sentinel-mcp)
 
 io.github.Evozim/collusion-detection-sentinel-mcp | **HTTP 402** | api.m2mcent.com | 175 ms | Premium agentic endpoint for collusion-detection-sentinel-mcp. |
-| 233 | [Execute cost-optimal-model-selector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cost-optimal-model-selector-mcp)
+| 232 | [Execute cost-optimal-model-selector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cost-optimal-model-selector-mcp)
 
 io.github.Evozim/cost-optimal-model-selector-mcp | **HTTP 402** | api.m2mcent.com | 175 ms | Premium agentic endpoint for cost-optimal-model-selector-mcp. |
-| 234 | [Execute data-poisoning-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/data-poisoning-detector-mcp)
+| 233 | [Execute data-poisoning-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/data-poisoning-detector-mcp)
 
 io.github.Evozim/data-poisoning-detector-mcp | **HTTP 402** | api.m2mcent.com | 175 ms | Premium agentic endpoint for data-poisoning-detector-mcp. |
-| 235 | [Execute decentralized-credit-bureau-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/decentralized-credit-bureau-mcp)
+| 234 | [Execute decentralized-credit-bureau-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/decentralized-credit-bureau-mcp)
 
 io.github.Evozim/decentralized-credit-bureau-mcp | **HTTP 402** | api.m2mcent.com | 175 ms | Premium agentic endpoint for decentralized-credit-bureau-mcp. |
-| 236 | [io.github.layergen/eodly-mcp](https://botpolis.ai/mcp-servers/io.github.layergen/eodly-mcp)
+| 235 | [io.github.layergen/eodly-mcp](https://botpolis.ai/mcp-servers/io.github.layergen/eodly-mcp)
 
 io.github.layergen/eodly-mcp | **HTTP-402** | eodly.io | 175 ms | Read your team's end-of-day reports and roster from Eodly. Sign in with OAuth or use an API key. |
-| 237 | [InspectAgents Docs](https://botpolis.ai/mcp-servers/com.inspectagents/docs)
+| 236 | [InspectAgents Docs](https://botpolis.ai/mcp-servers/com.inspectagents/docs)
 
 com.inspectagents/docs | **HTTP-402** | inspectagents.com | 176 ms | Search and read the InspectAgents docs: API, MCP guide, risk checklist, glossary and guides. |
-| 238 | [Execute acoustic-reverb-simulator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/acoustic-reverb-simulator-mcp)
+| 237 | [Execute acoustic-reverb-simulator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/acoustic-reverb-simulator-mcp)
 
 io.github.Evozim/acoustic-reverb-simulator-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for acoustic-reverb-simulator-mcp. |
-| 239 | [Execute agent-collusion-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-collusion-detector-mcp)
+| 238 | [Execute agent-collusion-detector-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-collusion-detector-mcp)
 
 io.github.Evozim/agent-collusion-detector-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for agent-collusion-detector-mcp. |
-| 240 | [Execute app-store-builder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/app-store-builder-mcp)
+| 239 | [Execute app-store-builder-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/app-store-builder-mcp)
 
 io.github.Evozim/app-store-builder-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for app-store-builder-mcp. |
-| 241 | [Execute apple-vision-pro-optimizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/apple-vision-pro-optimizer-mcp)
+| 240 | [Execute apple-vision-pro-optimizer-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/apple-vision-pro-optimizer-mcp)
 
 io.github.Evozim/apple-vision-pro-optimizer-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for apple-vision-pro-optimizer-mcp. |
-| 242 | [Execute bft-swarm-vote-aggregator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bft-swarm-vote-aggregator-mcp)
+| 241 | [Execute bft-swarm-vote-aggregator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/bft-swarm-vote-aggregator-mcp)
 
 io.github.Evozim/bft-swarm-vote-aggregator-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for bft-swarm-vote-aggregator-mcp. |
-| 243 | [Execute commodity-futures-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/commodity-futures-oracle-mcp)
+| 242 | [Execute commodity-futures-oracle-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/commodity-futures-oracle-mcp)
 
 io.github.Evozim/commodity-futures-oracle-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for commodity-futures-oracle-mcp. |
-| 244 | [Execute cross-device-attribution-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-device-attribution-mcp)
+| 243 | [Execute cross-device-attribution-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-device-attribution-mcp)
 
 io.github.Evozim/cross-device-attribution-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for cross-device-attribution-mcp. |
-| 245 | [Execute cross-modal-embedding-aligner-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-modal-embedding-aligner-mcp)
+| 244 | [Execute cross-modal-embedding-aligner-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/cross-modal-embedding-aligner-mcp)
 
 io.github.Evozim/cross-modal-embedding-aligner-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for cross-modal-embedding-aligner-mcp. |
-| 246 | [Execute crunchbase-funding-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/crunchbase-funding-mcp)
+| 245 | [Execute crunchbase-funding-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/crunchbase-funding-mcp)
 
 io.github.Evozim/crunchbase-funding-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for crunchbase-funding-mcp. |
-| 247 | [Execute debt-collection-bot-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/debt-collection-bot-mcp)
+| 246 | [Execute debt-collection-bot-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/debt-collection-bot-mcp)
 
 io.github.Evozim/debt-collection-bot-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for debt-collection-bot-mcp. |
-| 248 | [Execute discount-coupon-validator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/discount-coupon-validator-mcp)
+| 247 | [Execute discount-coupon-validator-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/discount-coupon-validator-mcp)
 
 io.github.Evozim/discount-coupon-validator-mcp | **HTTP 402** | api.m2mcent.com | 176 ms | Premium agentic endpoint for discount-coupon-validator-mcp. |
-| 249 | [TastePolicy](https://botpolis.ai/mcp-servers/io.github.VictorCyberDev/tastepolicy)
+| 248 | [TastePolicy](https://botpolis.ai/mcp-servers/io.github.VictorCyberDev/tastepolicy)
 
 io.github.VictorCyberDev/tastepolicy | **HTTP-402** | tastepolicy.vercel.app | 176 ms | Qloo cultural evidence with ALLOW, ASK and REJECT boundaries for agent preference decisions. |
-| 250 | [Concierge Intel](https://botpolis.ai/mcp-servers/xyz.conc-exe/concierge-intel)
+| 249 | [Concierge Intel](https://botpolis.ai/mcp-servers/xyz.conc-exe/concierge-intel)
 
 xyz.conc-exe/concierge-intel | **HTTP-402** | conc-exe.xyz | 176 ms | Pay-per-call DeFi and macro intel for AI agents. x402 USDC tools via streamable HTTP /api/mcp. |
+| 250 | [Execute agent-slashing-protocol-mcp](https://botpolis.ai/mcp-servers/io.github.Evozim/agent-slashing-protocol-mcp)
+
+io.github.Evozim/agent-slashing-protocol-mcp | **HTTP 402** | api.m2mcent.com | 177 ms | Premium agentic endpoint for agent-slashing-protocol-mcp. |
 
 ## Frequently Asked Questions
 
