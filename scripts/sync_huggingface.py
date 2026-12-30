@@ -43,17 +43,17 @@ tags:
   - agent-security
   - goal-drift
   - x402
-pretty_name: Botpolis Live 108k+ MCP Ecosystem Telemetry & 24-LLM Deterministic Benchmarks
+pretty_name: Botpolis Live 109k+ MCP Ecosystem Telemetry & 24-LLM Deterministic Benchmarks
 size_categories:
   - 100K<n<1M
 ---
 
-# Botpolis Live 108k+ MCP Ecosystem Telemetry & 24-LLM Deterministic Benchmarks (CC BY 4.0)
+# Botpolis Live 109k+ MCP Ecosystem Telemetry & 24-LLM Deterministic Benchmarks (CC BY 4.0)
 
 Auto-synced daily from **[Botpolis](https://botpolis.ai)** — zero LLM-as-a-judge.
 
 ## Canonical Live Dashboards & Interactive Checkers
-- **108,700+ Live MCP Health & 30-Rule SKILL.md Scanner:** https://botpolis.ai/check
+- **109,000+ Live MCP Health & 30-Rule SKILL.md Scanner:** https://botpolis.ai/check
 - **MCP Security, Tool-Poisoning & Outage Radar:** https://botpolis.ai/mcp-servers/alerts
 - **MCP Context Token Cost Index (19,500+ Probed Servers):** https://botpolis.ai/mcp-servers/tokens
 - **HTTP 402 & x402 Pay-Per-Call MCP Directory:** https://botpolis.ai/mcp-servers/paid

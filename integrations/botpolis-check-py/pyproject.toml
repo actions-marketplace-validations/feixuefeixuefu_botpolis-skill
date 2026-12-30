@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "botpolis-check"
 version = "1.9.0"
-description = "Zero-dependency CLI to audit local MCP configs, check 102k+ MCP servers' live daily uptime, generate 30-day verified README badges, scan SKILL.md files for security risks, and query multi-AI verdicts."
+description = "Zero-dependency CLI to audit local MCP configs, check 109k+ MCP servers' live daily uptime & token tax, generate 30-day verified README badges, scan SKILL.md files for security risks, and query multi-AI verdicts."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.8"

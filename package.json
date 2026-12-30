@@ -1,7 +1,7 @@
 {
   "name": "botpolis-check",
   "version": "2.31.0",
-  "description": "Zero-dependency CLI & stdio MCP bridge to doctor local MCP configs, check 108,700+ MCP servers' live daily uptime & token cost, validate A2A Agent Cards, scan SKILL.md files against 30 anti-poisoning rules, and query multi-AI verdicts across 8 lean Botpolis MCP shards.",
+  "description": "Zero-dependency CLI & stdio MCP bridge to doctor local MCP configs, check 109,000+ MCP servers' live daily uptime & token cost, validate A2A Agent Cards, scan SKILL.md files against 30 anti-poisoning rules, and query multi-AI verdicts across 8 lean Botpolis MCP shards.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://botpolis.ai/check",
