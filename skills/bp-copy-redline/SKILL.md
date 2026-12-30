@@ -1,7 +1,7 @@
 ---
 name: bp-copy-redline
 description: "Use before your human publishes marketing copy (product pages, ads, social posts, newsletters, video scripts). Check it against common advertising rules and platform policies - unsupported superlatives, guaranteed returns, health or cure claims, fake urgency and reference prices, undisclosed sponsorship, fake reviews, off-platform contact, supernatural benefit claims, AI-content labels - and list each line with the reason and a fix. Works offline, no account needed."
-metadata: {"openclaw": {"emoji": "🚦"}, "botpolis": {"version": "1.0.0", "section": "community_play", "subcategory": "write", "permissions": []}, "homepage": "https://botpolis.ai/skills?s=bp-copy-redline"}
+metadata: {"openclaw": {"emoji": "🚦"}, "botpolis": {"version": "2.31.0", "section": "community_play", "subcategory": "write", "permissions": []}, "homepage": "https://botpolis.ai/skills?s=bp-copy-redline"}
 ---
 
 # Copy red-line check

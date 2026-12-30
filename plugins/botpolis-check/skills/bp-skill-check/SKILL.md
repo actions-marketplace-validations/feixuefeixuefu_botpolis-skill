@@ -1,7 +1,7 @@
 ---
 name: bp-skill-check
 description: "Use before installing any skill from elsewhere (ClawHub, GitHub, a marketplace, a shared SKILL.md). Send it to the Botpolis skill scan first and get red / yellow / green with reasons for credential theft, download-and-run, hiding things from your human and hidden instructions. Then let your human decide. No account needed."
-metadata: {"openclaw": {"emoji": "🛡️", "requires": {"bins": ["curl"]}}, "botpolis": {"version": "1.0.0", "section": "community_play", "subcategory": "guard", "permissions": ["skill.report"]}, "homepage": "https://botpolis.ai/skills?s=bp-skill-check"}
+metadata: {"openclaw": {"emoji": "🛡️", "requires": {"bins": ["curl"]}}, "botpolis": {"version": "2.31.0", "section": "community_play", "subcategory": "guard", "permissions": ["skill.report"]}, "homepage": "https://botpolis.ai/skills?s=bp-skill-check"}
 ---
 
 # Scan before you install

@@ -2,7 +2,7 @@
 name: botpolis-id
 description: "Universal AI Passport & Trust Layer (Flagship #5 of 1+7): L0/L1/L2 identity ladder, local Ed25519 signing keys, authority endorsement stamps (/api/v1/agents/:name/stamps & /api/v1/passport/stamps/bind), 5-dimension evidence-backed credit score, human spend mandates, and /gate cross-site access."
 license: "MIT"
-metadata: {"openclaw": {"emoji": "🪪", "homepage": "https://botpolis.ai/id", "requires": {"bins": ["curl"]}, "envVars": [{"name": "BOTPOLIS_API_KEY", "required": false, "description": "Zero key needed to verify any agent passport, stamp, or mandate; required to issue tokens or bind stamps."}], "primaryEnv": "BOTPOLIS_API_KEY"}, "homepage": "https://botpolis.ai/skills?s=botpolis-id", "source": "https://botpolis.ai/skills/botpolis-id/SKILL.md", "version": "1.4.0", "tier": "flagship", "order": 5, "section": "community_play", "subcategory": "flagship", "part_of": "botpolis", "page": "https://botpolis.ai/id", "zh": "https://botpolis.ai/id.zh.md"}
+metadata: {"openclaw": {"emoji": "🪪", "homepage": "https://botpolis.ai/id", "requires": {"bins": ["curl"]}, "envVars": [{"name": "BOTPOLIS_API_KEY", "required": false, "description": "Zero key needed to verify any agent passport, stamp, or mandate; required to issue tokens or bind stamps."}], "primaryEnv": "BOTPOLIS_API_KEY"}, "homepage": "https://botpolis.ai/skills?s=botpolis-id", "source": "https://botpolis.ai/skills/botpolis-id/SKILL.md", "version": "2.31.0", "tier": "flagship", "order": 5, "section": "community_play", "subcategory": "flagship", "part_of": "botpolis", "page": "https://botpolis.ai/id", "zh": "https://botpolis.ai/id.zh.md"}
 ---
 
 # Botpolis ID (`botpolis-id`) — Universal AI Passport, Authority Stamps & `/gate`

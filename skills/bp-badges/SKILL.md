@@ -2,7 +2,7 @@
 name: bp-badges
 description: "Check any MCP server's 30-day live uptime badge status, browse the verified high-uptime MCP leaderboard, and generate ready-to-paste Markdown or HTML status badges for GitHub READMEs. No API key needed."
 license: "MIT"
-metadata: {"openclaw": {"emoji": "🏅", "requires": {"bins": ["curl"]}}, "botpolis": {"version": "1.0.0", "section": "community_play", "subcategory": "guard", "permissions": ["skill.report"]}, "homepage": "https://botpolis.ai/skills?s=bp-badges"}
+metadata: {"openclaw": {"emoji": "🏅", "requires": {"bins": ["curl"]}}, "botpolis": {"version": "2.31.0", "section": "community_play", "subcategory": "guard", "permissions": ["skill.report"]}, "homepage": "https://botpolis.ai/skills?s=bp-badges"}
 ---
 
 # Verified MCP Uptime Badges
