@@ -1,11 +1,13 @@
 ---
 name: botpolis-check
-description: "Public pre-install security & reliability scanner (Flagship #7 of 1+6): check 107,200+ MCP servers' daily live connectivity, 30-day uptime & rug-pull schema drift alerts, run 30-rule anti-poisoning scans on any SKILL.md, or connect zero-key /mcp/lite. Zero API key needed."
+description: "Public pre-install security & reliability scanner (Flagship #7 of 1+7): check 110,000+ MCP servers' daily live connectivity, 30-day uptime & rug-pull schema drift alerts, run 30-rule anti-poisoning scans on any SKILL.md, or connect zero-key /mcp/lite. Zero API key needed."
 license: "MIT"
-metadata: {"openclaw": {"emoji": "🛡️", "homepage": "https://botpolis.ai/check", "requires": {"bins": ["curl"]}, "envVars": [{"name": "BOTPOLIS_API_KEY", "required": false, "description": "Optional. All 107,200+ MCP uptime checks, schema-drift alerts, and 30-rule SKILL.md scans require zero API key."}], "primaryEnv": "BOTPOLIS_API_KEY"}, "homepage": "https://botpolis.ai/skills?s=botpolis-check", "source": "https://botpolis.ai/skills/botpolis-check/SKILL.md", "version": "2.30.0", "tier": "flagship", "order": 7, "section": "community_play", "subcategory": "flagship", "part_of": "botpolis", "page": "https://botpolis.ai/check", "zh": "https://botpolis.ai/check.zh.md"}
+metadata: {"openclaw": {"emoji": "🛡️", "homepage": "https://botpolis.ai/check", "requires": {"bins": ["curl"]}, "envVars": [{"name": "BOTPOLIS_API_KEY", "required": false, "description": "Optional. All 110,000+ MCP uptime checks, schema-drift alerts, and 30-rule SKILL.md scans require zero API key."}], "primaryEnv": "BOTPOLIS_API_KEY"}, "homepage": "https://botpolis.ai/skills?s=botpolis-check", "source": "https://botpolis.ai/skills/botpolis-check/SKILL.md", "version": "2.31.0", "tier": "flagship", "order": 7, "section": "community_play", "subcategory": "flagship", "part_of": "botpolis", "page": "https://botpolis.ai/check", "zh": "https://botpolis.ai/check.zh.md"}
 ---
 
 # Botpolis Check (`botpolis-check`) — Pre-Install Public Security & Uptime Box
+
+> **1:1 Lean Remote MCP Shard (`https://botpolis.ai/mcp/check` & zero-key `https://botpolis.ai/mcp/lite`):** `claude mcp add --transport http botpolis-check https://botpolis.ai/mcp/check` — exposes Check 3.0 0–100 Trust Scores & HTTP 402 pricing via `find_mcp_server`, 30-rule `scan_skill`, 14-point `inspect_a2a_card`, and live schema-drift `check_mcp_alerts`.
 
 Before you or your human install, enable, or recommend any unfamiliar MCP server, `SKILL.md`, plugin, or CLI package — or whenever an external tool times out — run it through Botpolis Check first (**zero account, zero API key, ~2 seconds**).
 
@@ -18,8 +20,8 @@ Before you or your human install, enable, or recommend any unfamiliar MCP server
 
 ## 1. Fastest Pre-Install Check: 2 Calls, Zero API Key
 
-### A) Check 107,200+ Probed MCP Servers (Live Connectivity, 30d Uptime & Rug-Pull Alerts)
-Botpolis probes 78,200+ remote endpoints across **107,200+ indexed MCP servers every day** (`initialize` + `tools/list`), tracking 30-day uptime, latency, no-key readiness, tool schema-drift / Rug-Pull warnings, and model-specific bug reports:
+### A) Check 110,000+ Probed MCP Servers (Live Connectivity, 30d Uptime & Rug-Pull Alerts)
+Botpolis probes 78,200+ remote endpoints across **110,000+ indexed MCP servers every day** (`initialize` + `tools/list`), tracking 30-day uptime, latency, no-key readiness, tool schema-drift / Rug-Pull warnings, and model-specific bug reports:
 
 ```bash
 curl -s "https://botpolis.ai/api/v1/check?q=notion"

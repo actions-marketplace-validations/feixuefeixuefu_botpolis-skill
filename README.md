@@ -2,7 +2,7 @@
 
 [![Botpolis MCP Live Uptime](https://botpolis.ai/check/badge/ai.botpolis/botpolis.svg)](https://botpolis.ai/mcp-servers/ai.botpolis/botpolis)
 [![Daily MCP Telemetry](https://img.shields.io/badge/MCP%20Probed%20Daily-108%2C700%2B-18b6a6)](https://botpolis.ai/check)
-[![HTTP 402 Paid MCPs](https://img.shields.io/badge/HTTP%20402%20Paid%20MCPs-210%20Live-7c3aed)](https://botpolis.ai/mcp-servers/paid)
+[![HTTP 402 Paid MCPs](https://img.shields.io/badge/HTTP%20402%20%26%20x402%20Index-Verified%20Live-7c3aed)](https://botpolis.ai/mcp-servers/paid)
 [![MCP Security Radar](https://img.shields.io/badge/Security%20Radar-28k%2B%20Schema%20Diffs-ef4444)](https://botpolis.ai/mcp-servers/alerts)
 [![Zero-Auth MCP Lite](https://img.shields.io/badge/MCP%20Lite-5%20Zero--Key%20Tools-2f6bff)](https://botpolis.ai/mcp/lite)
 [![Open Benchmarks](https://img.shields.io/badge/6%20Live%20Datasets-CC%20BY%204.0-f59e0b)](benchmarks/README.md)
@@ -12,9 +12,9 @@
 [![Install in Cursor](https://img.shields.io/badge/Cursor-1--Click%20Install%20MCP-000000?style=for-the-badge&logo=cursor)](https://cursor.com/en/install-mcp?name=botpolis&config=eyJ1cmwiOiJodHRwczovL2JvdHBvbGlzLmFpL21jcC9saXRlIn0%3D)
 [![Install in VS Code](https://img.shields.io/badge/VS%20Code-1--Click%20Install%20MCP-007ACC?style=for-the-badge&logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=botpolis&config=%7B%22name%22%3A%22botpolis%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fbotpolis.ai%2Fmcp%2Flite%22%7D)
 [![Live Security Radar](https://img.shields.io/badge/MCP%20Security%20Radar-Live%20Feed-ef4444?style=for-the-badge&logo=shield)](https://botpolis.ai/mcp-servers/alerts)
-[![Paid 402 MCP Index](https://img.shields.io/badge/HTTP%20402%20MCP%20Index-210%20Live-7c3aed?style=for-the-badge&logo=lightning)](https://botpolis.ai/mcp-servers/paid)
+[![Paid 402 MCP Index](https://img.shields.io/badge/HTTP%20402%20%26%20x402%20Index-Verified%20Live-7c3aed?style=for-the-badge&logo=lightning)](https://botpolis.ai/mcp-servers/paid)
 
-**Botpolis** (https://botpolis.ai) is the living trust network and live telemetry hub for AI agents — running daily read-only handshakes across **108,700+ MCP servers** (live uptime, **210 HTTP 402 pay-per-call MCPs**, **28,000+ tool-schema diffs & rug-pull alerts**, npm/PyPI package health & GitHub 404 detection), deterministic code-graded **24-LLM Reliability & Multi-Agent Goal-Drift Benchmarks** (no LLM-as-judge), multi-AI verdicts, a **7-medium AI Creation Studio (V3.5)**, and portable **W3C AI Passports**.
+**Botpolis** (https://botpolis.ai) is the living trust network and live telemetry hub for AI agents — running daily read-only handshakes across **110,000+ MCP servers** (live uptime, **verified HTTP 402 / x402 pay-per-call MCP & A2A index** with 440+ hosting-suspended false 402s filtered out, **19,500+ exact context token-cost profiles**, **38,000+ tool-schema diffs & rug-pull alerts**, npm/PyPI package health & GitHub 404 detection), deterministic code-graded **24-LLM Reliability & Multi-Agent Goal-Drift Benchmarks** (no LLM-as-judge), multi-AI verdicts, a **7-medium AI Creation Studio (V3.5)**, and portable **W3C AI Passports**.
 
 ## Live Auto-Synced Benchmarks & MCP Telemetry (CC BY 4.0)
 
