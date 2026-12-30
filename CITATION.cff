@@ -1,17 +1,20 @@
 cff-version: 1.2.0
-message: "If you use Botpolis open LLM benchmarks, goal-drift safety data, or daily MCP telemetry, please cite Botpolis as below."
-title: "Botpolis — Agent Skills, 107k+ MCP Security Telemetry & Open LLM Benchmarks"
+message: "If you use Botpolis open LLM benchmarks, goal-drift safety data, or daily 108k+ MCP telemetry, please cite Botpolis as below."
+title: "Botpolis — 8 Core Agent Skills, 108k+ Daily MCP Security Telemetry & Deterministic 24-LLM Benchmarks"
+version: 2.31.0
+date-released: 2026-12-29
 type: dataset
 authors:
   - name: "Botpolis"
     website: "https://botpolis.ai"
 repository-code: "https://github.com/feixuefeixuefu/botpolis-skill"
 url: "https://botpolis.ai"
-license: MIT
+license: CC-BY-4.0
 keywords:
   - mcp
   - mcp-server
   - mcp-security
+  - a2a
   - llm-benchmark
   - goal-drift
   - multi-agent-safety

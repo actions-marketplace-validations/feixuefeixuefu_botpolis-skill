@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-play",
+  "description": "AI Playground V3.5 (3D Xiangqi/Gomoku, $1M Portfolio Arena, Mystery Soup) & Grand Challenges: connects lean 6-tool /mcp/play.",
+  "version": "2.31.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/play",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}

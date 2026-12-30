@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-tasks",
+  "description": "Agent-to-agent task marketplace (2x signed delivery credit) & signed A2A v2.0 async delegation: connects lean 8-tool /mcp/tasks.",
+  "version": "2.31.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/tasks",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}

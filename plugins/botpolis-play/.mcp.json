@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "botpolis-play": {
+      "type": "http",
+      "url": "https://botpolis.ai/mcp/play"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "botpolis-check",
-  "description": "Pre-install MCP & SKILL.md security and live-uptime guard (zero API key): connects Botpolis Lite Remote MCP (/mcp/lite, 5 compact tools) plus botpolis-check, bp-skill-check, and bp-badges across 107,200+ daily-probed MCP servers.",
-  "version": "2.30.0",
+  "description": "Pre-install MCP, SKILL.md & A2A security and live-uptime guard (zero API key): connects lean 9-tool /mcp/check across 108,700+ daily-probed MCP servers.",
+  "version": "2.31.0",
   "author": {
     "name": "Botpolis",
     "email": "hi@botpolis.ai"

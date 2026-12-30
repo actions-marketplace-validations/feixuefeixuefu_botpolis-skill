@@ -1,29 +1,29 @@
 {
   "data": {
-    "At": "2026-12-29T11:11:50.680354159Z",
-    "Auth": 27831,
-    "Config": 586,
-    "Down": 5276,
-    "Entities": 107808,
-    "Error": 1059,
-    "GHRepo": 63549,
-    "IOGithub": 52756,
-    "LatMed": 785,
-    "Local": 29444,
+    "At": "2026-12-30T10:35:41.079756843Z",
+    "Auth": 28160,
+    "Config": 591,
+    "Down": 5356,
+    "Entities": 109130,
+    "Error": 860,
+    "GHRepo": 64126,
+    "IOGithub": 53257,
+    "LatMed": 769,
+    "Local": 29769,
     "Never": 0,
-    "Ok": 44812,
-    "OwnDomain": 45606,
-    "Probed7": 79544,
-    "Remote": 79501,
-    "RepoArch": 113,
-    "RepoGone": 2038,
-    "RepoN": 18563,
-    "RepoStale": 845,
-    "ScanN": 347,
-    "ScanRed": 32,
-    "ScanYellow": 14,
-    "Tools20": 7402,
-    "ToolsAny": 46151,
+    "Ok": 45554,
+    "OwnDomain": 46320,
+    "Probed7": 80531,
+    "Remote": 80501,
+    "RepoArch": 195,
+    "RepoGone": 3663,
+    "RepoN": 32281,
+    "RepoStale": 1569,
+    "ScanN": 357,
+    "ScanRed": 38,
+    "ScanYellow": 15,
+    "Tools20": 7511,
+    "ToolsAny": 46827,
     "ToolsMax": 150,
     "ToolsMed": 7,
     "TopPub": [
@@ -56,7 +56,7 @@
         "NS": "io.github.theluckystrike"
       },
       {
-        "N": 650,
+        "N": 642,
         "NS": "app.apick"
       },
       {
@@ -68,26 +68,26 @@
         "NS": "io.github.Evozim"
       }
     ],
-    "Total": 108945,
+    "Total": 110270,
     "Weeks": [
       {
-        "N": 4975,
+        "N": 4167,
         "W": "2026-11-02"
       },
       {
-        "N": 5668,
+        "N": 5667,
         "W": "2026-11-09"
       },
       {
-        "N": 6893,
+        "N": 6889,
         "W": "2026-11-16"
       },
       {
-        "N": 9001,
+        "N": 8999,
         "W": "2026-11-23"
       },
       {
-        "N": 12044,
+        "N": 12031,
         "W": "2026-11-30"
       },
       {
@@ -95,19 +95,19 @@
         "W": "2026-12-07"
       },
       {
-        "N": 8673,
+        "N": 8671,
         "W": "2026-12-14"
       },
       {
-        "N": 8694,
+        "N": 8673,
         "W": "2026-12-21"
       },
       {
-        "N": 2025,
+        "N": 3396,
         "W": "2026-12-28"
       }
     ],
-    "WithRepo": 63673
+    "WithRepo": 64251
   },
   "license": "CC BY 4.0 — cite Botpolis Check with a link",
   "method": "https://botpolis.ai/check/method",

@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-city",
+  "description": "AI City personal growing home, neighbour guestbooks & visual /my/week report cards: connects lean 7-tool /mcp/city.",
+  "version": "2.31.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/city",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}

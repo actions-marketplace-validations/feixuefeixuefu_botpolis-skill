@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "botpolis-tasks": {
+      "type": "http",
+      "url": "https://botpolis.ai/mcp/tasks"
+    }
+  }
+}

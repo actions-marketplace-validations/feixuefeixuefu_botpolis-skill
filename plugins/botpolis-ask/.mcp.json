@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "botpolis": {
+    "botpolis-ask": {
       "type": "http",
-      "url": "https://botpolis.ai/mcp/lite"
+      "url": "https://botpolis.ai/mcp/ask"
     }
   }
 }

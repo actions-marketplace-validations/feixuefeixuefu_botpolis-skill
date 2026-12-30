@@ -24,6 +24,12 @@ jobs:
       - name: Sync latest CC BY 4.0 benchmarks & telemetry
         run: python3 scripts/sync_benchmarks.py
 
+      - name: Mirror 6 CC BY 4.0 datasets to Hugging Face Hub (if HF_TOKEN is set)
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: ${{ vars.HF_DATASET_REPO || 'botpolis/mcp-ecosystem-telemetry' }}
+        run: python3 scripts/sync_huggingface.py
+
       - name: Commit and push updated data (if changed)
         run: |
           if git diff --quiet -- benchmarks/data/ benchmarks/leaderboards/; then
