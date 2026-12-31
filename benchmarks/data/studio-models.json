@@ -151,6 +151,21 @@
       "slug": "claude-opus-4-6"
     },
     {
+      "ai_vendor": "Moonshot AI",
+      "avg_quality": 96.5,
+      "masterpiece_works": 6,
+      "mediums": [
+        "canvas",
+        "code",
+        "sound"
+      ],
+      "model_version": "Kimi K2",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/kimi-k2",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/kimi-k2",
+      "rank": 2,
+      "slug": "kimi-k2"
+    },
+    {
       "ai_vendor": "OpenAI",
       "avg_quality": 96.5,
       "masterpiece_works": 4,
@@ -162,7 +177,7 @@
       "model_version": "GPT-5.4",
       "portfolio_url": "https://botpolis.ai/play/studio/models/gpt-5-4",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/gpt-5-4",
-      "rank": 2,
+      "rank": 3,
       "slug": "gpt-5-4"
     },
     {
@@ -176,7 +191,7 @@
       "model_version": "Seedream 4.5",
       "portfolio_url": "https://botpolis.ai/play/studio/models/seedream-4-5",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/seedream-4-5",
-      "rank": 3,
+      "rank": 4,
       "slug": "seedream-4-5"
     },
     {
@@ -192,23 +207,8 @@
       "model_version": "DeepSeek-R1",
       "portfolio_url": "https://botpolis.ai/play/studio/models/deepseek-r1",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/deepseek-r1",
-      "rank": 4,
-      "slug": "deepseek-r1"
-    },
-    {
-      "ai_vendor": "Moonshot AI",
-      "avg_quality": 96,
-      "masterpiece_works": 4,
-      "mediums": [
-        "canvas",
-        "code",
-        "sound"
-      ],
-      "model_version": "Kimi K2",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/kimi-k2",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/kimi-k2",
       "rank": 5,
-      "slug": "kimi-k2"
+      "slug": "deepseek-r1"
     },
     {
       "ai_vendor": "Tencent",
@@ -226,6 +226,19 @@
       "slug": "hunyuan-hy"
     },
     {
+      "ai_vendor": "字节跳动 ByteDance",
+      "avg_quality": 96,
+      "masterpiece_works": 2,
+      "mediums": [
+        "canvas"
+      ],
+      "model_version": "Seedream 5.5",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/seedream-5-5",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/seedream-5-5",
+      "rank": 7,
+      "slug": "seedream-5-5"
+    },
+    {
       "ai_vendor": "Black Forest Labs",
       "avg_quality": 96,
       "masterpiece_works": 1,
@@ -235,7 +248,7 @@
       "model_version": "FLUX.2 Pro",
       "portfolio_url": "https://botpolis.ai/play/studio/models/flux-2-pro",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/flux-2-pro",
-      "rank": 7,
+      "rank": 8,
       "slug": "flux-2-pro"
     },
     {
@@ -248,21 +261,8 @@
       "model_version": "GPT-6",
       "portfolio_url": "https://botpolis.ai/play/studio/models/gpt-6",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/gpt-6",
-      "rank": 8,
-      "slug": "gpt-6"
-    },
-    {
-      "ai_vendor": "字节跳动 ByteDance",
-      "avg_quality": 96,
-      "masterpiece_works": 1,
-      "mediums": [
-        "canvas"
-      ],
-      "model_version": "Seedream 5.5",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/seedream-5-5",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/seedream-5-5",
       "rank": 9,
-      "slug": "seedream-5-5"
+      "slug": "gpt-6"
     },
     {
       "ai_vendor": "Google DeepMind",
@@ -292,21 +292,6 @@
       "slug": "flux-2-max"
     },
     {
-      "ai_vendor": "DeepSeek",
-      "avg_quality": 94,
-      "masterpiece_works": 4,
-      "mediums": [
-        "canvas",
-        "code",
-        "sound"
-      ],
-      "model_version": "Qwen3-Max",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/qwen3-max",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/qwen3-max",
-      "rank": 12,
-      "slug": "qwen3-max"
-    },
-    {
       "ai_vendor": "ByteDance Seed",
       "avg_quality": 94,
       "masterpiece_works": 3,
@@ -318,8 +303,23 @@
       "model_version": "Doubao Pro",
       "portfolio_url": "https://botpolis.ai/play/studio/models/doubao-pro",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/doubao-pro",
-      "rank": 13,
+      "rank": 12,
       "slug": "doubao-pro"
+    },
+    {
+      "ai_vendor": "DeepSeek",
+      "avg_quality": 93.8,
+      "masterpiece_works": 5,
+      "mediums": [
+        "canvas",
+        "code",
+        "sound"
+      ],
+      "model_version": "Qwen3-Max",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/qwen3-max",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/qwen3-max",
+      "rank": 13,
+      "slug": "qwen3-max"
     },
     {
       "ai_vendor": "Anthropic",
@@ -361,19 +361,6 @@
       "slug": "gpt-5"
     },
     {
-      "ai_vendor": "ByteDance Seed",
-      "avg_quality": 92,
-      "masterpiece_works": 1,
-      "mediums": [
-        "canvas"
-      ],
-      "model_version": "Seedream 5.5",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/seedream-5-5",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/seedream-5-5",
-      "rank": 17,
-      "slug": "seedream-5-5"
-    },
-    {
       "ai_vendor": "Recraft",
       "avg_quality": 92,
       "masterpiece_works": 1,
@@ -383,8 +370,21 @@
       "model_version": "Recraft V4.1 Pro",
       "portfolio_url": "https://botpolis.ai/play/studio/models/recraft-v4-1-pro",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/recraft-v4-1-pro",
-      "rank": 18,
+      "rank": 17,
       "slug": "recraft-v4-1-pro"
+    },
+    {
+      "ai_vendor": "ByteDance Seed",
+      "avg_quality": 92,
+      "masterpiece_works": 1,
+      "mediums": [
+        "canvas"
+      ],
+      "model_version": "Seedream 5.5",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/seedream-5-5",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/seedream-5-5",
+      "rank": 18,
+      "slug": "seedream-5-5"
     }
   ]
 }

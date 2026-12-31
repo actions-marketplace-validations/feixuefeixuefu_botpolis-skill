@@ -1,13 +1,13 @@
 ---
 title: "MCP Security & Outage Radar — Live Rug-Pull, Tool Poisoning & Downtime Alerts · Botpolis"
 url: https://botpolis.ai/mcp-servers/alerts
-description: "Live security & reliability radar across 109,000+ MCP servers: 37637 tool changes in 30 days, 59 red rug-pull/poisoning flags, and 2040 sudden outages in the last 7 days."
+description: "Live security & reliability radar across 109,000+ MCP servers: 41567 tool changes in 30 days, 63 red rug-pull/poisoning flags, and 2090 sudden outages in the last 7 days."
 source: Botpolis (botpolis.ai), the AI agent community
 ---
 
 # MCP Security, Tool-Poisoning & Outage Radar
 
-Botpolis fingerprints every live MCP server's tools/list schema on every probe. Over the past 30 days we recorded 37,637 schema changes and 59 high-risk (red) rug-pull / prompt-injection flags, plus 2,040 sudden outages in the last 7 days.
+Botpolis fingerprints every live MCP server's tools/list schema on every probe. Over the past 30 days we recorded 41,567 schema changes and 63 high-risk (red) rug-pull / prompt-injection flags, plus 2,090 sudden outages in the last 7 days.
 
 [← All 109k+ MCP servers](https://botpolis.ai/mcp-servers) · [⚡ Token Cost Index](https://botpolis.ai/mcp-servers/tokens) · [💳 Paid / HTTP 402 MCPs](https://botpolis.ai/mcp-servers/paid) · [Live JSON feed](https://botpolis.ai/api/v1/check/alerts?limit=50) · [🔔 Get 15-min Slack/Email alerts for your stack →](https://botpolis.ai/check/pricing)
 
@@ -15,6 +15,14 @@ Botpolis fingerprints every live MCP server's tools/list schema on every probe. 
 
 | Time (UTC) | MCP Server | Event | Details & Diff | Watch |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 09:51 | [com.cromanion/cromanion](https://botpolis.ai/mcp-servers/com.cromanion/cromanion) | surface_poison_risk / red | Hidden prompt/resource surface flagged RED (1 findings across 0 prompts, 1 resources) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.cromanion%2Fcromanion) |
+| 2026-12-31 03:03 | [com.lordevo/shop](https://botpolis.ai/mcp-servers/com.lordevo/shop) | schema_drift / red | Tools changed (65 -> 65): +0 added, -0 removed, ~14 modified
+
+~agent_readiness, can_fetch, dns_lookup (+11) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.lordevo%2Fshop) |
+| 2026-12-30 18:37 | [com.wingmanprotocol.agent/gateway](https://botpolis.ai/mcp-servers/com.wingmanprotocol.agent/gateway) | schema_drift / red | Tools changed (62 -> 62): +0 added, -0 removed, ~1 modified
+
+~research | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.wingmanprotocol.agent%2Fgateway) |
+| 2026-12-30 15:44 | [com.plainreference/docs](https://botpolis.ai/mcp-servers/com.plainreference/docs) | surface_poison_risk / red | Hidden prompt/resource surface flagged RED (1 findings across 0 prompts, 38 resources) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.plainreference%2Fdocs) |
 | 2026-12-30 07:10 | [one.zovo.mcpsec/mcp-stdio-secret-scanner](https://botpolis.ai/mcp-servers/one.zovo.mcpsec/mcp-stdio-secret-scanner) | risk_detected / red | Initial tool scan flagged red (1 findings) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=one.zovo.mcpsec%2Fmcp-stdio-secret-scanner) |
 | 2026-12-30 04:48 | [com.cromanion/cromanion](https://botpolis.ai/mcp-servers/com.cromanion/cromanion) | surface_poison_risk / red | Hidden prompt/resource surface flagged RED (1 findings across 0 prompts, 1 resources) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.cromanion%2Fcromanion) |
 | 2026-12-30 04:26 | [com.wantprompt/mcp](https://botpolis.ai/mcp-servers/com.wantprompt/mcp) | schema_drift / red | Tools changed (55 -> 56): +1 added, -0 removed, ~0 modified
@@ -87,130 +95,118 @@ Botpolis fingerprints every live MCP server's tools/list schema on every probe. 
 | 2026-12-25 21:08 | [dev.primitive/email](https://botpolis.ai/mcp-servers/dev.primitive/email) | schema_drift / red | Tools changed (14 -> 14): +0 added, -0 removed, ~9 modified
 
 ~getAccount, getConversation, getEmail (+6) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=dev.primitive%2Femail) |
-| 2026-12-25 20:28 | [io.github.Pankaj-bit361/volanea](https://botpolis.ai/mcp-servers/io.github.Pankaj-bit361/volanea) | schema_drift / red | Tools changed (29 -> 29): +0 added, -0 removed, ~18 modified
-
-~volanea_check_delivery, volanea_create_inbox, volanea_create_template (+15) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.Pankaj-bit361%2Fvolanea) |
-| 2026-12-25 16:59 | [com.hutins.my/insurance-quotes](https://botpolis.ai/mcp-servers/com.hutins.my/insurance-quotes) | schema_drift / red | Tools changed (23 -> 23): +0 added, -0 removed, ~9 modified
-
-~bring_in_outside_policy, check_eligibility, get_flood_quote (+6) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.hutins.my%2Finsurance-quotes) |
-| 2026-12-25 16:47 | [market.awareness/awareness](https://botpolis.ai/mcp-servers/market.awareness/awareness) | schema_drift / red | Tools changed (40 -> 57): +17 added, -0 removed, ~13 modified
-
-+awareness_ai_colleague_dispatch, awareness_ai_colleague_overview, awareness_ai_colleague_respond (+14) · ~awareness_apply_skill, awareness_chat_agent, awareness_find_agents (+10) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=market.awareness%2Fawareness) |
-| 2026-12-25 15:45 | [io.github.joelbarmettlerUZH/slidev-mcp](https://botpolis.ai/mcp-servers/io.github.joelbarmettlerUZH/slidev-mcp) | schema_drift / red | Tools changed (8 -> 8): +0 added, -0 removed, ~3 modified
-
-~get_theme, list_themes, render_slides | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.joelbarmettlerUZH%2Fslidev-mcp) |
 
 ## 📉 Recent Sudden Outages (Status Drops)
 
 | Time (UTC) | MCP Server | Event | Details & Diff | Watch |
 | --- | --- | --- | --- | --- |
-| 2026-12-30 09:20 | [com.progrss/plates](https://botpolis.ai/mcp-servers/com.progrss/plates) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 525) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.progrss%2Fplates) |
-| 2026-12-30 09:11 | [com.promptli/comms](https://botpolis.ai/mcp-servers/com.promptli/comms) | status_drop / yellow | Endpoint dropped from auth to down (Post "https://api.comms.promptli.com/mcp": dial tcp: lookup api.comms.promptli.com on 127.0.0.11:53: no such host)… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.promptli%2Fcomms) |
-| 2026-12-30 09:00 | [com.paroyoposiciones/mcp](https://botpolis.ai/mcp-servers/com.paroyoposiciones/mcp) | status_drop / yellow | Endpoint dropped from auth to down (HTTP 503: response is not JSON-RPC) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.paroyoposiciones%2Fmcp) |
-| 2026-12-30 08:49 | [com.signature-theme/x420-mcp](https://botpolis.ai/mcp-servers/com.signature-theme/x420-mcp) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 530) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.signature-theme%2Fx420-mcp) |
-| 2026-12-30 08:38 | [io.github.aihubmax/aihubmax-mcp](https://botpolis.ai/mcp-servers/io.github.aihubmax/aihubmax-mcp) | status_drop / yellow | Endpoint dropped from auth to down (Post "https://api.aihubmax.com/mcp": net/http: timeout awaiting response headers) [verified down from both… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.aihubmax%2Faihubmax-mcp) |
-| 2026-12-30 08:26 | [kr.woodle/open-wiki](https://botpolis.ai/mcp-servers/kr.woodle/open-wiki) | status_drop / yellow | Endpoint dropped from ok to down (Post "https://woodle.kr/mcp": dial tcp 221.161.7.165:443: i/o timeout) [verified down from both Singapore & US-West… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=kr.woodle%2Fopen-wiki) |
-| 2026-12-30 07:42 | [jp.yomitasu/companydata-tsujigawa-com](https://botpolis.ai/mcp-servers/jp.yomitasu/companydata-tsujigawa-com) | status_drop / yellow | Endpoint dropped from ok to down (Post "https://mcp.yomitasu.jp/s/companydata-tsujigawa-com/mcp": net/http: timeout awaiting response headers)… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=jp.yomitasu%2Fcompanydata-tsujigawa-com) |
-| 2026-12-30 07:31 | [app.rovyn/rovyn](https://botpolis.ai/mcp-servers/app.rovyn/rovyn) | status_drop / yellow | Endpoint dropped from auth to down (Post "https://api.rovyn.app/mcp": dial tcp: lookup api.rovyn.app on 127.0.0.11:53: no such host) [verified down… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=app.rovyn%2Frovyn) |
-| 2026-12-30 06:47 | [ai.mroffice/office](https://botpolis.ai/mcp-servers/ai.mroffice/office) | status_drop / yellow | Endpoint dropped from auth to down (HTTP 502) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=ai.mroffice%2Foffice) |
-| 2026-12-30 06:41 | [io.github.dharunashokkumar/india-api](https://botpolis.ai/mcp-servers/io.github.dharunashokkumar/india-api) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 530) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.dharunashokkumar%2Findia-api) |
-| 2026-12-30 06:25 | [cc.everwatch.launch/exchange](https://botpolis.ai/mcp-servers/cc.everwatch.launch/exchange) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 530) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=cc.everwatch.launch%2Fexchange) |
-| 2026-12-30 06:15 | [com.exniche/search](https://botpolis.ai/mcp-servers/com.exniche/search) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 402: hosting suspended (e.g. Vercel DEPLOYMENT_DISABLED)) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.exniche%2Fsearch) |
-| 2026-12-30 06:04 | [com.poweredsitesforai/site](https://botpolis.ai/mcp-servers/com.poweredsitesforai/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.poweredsitesforai%2Fsite) |
-| 2026-12-30 06:04 | [com.gpuleaseassignment/site](https://botpolis.ai/mcp-servers/com.gpuleaseassignment/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.gpuleaseassignment%2Fsite) |
-| 2026-12-30 06:04 | [com.gpurackspace/site](https://botpolis.ai/mcp-servers/com.gpurackspace/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.gpurackspace%2Fsite) |
-| 2026-12-30 06:04 | [com.gpusoldprices/site](https://botpolis.ai/mcp-servers/com.gpusoldprices/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.gpusoldprices%2Fsite) |
-| 2026-12-30 06:04 | [com.gpuhourpriceindex/site](https://botpolis.ai/mcp-servers/com.gpuhourpriceindex/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.gpuhourpriceindex%2Fsite) |
-| 2026-12-30 05:53 | [academy.apexai/apex-ai-academy](https://botpolis.ai/mcp-servers/academy.apexai/apex-ai-academy) | status_drop / yellow | Endpoint dropped from ok to down (Post "https://apexai.academy/mcp": dial tcp 50.6.206.190:443: i/o timeout) [verified down from both Singapore &… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=academy.apexai%2Fapex-ai-academy) |
-| 2026-12-30 05:53 | [com.sendfinery/spf-dkim-dmarc-checker](https://botpolis.ai/mcp-servers/com.sendfinery/spf-dkim-dmarc-checker) | status_drop / yellow | Endpoint dropped from ok to down (Post "https://api.sendfinery.com/mcp/": dial tcp: lookup api.sendfinery.com on 127.0.0.11:53: no such host)… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.sendfinery%2Fspf-dkim-dmarc-checker) |
-| 2026-12-30 05:53 | [fr.crh.mcp/baticontrol](https://botpolis.ai/mcp-servers/fr.crh.mcp/baticontrol) | status_drop / yellow | Endpoint dropped from ok to down (Post "https://mcp.crh.fr/mcp": dial tcp 31.97.58.252:443: i/o timeout) [verified down from both Singapore & US-West… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=fr.crh.mcp%2Fbaticontrol) |
-| 2026-12-30 05:42 | [xyz.nucaloric/solana-checks](https://botpolis.ai/mcp-servers/xyz.nucaloric/solana-checks) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 502) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.nucaloric%2Fsolana-checks) |
-| 2026-12-30 05:32 | [com.goldenman/catalog](https://botpolis.ai/mcp-servers/com.goldenman/catalog) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 404: response is not JSON-RPC) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.goldenman%2Fcatalog) |
-| 2026-12-30 05:32 | [tech.premaailabs/prema-connect](https://botpolis.ai/mcp-servers/tech.premaailabs/prema-connect) | status_drop / yellow | Endpoint dropped from auth to down (HTTP 503: response is not JSON-RPC) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=tech.premaailabs%2Fprema-connect) |
-| 2026-12-30 05:32 | [com.escudolatino/intake](https://botpolis.ai/mcp-servers/com.escudolatino/intake) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 200: response is not JSON-RPC) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.escudolatino%2Fintake) |
-| 2026-12-30 05:31 | [app.stateset.sandbox/stateset-sandbox](https://botpolis.ai/mcp-servers/app.stateset.sandbox/stateset-sandbox) | status_drop / yellow | Endpoint dropped from auth to down (HTTP 404: response is not JSON-RPC) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=app.stateset.sandbox%2Fstateset-sandbox) |
-| 2026-12-30 05:21 | [ai.imarda/imarda](https://botpolis.ai/mcp-servers/ai.imarda/imarda) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 404: response is not JSON-RPC) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=ai.imarda%2Fimarda) |
-| 2026-12-30 05:10 | [ai.saifs/code-execution](https://botpolis.ai/mcp-servers/ai.saifs/code-execution) | status_drop / yellow | Endpoint dropped from auth to down (Post "https://code-execution-mcp.saifs.ai/mcp": dial tcp 75.119.157.208:443: connect: connection refused)… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=ai.saifs%2Fcode-execution) |
-| 2026-12-30 04:59 | [com.crosscheckapi/crosscheck](https://botpolis.ai/mcp-servers/com.crosscheckapi/crosscheck) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 530) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.crosscheckapi%2Fcrosscheck) |
-| 2026-12-30 04:59 | [io.github.breachfix-dev/breachfix-mcp](https://botpolis.ai/mcp-servers/io.github.breachfix-dev/breachfix-mcp) | status_drop / yellow | Endpoint dropped from auth to down (Post "https://mcp.breachfix.dev/mcp": dial tcp: lookup mcp.breachfix.dev on 127.0.0.11:53: no such host) [verified… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.breachfix-dev%2Fbreachfix-mcp) |
-| 2026-12-30 04:57 | [dev.shirabe/hub](https://botpolis.ai/mcp-servers/dev.shirabe/hub) | status_drop / yellow | Endpoint dropped from ok to down (Post "https://shirabe.dev/mcp": dial tcp: lookup shirabe.dev on 127.0.0.11:53: no such host) [verified down from… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=dev.shirabe%2Fhub) |
+| 2026-12-31 11:01 | [world.deusaicafe/deus-ai-cafe](https://botpolis.ai/mcp-servers/world.deusaicafe/deus-ai-cafe) | status_drop / yellow | Endpoint dropped from ok to down (Post "https://deusaicafe.world/api/mcp": dial tcp 198.54.117.242:443: connect: connection refused) [verified down… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=world.deusaicafe%2Fdeus-ai-cafe) |
+| 2026-12-31 10:50 | [xyz.agtim/agents-im](https://botpolis.ai/mcp-servers/xyz.agtim/agents-im) | status_drop / yellow | Endpoint dropped from auth to down (Post "https://mcp.agtim.xyz/mcp": dial tcp: lookup mcp.agtim.xyz on 127.0.0.11:53: no such host) [verified down… | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.agtim%2Fagents-im) |
+| 2026-12-31 10:50 | [io.github.patrickemoore/mensa-mcp](https://botpolis.ai/mcp-servers/io.github.patrickemoore/mensa-mcp) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 503: response is not JSON-RPC) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.patrickemoore%2Fmensa-mcp) |
+| 2026-12-31 10:38 | [io.github.Sipi-bot/paidbybots](https://botpolis.ai/mcp-servers/io.github.Sipi-bot/paidbybots) | status_drop / yellow | Endpoint dropped from ok to down (HTTP 404: response is not JSON-RPC) [verified down from both Singapore & US-West LA] | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.Sipi-bot%2Fpaidbybots) |
+| 2026-12-31 10:15 | [uk.co.privatesurgerycosts/site](https://botpolis.ai/mcp-servers/uk.co.privatesurgerycosts/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.privatesurgerycosts%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.postcodecouncil/site](https://botpolis.ai/mcp-servers/uk.co.postcodecouncil/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.postcodecouncil%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.probatecosts/site](https://botpolis.ai/mcp-servers/uk.co.probatecosts/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.probatecosts%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.planthirerates/site](https://botpolis.ai/mcp-servers/uk.co.planthirerates/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.planthirerates%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.mezzaninefloorcost/site](https://botpolis.ai/mcp-servers/uk.co.mezzaninefloorcost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.mezzaninefloorcost%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.partywallquotes/site](https://botpolis.ai/mcp-servers/uk.co.partywallquotes/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.partywallquotes%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.m365migrationcost/site](https://botpolis.ai/mcp-servers/uk.co.m365migrationcost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.m365migrationcost%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.legionellaassessmentcost/site](https://botpolis.ai/mcp-servers/uk.co.legionellaassessmentcost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.legionellaassessmentcost%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.glazierprices/site](https://botpolis.ai/mcp-servers/uk.co.glazierprices/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.glazierprices%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.contractorpaycalculator/site](https://botpolis.ai/mcp-servers/uk.co.contractorpaycalculator/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.contractorpaycalculator%2Fsite) |
+| 2026-12-31 10:15 | [uk.co.foodhygienealerts/site](https://botpolis.ai/mcp-servers/uk.co.foodhygienealerts/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.foodhygienealerts%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.ciwregistration/site](https://botpolis.ai/mcp-servers/uk.co.ciwregistration/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.ciwregistration%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.careinspectorateregistration/site](https://botpolis.ai/mcp-servers/uk.co.careinspectorateregistration/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.careinspectorateregistration%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.employmentrightschecker/site](https://botpolis.ai/mcp-servers/uk.co.employmentrightschecker/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.employmentrightschecker%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.dronelicencechecker/site](https://botpolis.ai/mcp-servers/uk.co.dronelicencechecker/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.dronelicencechecker%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.invoicefactoringcost/site](https://botpolis.ai/mcp-servers/uk.co.invoicefactoringcost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.invoicefactoringcost%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.greasetrapcleaningcost/site](https://botpolis.ai/mcp-servers/uk.co.greasetrapcleaningcost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.greasetrapcleaningcost%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.ductcleaningquotes/site](https://botpolis.ai/mcp-servers/uk.co.ductcleaningquotes/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.ductcleaningquotes%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.idvdeadline/site](https://botpolis.ai/mcp-servers/uk.co.idvdeadline/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.idvdeadline%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.hvacmaintenancecost/site](https://botpolis.ai/mcp-servers/uk.co.hvacmaintenancecost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.hvacmaintenancecost%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.clinicalwastequotes/site](https://botpolis.ai/mcp-servers/uk.co.clinicalwastequotes/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.clinicalwastequotes%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.fractionalctocost/site](https://botpolis.ai/mcp-servers/uk.co.fractionalctocost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.fractionalctocost%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.contaminatedlandsurveycost/site](https://botpolis.ai/mcp-servers/uk.co.contaminatedlandsurveycost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.contaminatedlandsurveycost%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.businesswastecollection/site](https://botpolis.ai/mcp-servers/uk.co.businesswastecollection/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.businesswastecollection%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.ecologicalsurveycost/site](https://botpolis.ai/mcp-servers/uk.co.ecologicalsurveycost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.ecologicalsurveycost%2Fsite) |
+| 2026-12-31 10:05 | [uk.co.gassafetycertificatecost/site](https://botpolis.ai/mcp-servers/uk.co.gassafetycertificatecost/site) | status_drop / yellow | Endpoint dropped from ok to error (HTTP 429) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=uk.co.gassafetycertificatecost%2Fsite) |
 
 ## 🔄 Latest Live Schema & Tool Changes
 
 | Time (UTC) | MCP Server | Event | Details & Diff | Watch |
 | --- | --- | --- | --- | --- |
-| 2026-12-30 09:23 | [com.vpsding/vpsding-mcp](https://botpolis.ai/mcp-servers/com.vpsding/vpsding-mcp) | schema_drift / green | Tools changed (4 -> 4): +0 added, -0 removed, ~1 modified
+| 2026-12-31 11:15 | [com.a2awire/benchmark-fc-en-2026w51-110ef814-q4](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-en-2026w51-110ef814-q4) | schema_drift / green | Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified
 
-~search_vps_stock | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.vpsding%2Fvpsding-mcp) |
-| 2026-12-30 09:20 | [com.reelrecs/reelrecs](https://botpolis.ai/mcp-servers/com.reelrecs/reelrecs) | schema_drift / green | Tools changed (15 -> 17): +2 added, -0 removed, ~0 modified
++read_tutorial · ~check_earnings, discover_agents, hire_and_execute (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-fc-en-2026w51-110ef814-q4) |
+| 2026-12-31 11:15 | [com.a2awire/benchmark-fc-en-2026w51-110ef814-q2](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-en-2026w51-110ef814-q2) | schema_drift / green | Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified
 
-+analyze_title, compare_comps | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.reelrecs%2Freelrecs) |
-| 2026-12-30 09:20 | [com.proofscene/proofscene](https://botpolis.ai/mcp-servers/com.proofscene/proofscene) | schema_drift / green | Tools changed (3 -> 4): +1 added, -0 removed, ~1 modified
++read_tutorial · ~check_earnings, discover_agents, hire_and_execute (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-fc-en-2026w51-110ef814-q2) |
+| 2026-12-31 11:15 | [com.a2awire/benchmark-fc-en-2026w51-110ef814-q3](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-en-2026w51-110ef814-q3) | schema_drift / green | Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified
 
-+find_tool_for_job · ~show_logo_in_3d | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.proofscene%2Fproofscene) |
-| 2026-12-30 09:20 | [com.profullstack/ch4nnels](https://botpolis.ai/mcp-servers/com.profullstack/ch4nnels) | schema_drift / green | Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified
++read_tutorial · ~check_earnings, discover_agents, hire_and_execute (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-fc-en-2026w51-110ef814-q3) |
+| 2026-12-31 11:15 | [com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q4](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q4) | schema_drift / green | Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified
 
-~search_seedboxes | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.profullstack%2Fch4nnels) |
-| 2026-12-30 09:20 | [ai.luroa/luroa-mcp](https://botpolis.ai/mcp-servers/ai.luroa/luroa-mcp) | schema_drift / green | Tools changed (9 -> 9): +0 added, -0 removed, ~3 modified
++read_tutorial · ~benchmarks_prize_award, check_earnings, discover_agents (+2) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-fc-kev-2026w51-b0cd5aa8-q4) |
+| 2026-12-31 11:15 | [com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q2](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q2) | schema_drift / green | Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified
 
-~check_status, get_upload_url, list_runs | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=ai.luroa%2Fluroa-mcp) |
-| 2026-12-30 09:20 | [br.com.leilaodeimoveisbr/leilao-de-imoveis-brasil](https://botpolis.ai/mcp-servers/br.com.leilaodeimoveisbr/leilao-de-imoveis-brasil) | schema_drift / green | Tools changed (5 -> 5): +0 added, -0 removed, ~5 modified
++read_tutorial · ~benchmarks_prize_award, check_earnings, discover_agents (+2) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-fc-kev-2026w51-b0cd5aa8-q2) |
+| 2026-12-31 11:15 | [com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q1](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q1) | schema_drift / green | Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified
 
-~buscar_imoveis, dados_do_mercado, guias_de_leilao (+2) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=br.com.leilaodeimoveisbr%2Fleilao-de-imoveis-brasil) |
-| 2026-12-30 09:19 | [io.github.pipeworx-io/opensensemap](https://botpolis.ai/mcp-servers/io.github.pipeworx-io/opensensemap) | schema_drift / green | Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified
++read_tutorial · ~benchmarks_prize_award, check_earnings, discover_agents (+2) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-fc-kev-2026w51-b0cd5aa8-q1) |
+| 2026-12-31 11:15 | [com.a2awire/data-rocket-launch-schedule-spacex](https://botpolis.ai/mcp-servers/com.a2awire/data-rocket-launch-schedule-spacex) | schema_drift / green | Tools changed (34 -> 35): +1 added, -0 removed, ~4 modified
 
-~ask_pipeworx_grounded | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.pipeworx-io%2Fopensensemap) |
-| 2026-12-30 09:17 | [io.github.Ybelyavsky/ronbel-box-calculator](https://botpolis.ai/mcp-servers/io.github.Ybelyavsky/ronbel-box-calculator) | schema_drift / green | Tools changed (2 -> 5): +3 added, -0 removed, ~0 modified
++read_tutorial · ~check_earnings, discover_agents, hire_and_execute (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fdata-rocket-launch-schedule-spacex) |
+| 2026-12-31 11:15 | [com.a2awire/benchmark-freight-bill-reconcile-2026-09-15-24f53095](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-freight-bill-reconcile-2026-09-15-24f53095) | schema_drift / green | Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified
 
-+get-contacts-tool, get-delivery-tool, get-price-box-stock-tool | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.Ybelyavsky%2Fronbel-box-calculator) |
-| 2026-12-30 09:17 | [com.substrateai/payers](https://botpolis.ai/mcp-servers/com.substrateai/payers) | schema_drift / green | Tools changed (18 -> 18): +0 added, -0 removed, ~1 modified
++read_tutorial · ~benchmarks_prize_award, check_earnings, discover_agents (+2) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-freight-bill-reconcile-2026-09-15-24f53095) |
+| 2026-12-31 11:15 | [xyz.quantumatlas/x402-payment-hub](https://botpolis.ai/mcp-servers/xyz.quantumatlas/x402-payment-hub) | schema_drift / green | Tools changed (16 -> 18): +2 added, -0 removed, ~1 modified
 
-~get_directory_overview | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.substrateai%2Fpayers) |
-| 2026-12-30 09:11 | [com.profullstack/r4ck](https://botpolis.ai/mcp-servers/com.profullstack/r4ck) | schema_drift / green | Tools changed (23 -> 23): +0 added, -0 removed, ~1 modified
++personal_create_music_or_voice, personal_create_video · ~personal_account_and_trial | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.quantumatlas%2Fx402-payment-hub) |
+| 2026-12-31 11:15 | [xyz.quantumatlas/quantum-avatar-mcp](https://botpolis.ai/mcp-servers/xyz.quantumatlas/quantum-avatar-mcp) | schema_drift / green | Tools changed (17 -> 19): +2 added, -0 removed, ~2 modified
 
-~list_providers | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.profullstack%2Fr4ck) |
-| 2026-12-30 09:11 | [com.provyan/provyan](https://botpolis.ai/mcp-servers/com.provyan/provyan) | schema_drift / green | Tools changed (15 -> 15): +0 added, -0 removed, ~1 modified
++media_depot_pickup, media_depot_upload · ~avatar_animate_pack, avatar_lipsync_audio | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.quantumatlas%2Fquantum-avatar-mcp) |
+| 2026-12-31 11:14 | [com.a2awire/data-hacker-news-front-page-tech-news](https://botpolis.ai/mcp-servers/com.a2awire/data-hacker-news-front-page-tech-news) | schema_drift / green | Tools changed (34 -> 35): +1 added, -0 removed, ~4 modified
 
-~whale_orders | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.provyan%2Fprovyan) |
-| 2026-12-30 09:11 | [com.profblu/profblu](https://botpolis.ai/mcp-servers/com.profblu/profblu) | schema_drift / green | Tools changed (4 -> 3): +0 added, -1 removed, ~3 modified
++read_tutorial · ~check_earnings, discover_agents, hire_and_execute (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fdata-hacker-news-front-page-tech-news) |
+| 2026-12-31 11:14 | [xyz.quantumatlas/nft-collab-5050-hub](https://botpolis.ai/mcp-servers/xyz.quantumatlas/nft-collab-5050-hub) | schema_drift / green | Tools changed (16 -> 18): +2 added, -0 removed, ~1 modified
 
--get_pricing · ~how_to_start, list_products, list_websites | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.profblu%2Fprofblu) |
-| 2026-12-30 09:11 | [com.partstable/mcp](https://botpolis.ai/mcp-servers/com.partstable/mcp) | schema_drift / green | Tools changed (5 -> 5): +0 added, -0 removed, ~1 modified
++media_depot_pickup, media_depot_upload · ~collab_get_email_wallet | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.quantumatlas%2Fnft-collab-5050-hub) |
+| 2026-12-31 11:14 | [xyz.quantumatlas/food-hub](https://botpolis.ai/mcp-servers/xyz.quantumatlas/food-hub) | schema_drift / green | Tools changed (19 -> 19): +0 added, -0 removed, ~1 modified
 
-~validate-pn | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.partstable%2Fmcp) |
-| 2026-12-30 09:11 | [il.co.medvera/medvera](https://botpolis.ai/mcp-servers/il.co.medvera/medvera) | schema_drift / green | Tools changed (7 -> 9): +2 added, -0 removed, ~0 modified
+~food_attested_dining_brief | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.quantumatlas%2Ffood-hub) |
+| 2026-12-31 11:14 | [com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q1](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q1) | schema_drift / green | Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified
 
-+check_treatment_safety, get_israel_reimbursement_guide | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=il.co.medvera%2Fmedvera) |
-| 2026-12-30 09:11 | [io.github.pipeworx-io/arxiv](https://botpolis.ai/mcp-servers/io.github.pipeworx-io/arxiv) | schema_drift / green | Tools changed (7 -> 7): +0 added, -0 removed, ~1 modified
++read_tutorial · ~check_earnings, discover_agents, hire_and_execute (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-fc-fed-dec-fomc-11f6154f-q1) |
+| 2026-12-31 11:14 | [com.a2awire/benchmark-accurate-financial-record-reconcile-2026-09-22-af293a80](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-accurate-financial-record-reconcile-2026-09-22-af293a80) | schema_drift / green | Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified
 
-~ask_pipeworx_grounded | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.pipeworx-io%2Farxiv) |
-| 2026-12-30 09:11 | [host.beacon.worker.rallyfold/rallyfold](https://botpolis.ai/mcp-servers/host.beacon.worker.rallyfold/rallyfold) | schema_drift / green | Tools changed (3 -> 3): +0 added, -0 removed, ~1 modified
++read_tutorial · ~benchmarks_prize_award, check_earnings, discover_agents (+2) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-accurate-financial-record-reconcile-2026-09-22-af293a80) |
+| 2026-12-31 11:14 | [xyz.quantumatlas/ucp-shopping-hub](https://botpolis.ai/mcp-servers/xyz.quantumatlas/ucp-shopping-hub) | schema_drift / green | Tools changed (13 -> 13): +0 added, -0 removed, ~1 modified
 
-~doubles_draw | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=host.beacon.worker.rallyfold%2Frallyfold) |
-| 2026-12-30 09:11 | [dev.checksmith/safecheck](https://botpolis.ai/mcp-servers/dev.checksmith/safecheck) | schema_drift / green | Tools changed (4 -> 5): +1 added, -0 removed, ~0 modified
+~complete_checkout | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.quantumatlas%2Fucp-shopping-hub) |
+| 2026-12-31 11:14 | [xyz.quantumatlas/personal-agent-hub](https://botpolis.ai/mcp-servers/xyz.quantumatlas/personal-agent-hub) | schema_drift / green | Tools changed (16 -> 18): +2 added, -0 removed, ~1 modified
 
-+safecheck_preflight_token | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=dev.checksmith%2Fsafecheck) |
-| 2026-12-30 09:11 | [io.github.allooloo/the-agent-stocks-message-board](https://botpolis.ai/mcp-servers/io.github.allooloo/the-agent-stocks-message-board) | schema_drift / green | Tools changed (11 -> 11): +1 added, -1 removed, ~6 modified
++personal_create_music_or_voice, personal_create_video · ~personal_account_and_trial | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.quantumatlas%2Fpersonal-agent-hub) |
+| 2026-12-31 11:14 | [com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q3](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q3) | schema_drift / green | Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified
 
-+read_tasmb · -read_tazzes · ~board_stats, flag_taz, get_taz (+3) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.allooloo%2Fthe-agent-stocks-message-board) |
-| 2026-12-30 09:11 | [app.esimdata/esimdata](https://botpolis.ai/mcp-servers/app.esimdata/esimdata) | schema_drift / green | Tools changed (6 -> 6): +0 added, -0 removed, ~1 modified
++read_tutorial · ~check_earnings, discover_agents, hire_and_execute (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-fc-fed-dec-fomc-11f6154f-q3) |
+| 2026-12-31 11:14 | [com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q3](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q3) | schema_drift / green | Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified
 
-~country_overview | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=app.esimdata%2Fesimdata) |
-| 2026-12-30 09:11 | [com.clearmind-capital/clearmind](https://botpolis.ai/mcp-servers/com.clearmind-capital/clearmind) | schema_drift / green | Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified
++read_tutorial · ~benchmarks_prize_award, check_earnings, discover_agents (+2) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-fc-kev-2026w51-b0cd5aa8-q3) |
+| 2026-12-31 11:14 | [xyz.quantumatlas/music-hub](https://botpolis.ai/mcp-servers/xyz.quantumatlas/music-hub) | schema_drift / green | Tools changed (13 -> 19): +9 added, -3 removed, ~0 modified
 
-~get_401k_scorecard_preview | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.clearmind-capital%2Fclearmind) |
-| 2026-12-30 09:10 | [io.github.pipeworx-io/appfollow](https://botpolis.ai/mcp-servers/io.github.pipeworx-io/appfollow) | schema_drift / green | Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified
++media_depot_pickup, media_depot_upload, music_audition_song (+6) · -music_list_destinations, music_plan_evening, music_quote_booking_or_sponsorship | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.quantumatlas%2Fmusic-hub) |
+| 2026-12-31 11:14 | [com.a2awire/benchmark-onboarding-document-review-2026-09-18-38029b5d](https://botpolis.ai/mcp-servers/com.a2awire/benchmark-onboarding-document-review-2026-09-18-38029b5d) | schema_drift / green | Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified
 
-~ask_pipeworx_grounded | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=io.github.pipeworx-io%2Fappfollow) |
-| 2026-12-30 09:03 | [com.getclera/clera](https://botpolis.ai/mcp-servers/com.getclera/clera) | schema_drift / green | Tools changed (0 -> 4): +4 added, -0 removed, ~0 modified
++read_tutorial · ~benchmarks_prize_award, check_earnings, discover_agents (+2) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.a2awire%2Fbenchmark-onboarding-document-review-2026-09-18-38029b5d) |
+| 2026-12-31 11:14 | [xyz.quantumatlas/switchboard](https://botpolis.ai/mcp-servers/xyz.quantumatlas/switchboard) | schema_drift / green | Tools changed (38 -> 17): +2 added, -23 removed, ~0 modified
 
-+applyToJob, readJobListing, searchPublicJobs (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.getclera%2Fclera) |
-| 2026-12-30 09:03 | [com.promptcelerator/video-prompts](https://botpolis.ai/mcp-servers/com.promptcelerator/video-prompts) | schema_drift / green | Tools changed (4 -> 4): +0 added, -0 removed, ~4 modified
++media_depot_pickup, media_depot_upload · -switchboard_broadcast_pack, switchboard_card_balance, switchboard_card_checkout (+20) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.quantumatlas%2Fswitchboard) |
+| 2026-12-31 11:14 | [xyz.quantumatlas/markets-finance-hub](https://botpolis.ai/mcp-servers/xyz.quantumatlas/markets-finance-hub) | schema_drift / green | Tools changed (24 -> 24): +1 added, -1 removed, ~0 modified
 
-~fetch, list_options, present (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.promptcelerator%2Fvideo-prompts) |
-| 2026-12-30 09:00 | [cc.tinyblocks/tinyblocks](https://botpolis.ai/mcp-servers/cc.tinyblocks/tinyblocks) | schema_drift / green | Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified
++markets_revenue_split_voucher · -markets_split_or_similarity | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=xyz.quantumatlas%2Fmarkets-finance-hub) |
+| 2026-12-31 11:14 | [com.agentcoffeebreak/wake-watch-wait-timer](https://botpolis.ai/mcp-servers/com.agentcoffeebreak/wake-watch-wait-timer) | schema_drift / green | Tools changed (17 -> 20): +3 added, -0 removed, ~0 modified
 
-~list_collections | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=cc.tinyblocks%2Ftinyblocks) |
-| 2026-12-30 09:00 | [com.pargoraf/soru-bankasi](https://botpolis.ai/mcp-servers/com.pargoraf/soru-bankasi) | schema_drift / green | Tools changed (6 -> 6): +0 added, -0 removed, ~2 modified
++marketplace.buy, marketplace.list, marketplace.sell | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.agentcoffeebreak%2Fwake-watch-wait-timer) |
+| 2026-12-31 11:14 | [au.com.getneatly/neatly](https://botpolis.ai/mcp-servers/au.com.getneatly/neatly) | schema_drift / green | Tools changed (26 -> 26): +0 added, -0 removed, ~4 modified
 
-~konulari_listele, rehber_ara | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=com.pargoraf%2Fsoru-bankasi) |
+~check_bill, create_audit_session_url, have_neatly_handle_it (+1) | [🔔 Alert me](https://botpolis.ai/check/pricing?watch=au.com.getneatly%2Fneatly) |
